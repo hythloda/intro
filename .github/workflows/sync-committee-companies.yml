@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Test committee company sync
+        run: node --test scripts/sync-committee-companies.test.mjs
+
       - name: Sync committee companies
         env:
           GROUPS_IO_API_KEY: ${{ secrets.GROUPS_IO_API_KEY }}

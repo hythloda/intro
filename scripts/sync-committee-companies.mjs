@@ -46,7 +46,8 @@ const COMMITTEES = [
   {
     key: "marketing",
     label: "Marketing Committee",
-    group: "Marketing"
+    group: "Marketing",
+    groupId: "132655"
   },
   {
     key: "tokenomics",
@@ -165,7 +166,7 @@ function getMembersFromPayload(payload) {
     return payload.member_infos;
   }
 
-  return [];
+  throw new Error("Groups.io response did not contain a supported member list.");
 }
 
 function getListFromPayload(payload) {
@@ -228,6 +229,7 @@ async function fetchJson(url) {
 async function fetchGroupMembersForQuery(query) {
   const members = [];
   let pageToken = "";
+  const seenPageTokens = new Set();
 
   do {
     const url = new URL(`${GROUPS_IO_BASE_URL}/getmembers`);
@@ -248,9 +250,16 @@ async function fetchGroupMembersForQuery(query) {
     const payload = await fetchJson(url);
     members.push(...getMembersFromPayload(payload));
 
-    pageToken = payload.has_more && payload.next_page_token
-      ? String(payload.next_page_token)
-      : "";
+    if (payload.has_more) {
+      const nextPageToken = String(payload.next_page_token || "");
+      if (!nextPageToken || seenPageTokens.has(nextPageToken)) {
+        throw new Error("Groups.io returned incomplete or repeated member pagination.");
+      }
+      seenPageTokens.add(nextPageToken);
+      pageToken = nextPageToken;
+    } else {
+      pageToken = "";
+    }
   } while (pageToken);
 
   return members;
@@ -375,6 +384,7 @@ function getConfiguredGroupId(committee, groupIds) {
   return groupIds[committee.key]
     || groupIds[committee.group]
     || groupIds[committee.label]
+    || committee.groupId
     || "";
 }
 
@@ -441,7 +451,7 @@ async function main() {
         }
       }
     } catch (error) {
-      console.warn(`${committee.label}: unable to sync this list (${error.type || "sync_error"}).`);
+      throw new Error(`${committee.label}: unable to sync this list (${error.type || "sync_error"}). Existing public data has not been changed.`, { cause: error });
     }
 
     for (const company of committee.requiredCompanies || []) {
@@ -453,7 +463,7 @@ async function main() {
       companies: sortCompanies(companies)
     };
 
-    console.log(`${committee.label}: ${companies.size} companies matched from ${matchedCount} recognized subscriptions.`);
+    console.log(`${committee.label}: ${companies.size} companies matched from ${matchedCount} of ${members.length} subscriptions.`);
   }
 
   const data = {
