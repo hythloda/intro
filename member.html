@@ -237,6 +237,44 @@
         display: grid;
       }
     }
+
+    .membership-section { margin-top: 44px; padding-top: 36px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+    .membership-section .kicker { color: var(--accent); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .membership-section h2 { max-width: 790px; margin: 10px 0 16px; font-size: clamp(28px, 3.1vw, 38px); line-height: 1.14; letter-spacing: -.025em; }
+    .membership-intro { max-width: 760px; }
+    .membership-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; align-items: stretch; }
+    .membership-card { min-width: 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid #55436f; border-radius: 18px; background: #0b0828; }
+    .tier-heading { padding: 18px 22px; background: #f3ff97; color: #132019; }
+    .tier-general .tier-heading { background: #b8c4ff; color: #101638; }
+    .tier-associate .tier-heading { background: #d5a5e3; color: #291237; }
+    .tier-heading h3 { margin: 0; font-size: 27px; letter-spacing: -.02em; }
+    .tier-body { display: flex; flex-direction: column; flex: 1; padding: 22px; }
+    .tier-price { margin: 0 0 6px; color: var(--text); font-size: 29px; font-weight: 700; letter-spacing: -.03em; line-height: 1.15; }
+    .tier-price span { display: block; margin-top: 6px; font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+    .tier-term { min-height: 46px; margin: 9px 0 18px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .tier-purpose { margin: 0 0 20px; font-size: 16px; line-height: 1.55; min-height: 100px; }
+    .tier-benefits { list-style: none; margin: 0; padding: 0; }
+    .tier-benefits li { margin: 0; padding: 15px 0; border-top: 1px solid rgba(213,165,227,.17); font-size: 16px; line-height: 1.55; }
+    .tier-benefits strong { display: block; margin-bottom: 4px; color: var(--text); font-weight: 700; }
+    .tier-body .button-secondary { margin-top: auto; font-size: 16px; text-align: center; }
+    .tier-action { padding-top: 24px; margin-top: auto; display: flex; flex-direction: column; }
+    .shared-benefits { margin-top: 24px; padding: 24px; border: 1px solid rgba(243,255,151,.24); border-radius: 18px; background: rgba(243,255,151,.045); }
+    .shared-benefits h3 { margin: 0 0 18px; font-size: 22px; }
+    .shared-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; }
+    .shared-grid p { margin: 0; font-size: 16px; line-height: 1.6; }
+    .shared-grid strong { display: block; margin-bottom: 4px; color: var(--text); }
+    .membership-detail { margin-top: 18px; padding: 20px 22px; background: #100b31; border: 1px solid var(--line); border-radius: 14px; }
+    .membership-detail summary { color: var(--text); cursor: pointer; font-size: 17px; font-weight: 600; line-height: 1.5; }
+    .membership-detail p, .membership-detail li { font-size: 16px; line-height: 1.6; }
+    .membership-detail p { margin-top: 18px; margin-bottom: 0; }
+    .membership-detail a { text-underline-offset: 3px; }
+    .dues-table { width: 100%; border-collapse: collapse; margin-top: 18px; text-align: left; }
+    .dues-table th, .dues-table td { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; color: var(--muted); }
+    .dues-table th { color: var(--text); font-weight: 600; }
+    .membership-footnote { margin: 20px 0 0; font-size: 14px; line-height: 1.6; }
+    .membership-section a:focus-visible, .membership-detail summary:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 5px; }
+    @media(max-width: 1020px) { .membership-grid { grid-template-columns: 1fr; } .tier-purpose, .tier-term { min-height: 0; } .tier-price span { display: inline; margin-left: 8px; } }
+    @media(max-width: 700px) { .shared-grid { grid-template-columns: 1fr; } .tier-heading, .tier-body { padding: 20px; } .membership-section { margin-top: 30px; padding-top: 28px; } .shared-benefits, .membership-detail { padding: 20px; } }
   </style>
 </head>
 <body>
@@ -328,6 +366,101 @@
           </div>
         </div>
       </div>
+
+      <section class="membership-section" id="membership-options" aria-labelledby="membership-options-title">
+        <div class="kicker">Membership options</div>
+        <h2 id="membership-options-title">Membership to fit your organization and goals.</h2>
+        <p class="membership-intro">Choose the way your organization contributes to Canton's governance, development and ecosystem. Each membership includes opportunities to participate, collaborate and share expertise.</p>
+
+        <div class="membership-grid">
+          <article class="membership-card tier-premier" aria-labelledby="premier-title">
+            <div class="tier-heading"><h3 id="premier-title">Premier</h3></div>
+            <div class="tier-body">
+              <p class="tier-price">US $150,000<span>per year</span></p>
+              <p class="tier-term">Initial two-year commitment under the standard membership agreement.</p>
+              <p class="tier-purpose">For organizations seeking a greater leadership role and visibility in the Canton ecosystem.</p>
+              <ul class="tier-benefits">
+                <li><strong>Board eligibility</strong>Access to the Board nomination and selection process under the Foundation's governance framework. Premier membership does not guarantee a seat.</li>
+                <li><strong>Committee leadership</strong>FAAC and SVAC chairs are ordinarily drawn from Premier member organizations, unless the Tokenomics Committee approves an exception. Election and role eligibility requirements apply.</li>
+                <li><strong>Collateral Subcommittee</strong>Participation is open to all Foundation members, subject to the Subcommittee's participation and governance rules.</li>
+                <li><strong>Enhanced visibility</strong>Prominent placement in Foundation membership displays, including the website, ecosystem landscape and marketing materials, with opportunities to highlight industry traction.</li>
+                <li><strong>Press and thought leadership</strong>Promotion for relevant press, analyst and thought leadership opportunities.</li>
+                <li><strong>Voting membership</strong>Vote on matters submitted to Voting Members, subject to the bylaws and applicable governance rules.</li>
+              </ul>
+              <div class="tier-action"><a class="button-secondary" href="https://canton.foundation/contact-us/">Discuss Premier membership</a></div>
+            </div>
+          </article>
+
+          <article class="membership-card tier-general" aria-labelledby="general-title">
+            <div class="tier-heading"><h3 id="general-title">General</h3></div>
+            <div class="tier-body">
+              <p class="tier-price">US $5,000–$30,000<span>per year</span></p>
+              <p class="tier-term">Annual dues based on consolidated employee headcount.</p>
+              <p class="tier-purpose">For organizations seeking an active voice in Canton's development and ecosystem.</p>
+              <ul class="tier-benefits">
+                <li><strong>Voting membership</strong>Vote on matters submitted to Voting Members, subject to the bylaws and applicable governance rules.</li>
+                <li><strong>General Director elections</strong>Nominate candidates and participate in elections for General Director seats, subject to applicable election rules.</li>
+                <li><strong>Ecosystem collaboration</strong>Contribute to technical, operational, economic and marketing initiatives alongside other members.</li>
+                <li><strong>Propose initiatives</strong>Bring ideas and proposals to the Foundation for consideration.</li>
+                <li><strong>Collateral Subcommittee</strong>Participation is open to all Foundation members, subject to the Subcommittee's participation and governance rules.</li>
+              </ul>
+              <div class="tier-action"><a class="button-secondary" href="https://canton.foundation/membership/">Apply for membership</a></div>
+            </div>
+          </article>
+
+          <article class="membership-card tier-associate" aria-labelledby="associate-title">
+            <div class="tier-heading"><h3 id="associate-title">Associate</h3></div>
+            <div class="tier-body">
+              <p class="tier-price">US $0<span>per year</span></p>
+              <p class="tier-term">Subject to eligibility and Foundation approval.</p>
+              <p class="tier-purpose">For government bodies, regulators, nonprofits and academic institutions contributing expertise to the Canton ecosystem.</p>
+              <ul class="tier-benefits">
+                <li><strong>Non-voting participation</strong>Participate in eligible member committees and working groups in a non-voting capacity, subject to their charters and Foundation approval.</li>
+                <li><strong>Membership meetings</strong>Attend general and special membership meetings in a non-voting capacity.</li>
+                <li><strong>Share expertise</strong>Contribute regulatory perspectives, research, education and industry knowledge to relevant Foundation initiatives.</li>
+                <li><strong>Collateral Subcommittee</strong>Participation is open to all Foundation members, subject to the Subcommittee's participation and governance rules.</li>
+              </ul>
+              <div class="tier-action"><a class="button-secondary" href="https://canton.foundation/contact-us/">Check Associate eligibility</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="shared-benefits">
+          <h3>Included across all three membership levels</h3>
+          <div class="shared-grid">
+            <p><strong>Member participation</strong>Participate in member committees and working groups, subject to their charters, eligibility requirements and approval processes.</p>
+            <p><strong>Foundation blog</strong>Opportunity to contribute articles for editorial review and coordinated publication.</p>
+            <p><strong>Member recognition</strong>A link to your organization's website in Foundation membership displays, and use of the Foundation logo to identify membership, subject to applicable usage policies.</p>
+            <p><strong>Member updates</strong>Access to regular Foundation publications distributed to members.</p>
+          </div>
+        </div>
+
+        <details class="membership-detail">
+          <summary>See General membership dues</summary>
+          <table class="dues-table">
+            <caption style="text-align:left; margin-top:18px; color:var(--muted); font-size:16px">Annual fees in US dollars</caption>
+            <thead><tr><th scope="col">Consolidated employees</th><th scope="col">Annual dues</th></tr></thead>
+            <tbody>
+              <tr><td>Up to 99</td><td>$5,000</td></tr>
+              <tr><td>100–499</td><td>$10,000</td></tr>
+              <tr><td>500–1,999</td><td>$15,000</td></tr>
+              <tr><td>2,000–4,999</td><td>$20,000</td></tr>
+              <tr><td>5,000 and above</td><td>$30,000</td></tr>
+            </tbody>
+          </table>
+          <p>Headcount includes employees of related parent, sister and subsidiary entities, and excludes third-party contractors. See the <a href="https://drive.google.com/file/d/1iWfq86UQ6k4LRrAtBUJYf-am_b2AucvH/view" target="_blank" rel="noopener">standard membership agreement</a> for terms.</p>
+        </details>
+
+        <details class="membership-detail">
+          <summary>How committee and governance rights work</summary>
+          <p><strong>Participation and voting are separate.</strong> Membership does not automatically confer a voting seat on every committee. The Tokenomics Committee's voting members are appointed by the Board; FAAC and SVAC voting members are elected by the Tokenomics Committee.</p>
+          <p><strong>SVAC has additional eligibility requirements.</strong> Nominees must represent an active Super Validator and a Foundation member in good standing. FAAC and SVAC chair roles do not require a Board seat.</p>
+          <p><strong>Board committees follow Board representation.</strong> Legal and Audit &amp; Finance participation is for Board members or their representatives; Premier membership alone does not confer access.</p>
+          <p>Read the <a href="https://intro.canton.foundation/assets/charters/tokenomics-charter.pdf" target="_blank" rel="noopener">Tokenomics charter</a>, <a href="https://intro.canton.foundation/assets/charters/fa-accountability-charter.pdf" target="_blank" rel="noopener">FAAC charter</a>, <a href="https://intro.canton.foundation/assets/charters/sv-accountability-charter.pdf" target="_blank" rel="noopener">SVAC charter</a>, <a href="https://intro.canton.foundation/assets/charters/collateral-subcommittee-charter.pdf" target="_blank" rel="noopener">Collateral charter</a> and <a href="https://canton.foundation/governance-built-to-grow-with-canton/" target="_blank" rel="noopener">governance update</a>.</p>
+        </details>
+        <p class="membership-footnote">Membership rights depend on good standing and remain subject to the Foundation's bylaws, committee charters, membership agreement and applicable Board decisions. Publication and promotional opportunities are subject to editorial review and coordination.</p>
+      </section>
+
     </section>
   </main>
   <div data-site-footer></div>
