@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-02T02:50:02.698Z",
+  "generatedAt": "2026-12-03T07:38:07.697Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -333,7 +333,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12954184948",
       "name": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "updatedAt": "2026-12-01T08:51:31Z",
+      "updatedAt": "2026-12-02T08:51:53Z",
       "values": {
         "text_mm4k2vch": "Rapid Blockchain Technologies Ltd.",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -361,7 +361,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-01T16:51:17Z",
+      "updatedAt": "2026-12-03T05:00:19Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -852,7 +852,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-01T08:51:45Z",
+      "updatedAt": "2026-12-03T05:00:21Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1174,7 +1174,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-01T05:00:24Z",
+      "updatedAt": "2026-12-03T05:00:22Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1765,7 +1765,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-01T05:00:27Z",
+      "updatedAt": "2026-12-03T05:00:24Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2241,7 +2241,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-01T05:00:29Z",
+      "updatedAt": "2026-12-03T05:00:27Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2737,7 +2737,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-01T05:00:30Z",
+      "updatedAt": "2026-12-03T05:00:28Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3229,7 +3229,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-01T05:00:32Z",
+      "updatedAt": "2026-12-03T05:00:31Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3677,7 +3677,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-01T05:00:35Z",
+      "updatedAt": "2026-12-03T05:00:33Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3811,7 +3811,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-01T05:00:37Z",
+      "updatedAt": "2026-12-03T05:00:35Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4269,7 +4269,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-01T05:00:38Z",
+      "updatedAt": "2026-12-03T05:00:37Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4350,7 +4350,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-01T16:00:35Z",
+      "updatedAt": "2026-12-03T05:00:38Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4472,7 +4472,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-01T05:00:41Z",
+      "updatedAt": "2026-12-03T05:00:40Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4652,7 +4652,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-01T05:00:43Z",
+      "updatedAt": "2026-12-03T05:00:42Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4679,7 +4679,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-01T05:00:44Z",
+      "updatedAt": "2026-12-03T05:00:44Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6286,7 +6286,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-01T05:00:47Z",
+      "updatedAt": "2026-12-03T05:00:47Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6843,7 +6843,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-01T05:00:49Z",
+      "updatedAt": "2026-12-03T05:00:49Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6902,7 +6902,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-01T05:00:51Z",
+      "updatedAt": "2026-12-03T05:00:51Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6929,7 +6929,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-01T05:00:52Z",
+      "updatedAt": "2026-12-03T05:00:52Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6989,7 +6989,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-01T05:00:54Z",
+      "updatedAt": "2026-12-03T05:00:54Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7602,7 +7602,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-01T05:00:56Z",
+      "updatedAt": "2026-12-03T05:00:56Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7658,7 +7658,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-01T05:00:58Z",
+      "updatedAt": "2026-12-03T05:00:59Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7687,7 +7687,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-01T05:01:00Z",
+      "updatedAt": "2026-12-03T05:01:02Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -8081,7 +8081,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-01T05:01:03Z",
+      "updatedAt": "2026-12-03T05:01:04Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8583,7 +8583,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-01T05:01:05Z",
+      "updatedAt": "2026-12-03T05:01:06Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8643,7 +8643,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-01T05:01:12Z",
+      "updatedAt": "2026-12-03T05:01:09Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8704,7 +8704,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-01T05:01:15Z",
+      "updatedAt": "2026-12-03T05:01:11Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9568,7 +9568,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-01T05:01:16Z",
+      "updatedAt": "2026-12-03T05:01:12Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9923,7 +9923,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-01T05:01:18Z",
+      "updatedAt": "2026-12-03T05:01:14Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10755,7 +10755,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-01T06:51:20Z",
+      "updatedAt": "2026-12-03T05:01:16Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10848,7 +10848,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-01T08:51:57Z",
+      "updatedAt": "2026-12-03T05:01:17Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10909,7 +10909,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13023350809",
       "name": "Zabpay - DSRV",
-      "updatedAt": "2026-12-01T08:52:09Z",
+      "updatedAt": "2026-12-02T08:52:46Z",
       "values": {
         "text_mm4k2vch": "DSRV",
         "color_mm4kmej3": "1-Needs Review",
@@ -10971,7 +10971,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13036463016",
       "name": "P2P Company - P2P Company",
-      "updatedAt": "2026-12-02T01:51:18Z",
+      "updatedAt": "2026-12-02T18:51:24Z",
       "values": {
         "text_mm4k2vch": "P2P Company",
         "color_mm4kmej3": "1-Needs Review",
@@ -11001,7 +11001,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13046640623",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-02T01:51:32Z",
+      "updatedAt": "2026-12-03T02:51:34Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "1-Needs Review",
@@ -11031,7 +11031,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-02T01:51:46Z",
+      "updatedAt": "2026-12-03T05:01:19Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11187,7 +11187,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13122710944",
       "name": "OneSwap Launchpad - SatsTerminal",
-      "updatedAt": "2026-12-01T08:52:22Z",
+      "updatedAt": "2026-12-02T08:53:03Z",
       "values": {
         "text_mm4k2vch": "SatsTerminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11278,7 +11278,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-01T08:52:36Z",
+      "updatedAt": "2026-12-03T05:01:21Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11335,7 +11335,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13202966648",
       "name": "Meriq - Anoetic Labs LLC",
-      "updatedAt": "2026-12-02T01:51:58Z",
+      "updatedAt": "2026-12-03T02:51:55Z",
       "values": {
         "text_mm4k2vch": "Anoetic Labs LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11395,7 +11395,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13224947645",
       "name": "ForecastDesk - Microsystems Express Telecom",
-      "updatedAt": "2026-12-02T01:52:16Z",
+      "updatedAt": "2026-12-03T02:52:06Z",
       "values": {
         "text_mm4k2vch": "Microsystems Express Telecom",
         "color_mm4kmej3": "1-Needs Review",
@@ -11486,7 +11486,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13261982165",
       "name": "CC Space - ITRocket LLC",
-      "updatedAt": "2026-12-01T08:52:51Z",
+      "updatedAt": "2026-12-02T09:51:32Z",
       "values": {
         "text_mm4k2vch": "ITRocket LLC",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11609,7 +11609,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13374874349",
       "name": "Fluvia Wallet - Maouam Nodelab",
-      "updatedAt": "2026-12-01T15:51:40Z",
+      "updatedAt": "2026-12-02T16:51:58Z",
       "values": {
         "text_mm4k2vch": "Maouam Nodelab",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11642,7 +11642,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13392332045",
       "name": "Cohong - VN Capital",
-      "updatedAt": "2026-12-01T09:51:52Z",
+      "updatedAt": "2026-12-02T10:51:25Z",
       "values": {
         "text_mm4k2vch": "VN Capital",
         "color_mm4kmej3": "1-Needs Review",
@@ -11673,7 +11673,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-01T16:51:42Z",
+      "updatedAt": "2026-12-03T05:01:23Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11702,7 +11702,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-01T03:51:30Z",
+      "updatedAt": "2026-12-03T05:51:24Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11734,7 +11734,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13495001147",
       "name": "Edel Stocks - Edel Finance",
-      "updatedAt": "2026-12-02T01:52:31Z",
+      "updatedAt": "2026-12-03T02:52:15Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -11792,7 +11792,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13500835544",
       "name": "Cantumi - Cantumi",
-      "updatedAt": "2026-12-01T02:51:21Z",
+      "updatedAt": "2026-12-02T07:51:56Z",
       "values": {
         "text_mm4k2vch": "Cantumi",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11852,7 +11852,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13578255073",
       "name": "Jose (JOSE) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-01T15:51:52Z",
+      "updatedAt": "2026-12-02T16:52:28Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11877,7 +11877,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13589685830",
       "name": "Yessah Blessah (BLESSAH) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-01T19:51:22Z",
+      "updatedAt": "2026-12-02T20:51:26Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11902,7 +11902,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-01T09:52:14Z",
+      "updatedAt": "2026-12-03T05:01:24Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11928,7 +11928,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13650764370",
       "name": "BBNB - BitSafe Validator, LLC",
-      "updatedAt": "2026-12-01T17:51:25Z",
+      "updatedAt": "2026-12-02T17:51:51Z",
       "values": {
         "text_mm4k2vch": "BitSafe Validator, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11959,7 +11959,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664761382",
       "name": "Promorphic - Promorphic",
-      "updatedAt": "2026-12-01T06:51:46Z",
+      "updatedAt": "2026-12-02T06:52:58Z",
       "values": {
         "text_mm4k2vch": "Promorphic",
         "color_mm4kmej3": "1-Needs Review",
@@ -11991,7 +11991,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-01T06:51:54Z",
+      "updatedAt": "2026-12-02T06:53:18Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
         "color_mm4kmej3": "1-Needs Review",
@@ -12017,7 +12017,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13681743483",
       "name": "swap.monster - Noderun VIP",
-      "updatedAt": "2026-12-02T01:52:46Z",
+      "updatedAt": "2026-12-03T02:52:27Z",
       "values": {
         "text_mm4k2vch": "Noderun VIP",
         "color_mm4kmej3": "1-Needs Review",
@@ -12043,6 +12043,111 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4khbeg": "The repositories are private. The audited RFQ contract package (release 0.1.9) can be made readable to the Committee on request; the audit report is public (Q42).",
         "long_text_mm4kp5en": "https://drive.google.com/drive/folders/1aZhnTomGanpOvalxUJnfs4aHPwxJ4-vO",
         "long_text_mm7pyz6h": "Beyond trading crypto assets, we are actively bringing securities issuers to Canton, including SPVs, tokenized money market funds and real estate debt issuers, and acting as their distribution layer to institutions clients, and as a private secondary market for their assets."
+      }
+    },
+    {
+      "id": "13693104715",
+      "name": "USDC Native Support",
+      "updatedAt": "2026-12-02T21:57:46Z",
+      "values": {
+        "text_mm4k2vch": "Spencer Jaffe",
+        "color_mm4kmej3": "0-Locked+Needs Review",
+        "long_text_mm4kq322": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "122081b7026123e0fcc85448aef4a53967d7100f404adb3c0750522af9292fa8ef6d::12204689abf7374cd4a5a7edce2eaaa2db5bb9e01ea58f4aed97acf5bad29411b4aa",
+        "numeric_mm4k6919": "25.1",
+        "long_text_mm4km2s7": "Circle is a financial technology company that builds payment networks, digital assets, and blockchain infrastructure.",
+        "link_mm4kmq24": "https://www.usdc.com/",
+        "long_text_mm4k2537": "USDC is a stablecoin issued natively on Canton Network, pegged to the US dollar by fiat held in a bank account",
+        "long_text_mm5hgry2": "Yes, deployed on 38 blockchains. USDCx, a similar product, is also live on Canton currently",
+        "long_text_mm4k4y1h": "All users who want to engage in payments, trading, borrow/lend, and other on-chain",
+        "long_text_mm4k15bg": "Transactions, trading, borrow/lend, payments",
+        "long_text_mm4kh3fw": "It will be a prominent stablecoin in the ecosystem",
+        "long_text_mm4kfg50": "Yes. Activity Markers are being integrated by DA",
+        "long_text_mm4kxcm2": "1,000",
+        "long_text_mm4kvyjq": "Trading activity will generate multiple transactions",
+        "long_text_mm4k1cm0": "Super linear",
+        "long_text_mm4kfkwn": "The first users will be users of USDCx upon launch",
+        "long_text_mm4k6q73": "It will hinder adoption, as we want to use our rewards to grow USDC usage among Canton users.",
+        "long_text_mm4kwxt1": "Yes. We have freezing and blocklisting capabilities for sanctioned addresses"
+      }
+    },
+    {
+      "id": "13693128319",
+      "name": "Circle Mint, minting",
+      "updatedAt": "2026-12-03T02:51:12Z",
+      "values": {
+        "text_mm4k2vch": "Spencer Jaffe",
+        "color_mm4kmej3": "0-Locked+Needs Review",
+        "long_text_mm4kq322": "circle-reserve::1220dd65e02e5dac8e1c5265f9aaaa271d55da7e5f91941163c6dc22b909fd321356",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "12202fd4cd5adcf9b8208d3dad7220b5f2536d8a9af318ee94c8cf7c1aad58af51e7::1220b03eef57551c68905496d8574f4e4a6a6c2ed14c2dc1dba35976f5b71e69c8f0",
+        "numeric_mm4k6919": "25.2",
+        "long_text_mm4km2s7": "Circle is a financial technology company that builds payment networks, digital assets, and blockchain infrastructure.",
+        "long_text_mm4k2537": "Circle Mint provides an institutional on and offramp for native USDC on Canton",
+        "long_text_mm5hgry2": "Yes - 38 other blockchains",
+        "long_text_mm4k4y1h": "All institutions wanting to engage with USDC on Canton.",
+        "long_text_mm4k15bg": "Asset movement",
+        "long_text_mm4kh3fw": "It will be the on/offramp for institutions using USDC on Canton.",
+        "long_text_mm4kfg50": "Yes. Activity Markers are being integrated by DA",
+        "long_text_mm4kxcm2": "200",
+        "long_text_mm4kvyjq": "Teams minting or redeeming USDC in multiple batches",
+        "long_text_mm4k1cm0": "Super linear",
+        "long_text_mm4kfkwn": "Institutions building on Canton",
+        "long_text_mm4k6q73": "It will hinder adoption, as we want to use our rewards to grow USDC usage among Canton users.",
+        "long_text_mm4kwxt1": "Yes. It is a permissioned app"
+      }
+    },
+    {
+      "id": "13693129493",
+      "name": "KLIA - KLIA Finance",
+      "updatedAt": "2026-12-03T06:51:25Z",
+      "values": {
+        "text_mm4k2vch": "KLIA Finance",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "klia-validator-1::12209d9933219de449b7e9c34540de5158c8e962298214d0bbc7ef0cdc3193e2c099",
+        "color_mm4kpp3q": "Non-Issuer",
+        "long_text_mm4khjn6": "TBA",
+        "long_text_mm4km2s7": "Enterprise-grade staking and web3 infrastructure provider. Metatarz operates Node-as-a-Service (NaaS) Canton nodes, and builds non-custodial Canton applications including Metatarz Wallet and KLIA.",
+        "link_mm4kmq24": "https://klia.finance",
+        "long_text_mm4k2537": "KLIA provides fiat to crypto onramps and crypto to fiat offramps by +40 regulated partners in more than +180 countries and supporting +10 payments methods.",
+        "long_text_mm5hgry2": "Fiat to Crypto ramps are traditionally available in almost every major blockchain. This application fulfills a gap where most fiat to crypto onramps providers do not directly support Canton Network and we want to bring the market closer to Canton’s users.",
+        "long_text_mm4k4y1h": "Expected users will be regulated applications looking to integrate crypto ramps with compliance screens, KYC, payments and fees strategy handled by KLIA and also want to take profit from our partner fee share revenue program. Also, expected users include featured venues looking to retain the maximum amount of their users that are searching for quick liquidity options. Moreover, we envision retail users that want a quick, low fees fiat to crypto ramps in order to enter the Canton ecosystem without giving up on their preferred local payment methods. We also expect developers and builders looking for reliable CC funding that meets their standards, and finally institutional players that have unlocked higher limits and advantageous fees to meet with regulation and enter a competitive ramp market of regulated providers.",
+        "long_text_mm4k15bg": "Application rewards will be earned from app-submitted transactions when performing fiat to crypto ramps through KLIA venue such as asset deposits, withdrawals, and all asset conversions involving directly or indirectly CC. Also, when composing transactions involving multiple cip-56 compliant tokens.",
+        "long_text_mm4kh3fw": "In terms of high level operations, KLIA interacts with the ledger only using Token standard v2 modules. For example, it leverages Splice.Api.Token.AllocationInstructionV2 when creating Allocations and Settlements for DvP initiated transactions such as atomic swaps. Also, KLIA interacts with the ledger when providing liquidity and managing supported assets by means of the Splice.Api.Token.TransferInstructionV2 and TransferFactory_Transfer interfaces. In terms of technical operations, KLIA interacts with the ledger via gRPC client to handle party onboarding and party authorization, query of active user contracts for preapprovals and holdings balances, handle KLIA contract creation and manage user actions by exercising actions on user initiated ramps for the whole lifecycle of orders, settlements and executions. Also, KLIA interacts with the grpc Admin ledger to submit PartyToParticipant topology changes for its multi-hosted parties that enabled co-validation.",
+        "long_text_mm4kfg50": "No. In the current version, Activity Markers are generated as a result of moving CC assets and managed by the DSO. In a future version, rewards will be automated at the protocol level when traffic-based rewards are enabled.",
+        "long_text_mm4kxcm2": "1-10 txs / user",
+        "long_text_mm4kvyjq": "When performing simultaneous fiat to crypto onramps and crypto to fiat offramps to workaround limits imposed by ramp providers.",
+        "long_text_mm4k1cm0": "Overall, we expect them to scale sub linear. From our own experience, fiat to crypto ramps have a slightly different model than crypto to fiat ramps, as customers tend to use different destination addresses every time and for this reason, those tend to be scaled linearly.",
+        "long_text_mm4kfkwn": "Whitelisted institutional and retail stakers already staking to us and go-live dates are 2 weeks from approval date.",
+        "long_text_mm4k6q73": "Will difficult a lot deployment plans and customer adoption.",
+        "long_text_mm4kwxt1": "Yes. Users need to complete KYC/KYB with the regulated partner before submitting fiat-to-crypto and crypto-to-fiat ramps. Moreover, we implement an allow list for supported tokens and have hard capped limits in place for daily txs and volume. All users activity is monitored with real time telemetry and alerting infrastructure to ensure only valid ledger interactions."
+      }
+    },
+    {
+      "id": "13701596254",
+      "name": "Circle Mint, burning",
+      "updatedAt": "2026-12-03T06:51:12Z",
+      "values": {
+        "text_mm4k2vch": "Spencer Jaffe",
+        "color_mm4kmej3": "0-Locked+Needs Review",
+        "long_text_mm4kq322": "circle-reserve::122047d4f6f3194e8afbb659aafa7b5aa509876d82a6b82a1653bd4af130cb611362",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "12202fd4cd5adcf9b8208d3dad7220b5f2536d8a9af318ee94c8cf7c1aad58af51e7::1220b03eef57551c68905496d8574f4e4a6a6c2ed14c2dc1dba35976f5b71e69c8f0",
+        "numeric_mm4k6919": "25.2",
+        "long_text_mm4km2s7": "Circle is a financial technology company that builds payment networks, digital assets, and blockchain infrastructure.",
+        "long_text_mm4k2537": "Circle Mint provides an institutional on and offramp for native USDC on Canton",
+        "long_text_mm5hgry2": "Yes - 38 other blockchains",
+        "long_text_mm4k4y1h": "All institutions wanting to engage with USDC on Canton.",
+        "long_text_mm4k15bg": "Asset movement",
+        "long_text_mm4kh3fw": "It will be the on/offramp for institutions using USDC on Canton.",
+        "long_text_mm4kfg50": "Yes. Activity Markers are being integrated by DA",
+        "long_text_mm4kxcm2": "200",
+        "long_text_mm4kvyjq": "Teams minting or redeeming USDC in multiple batches",
+        "long_text_mm4k1cm0": "Super linear",
+        "long_text_mm4kfkwn": "Institutions building on Canton",
+        "long_text_mm4k6q73": "It will hinder adoption, as we want to use our rewards to grow USDC usage among Canton users.",
+        "long_text_mm4kwxt1": "Yes. It is a permissioned app"
       }
     }
   ]
