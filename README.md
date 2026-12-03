@@ -21,8 +21,8 @@ or has an unsupported type. Run regression tests with
 
 The direct `president-and-ceo.html` application page is restored as of
 October 20, 2026. Referral is required in both the browser and backend;
-Salary Expectations remains optional. The homepage still has no Jobs section,
-and `jobs.html` still displays "No current openings."
+Salary Expectations remains optional. The homepage does not link to Jobs;
+`jobs.html` and its role pages remain available by direct URL.
 The job description has been removed. A password gate now opens the application
 form, and the backend requires the shared password for every submission.
 
@@ -61,3 +61,9 @@ validation. A redirect to Monday would not preserve the Canton address.
 Avoid submitting real applicant information as test data. Both pages retain the
 site's noindex policy. Changes to the WorkForm are not automatically mirrored in
 this custom form; keep the shared question schema in sync.
+
+## Member calendar
+
+As of December 3, 2026, the member resources and committee pages no longer link
+to the member meetings calendar. `member-meetings.html` and its calendar setup
+remain intact for future use.

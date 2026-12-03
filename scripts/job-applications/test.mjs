@@ -673,7 +673,7 @@ test("direct CEO applications are restored without advertising the role on the h
   const deploy = readFileSync(new URL("../../.github/workflows/deploy-pages.yml", import.meta.url), "utf8");
   assert.doesNotMatch(deploy, /president-and-ceo\.html/);
   const home = readFileSync(new URL("../../index.html", import.meta.url), "utf8");
-  assert.match(home, /href="jobs\.html"/);
+  assert.doesNotMatch(home, /href="jobs\.html"/);
   assert.doesNotMatch(home, /president-and-ceo|President and CEO/);
   const jobs = readFileSync(new URL("../../jobs.html", import.meta.url), "utf8");
   assert.match(jobs, /href="country-manager-korea\.html"/);
