@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-02T03:15:57.035Z",
+  "generatedAt": "2026-12-03T07:58:16.036Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,24 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "c6d4de69-a9d4-49b6-bd7e-60b7af488ae6",
+      "changedAt": "2026-12-02T21:55:51.222Z",
+      "itemName": "Circle Mint, burning",
+      "itemId": "13701596254",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
+      "newValue": "circle-reserve::122047d4f6f3194e8afbb659aafa7b5aa509876d82a6b82a1653bd4af130cb611362"
+    },
+    {
+      "id": "2c537803-5b60-4b83-822f-87f1fd2641d8",
+      "changedAt": "2026-12-02T21:55:15.665Z",
+      "itemName": "Circle Mint, minting",
+      "itemId": "13693128319",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
+      "newValue": "circle-reserve::1220dd65e02e5dac8e1c5265f9aaaa271d55da7e5f91941163c6dc22b909fd321356"
+    },
     {
       "id": "d9ceb633-a2af-4dd9-b404-a74ac637af70",
       "changedAt": "2026-11-24T17:14:36.223Z",
@@ -174,24 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "1220a::1220a0e910668c66ee177c2e0f057fc0a418e749a920363e2415eb96855680b1e09e",
       "newValue": "12202::122025237d82b4e7657e45a8fed43d7bb00893750198f5e167b55afa8e9f2393eacb"
-    },
-    {
-      "id": "1f437151-056d-406c-9919-ef94f5adfabd",
-      "changedAt": "2026-11-11T15:55:25.707Z",
-      "itemName": "Ubyx Clearing",
-      "itemId": "12467825385",
-      "field": "Locking PartyIDs",
-      "previousValue": "12201::122018d3b91016d411f87614aa3190c8aebbe9470c2524011e1e5abc7aedd9c722ce",
-      "newValue": "12201::122018d3b91016d411f87614aa3190c8aebbe9470c2524011e1e5abc7aedd9c722ce, 1220c::1220c2b87939ea0be35b559c1cf7907169082d1e25227e859423ce122ae4e84e5afd"
-    },
-    {
-      "id": "ac301131-9a92-409b-989e-75e9565fa684",
-      "changedAt": "2026-11-09T21:52:46.817Z",
-      "itemName": "USYC - Circle",
-      "itemId": "12942533482",
-      "field": "Party ID for the Featured Application:",
-      "previousValue": "2d781524-5d36-450d-8ba7-183868bdbee0::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259",
-      "newValue": "2d781524-5d36-450d-8ba7-183868bdbee0::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197"
     }
   ]
 };
