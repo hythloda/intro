@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-03T07:58:16.036Z",
+  "generatedAt": "2026-12-04T15:11:03.460Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,42 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "7867c4f3-2377-44d4-af3d-5a2b47cecad1",
+      "changedAt": "2026-12-04T01:24:34.232Z",
+      "itemName": "KLIA - KLIA Finance",
+      "itemId": "13693129493",
+      "field": "Locking PartyIDs",
+      "previousValue": "TBA",
+      "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220d8baf8a8b0e5d73ffab01654a42b5425bdfce5ec82b940bfc1d2d86be36e63bd"
+    },
+    {
+      "id": "5e92a1c1-f9ca-4f22-9792-30dfaaa600d6",
+      "changedAt": "2026-12-03T22:52:50.919Z",
+      "itemName": "CC Space - ITRocket LLC",
+      "itemId": "13261982165",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
+      "newValue": ""
+    },
+    {
+      "id": "f3674527-4dbb-4bbd-8af1-1faa0da0ab8f",
+      "changedAt": "2026-12-03T20:37:19.276Z",
+      "itemName": "CC Space",
+      "itemId": "12467847773",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
+      "newValue": ""
+    },
+    {
+      "id": "27d6373f-f48e-4d2d-a269-1c83b41c9b48",
+      "changedAt": "2026-12-03T20:37:17.608Z",
+      "itemName": "CC Space",
+      "itemId": "13247411893",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
+      "newValue": ""
+    },
     {
       "id": "c6d4de69-a9d4-49b6-bd7e-60b7af488ae6",
       "changedAt": "2026-12-02T21:55:51.222Z",
@@ -156,42 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "",
       "newValue": "circle-validator-1::12203e481739809d9e69b31edbc5fb436741bfee5254766bd24acacda6ceae364582, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197"
-    },
-    {
-      "id": "d215ca2b-a7c6-4519-bc38-af0527874e4f",
-      "changedAt": "2026-11-18T21:57:32.614Z",
-      "itemName": "Supanova - SUPANOVA CORP",
-      "itemId": "13521841119",
-      "field": "Locking PartyIDs",
-      "previousValue": "We can get the lock from Cashen / Canton Strategic holdings quite quickly.",
-      "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220fe4861a651e04c713d5c8507857f214013ecea916437c5b04e129716a8b83aa1"
-    },
-    {
-      "id": "33fe793b-fcce-477e-956f-24ace8cdf719",
-      "changedAt": "2026-11-17T17:19:13.940Z",
-      "itemName": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "itemId": "12954184948",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220f7a9536dd3ac943688bff534eb25b28046b6660b1f579d2d0d0037dacc96dcac",
-      "newValue": ""
-    },
-    {
-      "id": "fddf8ce5-915a-4053-9d51-fb2e58275c55",
-      "changedAt": "2026-11-17T17:18:44.934Z",
-      "itemName": "eesee - eesee Ltd. (BVI-registered). Application operations supported by CoreOps Digital Corporation (operator of Canсore), an affiliated entity contributing the atomic-swap/bridging primitive.",
-      "itemId": "12743035486",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::12200255cb9526b82c134e1bfb2136f841c32af8a2df39e2e52a2c9f03da7a4afac1",
-      "newValue": ""
-    },
-    {
-      "id": "aea7623d-670e-44b0-845c-f5d3e4c71bf9",
-      "changedAt": "2026-11-12T12:39:53.720Z",
-      "itemName": "Denex Gas Station",
-      "itemId": "12467843225",
-      "field": "Locking PartyIDs",
-      "previousValue": "1220a::1220a0e910668c66ee177c2e0f057fc0a418e749a920363e2415eb96855680b1e09e",
-      "newValue": "12202::122025237d82b4e7657e45a8fed43d7bb00893750198f5e167b55afa8e9f2393eacb"
     }
   ]
 };
