@@ -103,8 +103,8 @@ test("sync includes all pages and new labels without hard-coded status values", 
   ]);
 });
 
-for (const title of ["FA Type", "Renamed application type"]) {
-  test(`sync publishes the approved FA Type column titled ${title}`, async (t) => {
+for (const title of ["FA Type", "Renamed application type", "Type (renamed FA Type)"]) {
+  test(`sync excludes the FA Type column titled ${title}`, async (t) => {
     const typeId = "color_mm8z4ket";
     const labels = ["Featured Asset-Moving App", "Basic Featured App", "Featured Asset", ""];
     const items = labels.map((label, index) => {
@@ -116,9 +116,10 @@ for (const title of ["FA Type", "Renamed application type"]) {
       statusColumn(), { id: typeId, title, type: "status" },
     ], items.slice(0, 2), items.slice(2)));
     assert.equal(result.status, 0, result.stderr);
-    assert.deepEqual(result.data.columns.map((column) => column.id), [statusId, typeId, "institution"]);
-    assert.equal(result.data.columns.find((column) => column.id === typeId).title, title);
-    assert.deepEqual(result.data.rows.map((row) => row.values[typeId] || ""), labels);
+    assert.deepEqual(result.data.columns.map((column) => column.id), [statusId, "institution"]);
+    assert.equal(result.data.rows.length, labels.length);
+    assert.ok(result.data.rows.every((row) => !Object.hasOwn(row.values, typeId)));
+    assert.doesNotMatch(result.source, /color_mm8z4ket|Featured Asset-Moving App|Basic Featured App|Featured Asset/);
     assert.equal(result.data.statusColumnId, statusId);
     assert.doesNotMatch(result.source, /PRIVATE_TEST_VALUE|synthetic-test-token|DVP Status|Status Internal Notes/);
   });

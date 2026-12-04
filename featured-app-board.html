@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site-chrome.css?v=footer-20260820e">
   <script src="assets/site-chrome.js?v=footer-20260820e" defer></script>
-  <script src="assets/featured-app-board-data.js?v=fa-type-20261119" defer></script>
+  <script src="assets/featured-app-board-data.js?v=remove-fa-type-20261204" defer></script>
   <title>Featured App Board | Canton Network</title>
 
   <style>
@@ -756,7 +756,8 @@
   <script>
     window.addEventListener("DOMContentLoaded", () => {
       const boardData = window.FEATURED_APP_BOARD_DATA || {};
-      const columns = Array.isArray(boardData.columns) ? boardData.columns : [];
+      const columns = (Array.isArray(boardData.columns) ? boardData.columns : [])
+        .filter((column) => column.id !== "color_mm8z4ket");
       const rows = Array.isArray(boardData.rows) ? boardData.rows : [];
       const text = (value) => String(value || "").trim();
       const lowered = (value) => text(value).toLowerCase();
