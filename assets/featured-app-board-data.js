@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-03T07:38:07.697Z",
+  "generatedAt": "2026-12-04T14:58:08.358Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -260,7 +260,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12611357082",
       "name": "Brale - USDA",
-      "updatedAt": "2026-11-24T17:13:45Z",
+      "updatedAt": "2026-12-04T14:45:52Z",
       "values": {
         "text_mm4k2vch": "Brale",
         "color_mm4kmej3": "6-Withdrawn",
@@ -333,7 +333,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12954184948",
       "name": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "updatedAt": "2026-12-02T08:51:53Z",
+      "updatedAt": "2026-12-04T09:51:37Z",
       "values": {
         "text_mm4k2vch": "Rapid Blockchain Technologies Ltd.",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -361,7 +361,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-03T05:00:19Z",
+      "updatedAt": "2026-12-04T11:03:53Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -852,7 +852,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-03T05:00:21Z",
+      "updatedAt": "2026-12-04T11:03:55Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1174,7 +1174,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-03T05:00:22Z",
+      "updatedAt": "2026-12-04T11:03:56Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1765,7 +1765,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-03T05:00:24Z",
+      "updatedAt": "2026-12-04T11:03:58Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2241,7 +2241,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-03T05:00:27Z",
+      "updatedAt": "2026-12-04T11:03:59Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2737,7 +2737,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-03T05:00:28Z",
+      "updatedAt": "2026-12-04T11:04:01Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3229,7 +3229,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-03T05:00:31Z",
+      "updatedAt": "2026-12-04T11:04:02Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3677,7 +3677,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-03T05:00:33Z",
+      "updatedAt": "2026-12-04T11:04:04Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3811,7 +3811,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-03T05:00:35Z",
+      "updatedAt": "2026-12-04T11:04:06Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4269,7 +4269,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-03T05:00:37Z",
+      "updatedAt": "2026-12-04T11:04:08Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4350,7 +4350,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-03T05:00:38Z",
+      "updatedAt": "2026-12-04T11:04:09Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4472,7 +4472,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-03T05:00:40Z",
+      "updatedAt": "2026-12-04T11:04:10Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4652,7 +4652,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-03T05:00:42Z",
+      "updatedAt": "2026-12-04T11:04:12Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4679,7 +4679,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-03T05:00:44Z",
+      "updatedAt": "2026-12-04T11:04:13Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -5995,13 +5995,12 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847773",
       "name": "CC Space",
-      "updatedAt": "2026-10-12T00:04:45Z",
+      "updatedAt": "2026-12-03T20:37:19Z",
       "values": {
         "text_mm4k2vch": "ITRocket LLC",
         "color_mm4kmej3": "7-Closed-new-process",
         "long_text_mm4kq322": "ITRocket-validator-1::12200ac965a56eff577aa6754516dbc0dd07265a0bf9361466c573e71ab7491ec369",
         "color_mm4kpp3q": "Non-Issuer",
-        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
         "numeric_mm4k6919": "5.0",
         "long_text_mm4km2s7": "ITRocket LLC is an enterprise-grade infrastructure and tooling provider for various blockchain ecosystems, with over 5 years of operational experience. We develop products and services for node operators, developers, and analysts, including explorers, analytics dashboards, indexers with custom API endpoints, and data services, tailored to the specific needs of the project. We have built a strong reputation as a trusted contributor across the ecosystems we support.",
         "link_mm4kd0hk": "https://server-4.itrocket.net/cc_space/",
@@ -6028,13 +6027,12 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13247411893",
       "name": "CC Space",
-      "updatedAt": "2026-11-18T16:22:38Z",
+      "updatedAt": "2026-12-03T20:37:17Z",
       "values": {
         "text_mm4k2vch": "ITRocket LLC",
         "color_mm4kmej3": "6-Withdrawn",
         "long_text_mm4kq322": "ITRocket-validator-1::12200ac965a56eff577aa6754516dbc0dd07265a0bf9361466c573e71ab7491ec369",
         "color_mm4kpp3q": "Non-Issuer",
-        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
         "numeric_mm4k6919": "5.0",
         "long_text_mm4km2s7": "ITRocket LLC is an enterprise-grade infrastructure and tooling provider for various blockchain ecosystems, with over 5 years of operational experience. We develop products and services for node operators, developers, and analysts, including explorers, analytics dashboards, indexers with custom API endpoints, and data services, tailored to the specific needs of the project. We have built a strong reputation as a trusted contributor across the ecosystems we support.",
         "link_mm4kd0hk": "https://server-4.itrocket.net/cc_space/",
@@ -6286,7 +6284,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-03T05:00:47Z",
+      "updatedAt": "2026-12-04T11:04:14Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6843,7 +6841,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-03T05:00:49Z",
+      "updatedAt": "2026-12-04T13:00:36Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6902,7 +6900,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-03T05:00:51Z",
+      "updatedAt": "2026-12-04T13:00:37Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6929,7 +6927,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-03T05:00:52Z",
+      "updatedAt": "2026-12-04T13:00:39Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6989,7 +6987,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-03T05:00:54Z",
+      "updatedAt": "2026-12-04T13:00:41Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7602,7 +7600,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-03T05:00:56Z",
+      "updatedAt": "2026-12-04T13:00:42Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7658,7 +7656,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-03T05:00:59Z",
+      "updatedAt": "2026-12-04T13:00:44Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7687,7 +7685,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-03T05:01:02Z",
+      "updatedAt": "2026-12-04T13:00:47Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -7966,7 +7964,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834277",
       "name": "Kairo",
-      "updatedAt": "2026-11-20T20:19:16Z",
+      "updatedAt": "2026-12-03T18:54:47Z",
       "values": {
         "text_mm4k2vch": "ANGELHACK PTE. LTD.",
         "color_mm4kmej3": "2-Approved",
@@ -8081,7 +8079,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-03T05:01:04Z",
+      "updatedAt": "2026-12-04T13:00:50Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8583,7 +8581,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-03T05:01:06Z",
+      "updatedAt": "2026-12-04T13:00:53Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8643,7 +8641,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-03T05:01:09Z",
+      "updatedAt": "2026-12-04T13:00:58Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8704,7 +8702,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-03T05:01:11Z",
+      "updatedAt": "2026-12-04T13:00:59Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9568,7 +9566,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-03T05:01:12Z",
+      "updatedAt": "2026-12-04T13:01:01Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9923,7 +9921,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-03T05:01:14Z",
+      "updatedAt": "2026-12-04T13:01:02Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10755,7 +10753,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-03T05:01:16Z",
+      "updatedAt": "2026-12-04T13:01:05Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10848,7 +10846,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-03T05:01:17Z",
+      "updatedAt": "2026-12-04T13:01:06Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10909,7 +10907,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13023350809",
       "name": "Zabpay - DSRV",
-      "updatedAt": "2026-12-02T08:52:46Z",
+      "updatedAt": "2026-12-04T09:52:05Z",
       "values": {
         "text_mm4k2vch": "DSRV",
         "color_mm4kmej3": "1-Needs Review",
@@ -10971,7 +10969,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13036463016",
       "name": "P2P Company - P2P Company",
-      "updatedAt": "2026-12-02T18:51:24Z",
+      "updatedAt": "2026-12-04T13:51:12Z",
       "values": {
         "text_mm4k2vch": "P2P Company",
         "color_mm4kmej3": "1-Needs Review",
@@ -11001,7 +10999,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13046640623",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-03T02:51:34Z",
+      "updatedAt": "2026-12-04T03:51:23Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "1-Needs Review",
@@ -11031,7 +11029,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-03T05:01:19Z",
+      "updatedAt": "2026-12-04T13:01:09Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11187,7 +11185,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13122710944",
       "name": "OneSwap Launchpad - SatsTerminal",
-      "updatedAt": "2026-12-02T08:53:03Z",
+      "updatedAt": "2026-12-04T09:52:14Z",
       "values": {
         "text_mm4k2vch": "SatsTerminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11278,7 +11276,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-03T05:01:21Z",
+      "updatedAt": "2026-12-04T13:01:10Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11335,7 +11333,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13202966648",
       "name": "Meriq - Anoetic Labs LLC",
-      "updatedAt": "2026-12-03T02:51:55Z",
+      "updatedAt": "2026-12-04T03:51:43Z",
       "values": {
         "text_mm4k2vch": "Anoetic Labs LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11395,7 +11393,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13224947645",
       "name": "ForecastDesk - Microsystems Express Telecom",
-      "updatedAt": "2026-12-03T02:52:06Z",
+      "updatedAt": "2026-12-04T03:51:52Z",
       "values": {
         "text_mm4k2vch": "Microsystems Express Telecom",
         "color_mm4kmej3": "1-Needs Review",
@@ -11486,14 +11484,13 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13261982165",
       "name": "CC Space - ITRocket LLC",
-      "updatedAt": "2026-12-02T09:51:32Z",
+      "updatedAt": "2026-12-03T22:52:50Z",
       "values": {
         "text_mm4k2vch": "ITRocket LLC",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "4-No",
         "color_mm8z4ket": "Basic Featured App",
         "long_text_mm4kq322": "ITRocket-validator-1::12200ac965a56eff577aa6754516dbc0dd07265a0bf9361466c573e71ab7491ec369",
         "color_mm4kpp3q": "Non-Issuer",
-        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
         "numeric_mm4k6919": "5.0",
         "long_text_mm4km2s7": "ITRocket is a software development team building explorers, analytics tools and DaaS solutions for blockchain ecosystems, tailored to each project's needs. Since 2022, we've shipped products used by node operators, developers and analysts across 40+ networks, including Monad, Cosmos Hub, Celestia and NEAR. Behind these products, we run our own indexers with full archival history, custom API endpoints, as well as monitoring and alerting services. Our goal is to provide solutions that make blockchain easier to adopt and bring it into everyday life.",
         "link_mm4kd0hk": "https://server-4.itrocket.net/cc_space/",
@@ -11609,10 +11606,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13374874349",
       "name": "Fluvia Wallet - Maouam Nodelab",
-      "updatedAt": "2026-12-02T16:51:58Z",
+      "updatedAt": "2026-12-03T19:00:16Z",
       "values": {
         "text_mm4k2vch": "Maouam Nodelab",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "4-No",
         "color_mm8z4ket": "Basic Featured App",
         "long_text_mm4kq322": "fluvia-wallet::12206cd9dd2bb762d09590b47d1a810d3db3775028627f75212977f7d691ad5950be",
         "color_mm4kpp3q": "Non-Issuer",
@@ -11642,7 +11639,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13392332045",
       "name": "Cohong - VN Capital",
-      "updatedAt": "2026-12-02T10:51:25Z",
+      "updatedAt": "2026-12-04T11:51:31Z",
       "values": {
         "text_mm4k2vch": "VN Capital",
         "color_mm4kmej3": "1-Needs Review",
@@ -11673,7 +11670,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-03T05:01:23Z",
+      "updatedAt": "2026-12-04T13:01:13Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11702,7 +11699,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-03T05:51:24Z",
+      "updatedAt": "2026-12-04T06:51:29Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11734,7 +11731,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13495001147",
       "name": "Edel Stocks - Edel Finance",
-      "updatedAt": "2026-12-03T02:52:15Z",
+      "updatedAt": "2026-12-04T03:52:01Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -11792,10 +11789,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13500835544",
       "name": "Cantumi - Cantumi",
-      "updatedAt": "2026-12-02T07:51:56Z",
+      "updatedAt": "2026-12-03T18:37:10Z",
       "values": {
         "text_mm4k2vch": "Cantumi",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "4-No",
         "color_mm8z4ket": "Basic Featured App",
         "long_text_mm4kq322": "cantumi-validator-1::1220569a49ddd835810f0b692c9c2703e69c8fbe2b009646b1743fde66837612997b",
         "color_mm4kpp3q": "Non-Issuer",
@@ -11852,7 +11849,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13578255073",
       "name": "Jose (JOSE) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-02T16:52:28Z",
+      "updatedAt": "2026-12-03T17:51:46Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11877,7 +11874,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13589685830",
       "name": "Yessah Blessah (BLESSAH) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-02T20:51:26Z",
+      "updatedAt": "2026-12-03T21:51:32Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11902,7 +11899,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-03T05:01:24Z",
+      "updatedAt": "2026-12-04T13:01:15Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11928,7 +11925,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13650764370",
       "name": "BBNB - BitSafe Validator, LLC",
-      "updatedAt": "2026-12-02T17:51:51Z",
+      "updatedAt": "2026-12-03T18:51:55Z",
       "values": {
         "text_mm4k2vch": "BitSafe Validator, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11959,7 +11956,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664761382",
       "name": "Promorphic - Promorphic",
-      "updatedAt": "2026-12-02T06:52:58Z",
+      "updatedAt": "2026-12-04T08:51:39Z",
       "values": {
         "text_mm4k2vch": "Promorphic",
         "color_mm4kmej3": "1-Needs Review",
@@ -11991,7 +11988,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-02T06:53:18Z",
+      "updatedAt": "2026-12-04T09:51:20Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
         "color_mm4kmej3": "1-Needs Review",
@@ -12017,7 +12014,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13681743483",
       "name": "swap.monster - Noderun VIP",
-      "updatedAt": "2026-12-03T02:52:27Z",
+      "updatedAt": "2026-12-04T13:51:22Z",
       "values": {
         "text_mm4k2vch": "Noderun VIP",
         "color_mm4kmej3": "1-Needs Review",
@@ -12048,10 +12045,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693104715",
       "name": "USDC Native Support",
-      "updatedAt": "2026-12-02T21:57:46Z",
+      "updatedAt": "2026-12-04T14:42:24Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "2-Approved",
         "long_text_mm4kq322": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
         "color_mm4kpp3q": "Asset Issuer",
         "long_text_mm4khjn6": "122081b7026123e0fcc85448aef4a53967d7100f404adb3c0750522af9292fa8ef6d::12204689abf7374cd4a5a7edce2eaaa2db5bb9e01ea58f4aed97acf5bad29411b4aa",
@@ -12075,10 +12072,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693128319",
       "name": "Circle Mint, minting",
-      "updatedAt": "2026-12-03T02:51:12Z",
+      "updatedAt": "2026-12-04T14:31:39Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "2-Approved",
         "long_text_mm4kq322": "circle-reserve::1220dd65e02e5dac8e1c5265f9aaaa271d55da7e5f91941163c6dc22b909fd321356",
         "color_mm4kpp3q": "Asset Issuer",
         "long_text_mm4khjn6": "12202fd4cd5adcf9b8208d3dad7220b5f2536d8a9af318ee94c8cf7c1aad58af51e7::1220b03eef57551c68905496d8574f4e4a6a6c2ed14c2dc1dba35976f5b71e69c8f0",
@@ -12101,13 +12098,14 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693129493",
       "name": "KLIA - KLIA Finance",
-      "updatedAt": "2026-12-03T06:51:25Z",
+      "updatedAt": "2026-12-04T03:01:01Z",
       "values": {
         "text_mm4k2vch": "KLIA Finance",
-        "color_mm4kmej3": "1-Needs Review",
+        "color_mm4kmej3": "0-Locked+Needs Review",
         "long_text_mm4kq322": "klia-validator-1::12209d9933219de449b7e9c34540de5158c8e962298214d0bbc7ef0cdc3193e2c099",
         "color_mm4kpp3q": "Non-Issuer",
-        "long_text_mm4khjn6": "TBA",
+        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::1220d8baf8a8b0e5d73ffab01654a42b5425bdfce5ec82b940bfc1d2d86be36e63bd",
+        "numeric_mm4k6919": "5.0",
         "long_text_mm4km2s7": "Enterprise-grade staking and web3 infrastructure provider. Metatarz operates Node-as-a-Service (NaaS) Canton nodes, and builds non-custodial Canton applications including Metatarz Wallet and KLIA.",
         "link_mm4kmq24": "https://klia.finance",
         "long_text_mm4k2537": "KLIA provides fiat to crypto onramps and crypto to fiat offramps by +40 regulated partners in more than +180 countries and supporting +10 payments methods.",
@@ -12127,10 +12125,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13701596254",
       "name": "Circle Mint, burning",
-      "updatedAt": "2026-12-03T06:51:12Z",
+      "updatedAt": "2026-12-04T14:31:39Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
-        "color_mm4kmej3": "0-Locked+Needs Review",
+        "color_mm4kmej3": "2-Approved",
         "long_text_mm4kq322": "circle-reserve::122047d4f6f3194e8afbb659aafa7b5aa509876d82a6b82a1653bd4af130cb611362",
         "color_mm4kpp3q": "Asset Issuer",
         "long_text_mm4khjn6": "12202fd4cd5adcf9b8208d3dad7220b5f2536d8a9af318ee94c8cf7c1aad58af51e7::1220b03eef57551c68905496d8574f4e4a6a6c2ed14c2dc1dba35976f5b71e69c8f0",
@@ -12148,6 +12146,37 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4kfkwn": "Institutions building on Canton",
         "long_text_mm4k6q73": "It will hinder adoption, as we want to use our rewards to grow USDC usage among Canton users.",
         "long_text_mm4kwxt1": "Yes. It is a permissioned app"
+      }
+    },
+    {
+      "id": "13713910427",
+      "name": "ARU — Acua Reserve Unit - Vantara International Ltd. (BVI 2213692) t/a Lanthic",
+      "updatedAt": "2026-12-04T11:51:21Z",
+      "values": {
+        "text_mm4k2vch": "Vantara International Ltd. (BVI 2213692) t/a Lanthic",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "aru-provider::122038060ff4a3fec14dfbc42056d241d51023c7b2b3768a137ce8c1c232a44b0dbb",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "Provided by Canton Strategic Holdings (CSH), which supplies the 25,000,000 CC under a loan and holds the locking party. We will notify operations@canton.foundation of its PartyID on allocation.",
+        "long_text_mm4km2s7": "ARU tokenizes allocated physical metal on Canton. Each token is a claim on named metal in an LME-certified warehouse, held against a warrant: one ARU-CU token is one kilogram of LME Grade A copper. Copper launches first and tin second, both requested by the Temple listing venue; rare and critical metals follow. The metal is stored under allocated-storage agreements with BFI (Switzerland) and Safe House (Singapore), and for copper under a services agreement with Glencore International AG. Custodians hold possession, never title, and may not lend, pledge or re-hypothecate it. Three entities, one job each: (1) Vantara International Ltd. (BVI 2213692), the applicant, issues and redeems the tokens, procures the reserve and administers redemption. It holds no title to the reserve and takes no market positions. (2) Acua Reserve Foundation (Panama, Folio N° 25066906) holds legal title to the reserve and is the named client under every custody agreement. (3) Hawkrel Inc. (BVI) publishes the index methodology. It has no operating role and never holds or trades reserve assets. No entity controls both the methodology and the assets. On-ledger, aru-issuer acts for Vantara and aru-reserve for the Foundation, so issuing tokens and holding the reserve sit with different legal persons. aru-provider, the party this designation attaches to, also acts for Vantara. It is kept separate from aru-issuer so that the key writing activity markers every day is not the key that signs holdings. Founders and Responsible Persons: Christoph Richter and Chayan Asliyalfani.",
+        "link_mm4kd0hk": "https://www.arureserve.com",
+        "link_mm4kmq24": "https://www.arureserve.com",
+        "link_mm4krmse": "https://apcanton.arureserve.com/markers#testing",
+        "long_text_mm4k2537": "ARU issues tokenized claims on allocated physical metal held in LME-certified warehouses against warrants. One ARU-CU token is one kilogram of LME Grade A copper, with legal title to the reserve held by a Panama foundation separate from the issuer, and custody held by independent third parties who hold possession but never title. Authorized Participants mint and redeem at NAV; holders hold a claim on named metal, not on the issuer's balance sheet. The reserve attestation and the holding sit in the same ledger, which is why it is built on Canton.",
+        "long_text_mm5hgry2": "No. ARU has not been deployed on another blockchain or in any other production environment. MainNet, 2026-12-03, is its first production deployment. The package has run on DevNet since 2026-11-03 and on TestNet since 2026-11-08, and the MainNet deployment carries the byte-identical package id both test networks already vet.",
+        "long_text_mm4k4y1h": "Institutional. We are not targeting retail. - Authorized Participants are the primary-market users: they mint and redeem at NAV under full KYB, bear price execution, FX and market-timing risk, and capture the NAV premium and discount arbitrage. They must be independent of the group — a related-party AP would make \"the issuer never trades\" a formality rather than a fact. - Institutional holders seeking physical industrial-metal exposure that settles on a ledger rather than through warehouse paper. One ARU-CU token is one kilogram of LME Grade A copper, and redemption is at warrant scale, which sets the practical floor on who this is for. - Venues, where the instruments are listed. A settlement on a venue moves holdings on our registry, so it is an economic event we mark under our own right;",
+        "long_text_mm4k15bg": "One marker per completed economic event on our own party. There are four kinds of event: 1. Primary mint. An Authorized Participant deposits the settlement asset and receives the instrument. Collateral locked, NAV and reserve attestation checked, token minted — in one atomic transaction. 2. Redemption. The instrument is locked and burned; the settlement asset is released. 3. Secondary transfer. A Canton Token Standard transfer. 4. Basket settlement. A multi-metal transfer settles as several legs, one per metal. We claim one marker per leg, because each leg is a separate economic event: a different metal, a different warehouse, a different attestation, and separately redeemable at warrant scale. A leg that could not be redeemed on its own would not be claimed for. How these four map onto the evidence: the report prints three categories, not four. The classifier names mint, transfer and redemption, so a basket settlement leg is counted as a transfer, and no artefact this tooling produces prints a settlement count. In the DevNet figures below, the settled-allocation legs sit inside the transfer total. They stay individually identifiable, because each leg carries its own event key, so the split can be produced on request. We would rather state the mapping than leave a reviewer to find prose with four categories against a report with three. How much each event earns. The marker's weight is the band the amount moved falls in. Amounts are in the instrument's own units — ARU-CU is one token = one kilogram of LME Grade A copper — so the weight is recomputable by anyone from public ledger history, with no price feed and no input from us. Amount moved: Marker weight; ≥ 100,000 kg (≥ 100 tonnes): 179.0; ≥ 10,000 kg: 120.0; ≥ 1,000 kg (≥ 1 tonne): 81.0; ≥ 100 kg: 40.0; anything above zero: 18.0. The table is a step function with a ceiling: weight spans under 10× across it while the amounts it covers span six orders of magnitude, so no single large settlement can outweigh a la...",
+        "long_text_mm4kh3fw": "ARU is a commodity reserve token. Allocated physical metal held in LME-certified warehouses against warrants, backed 1:1, under allocated-storage agreements with BFI (Switzerland) and Safe House (Singapore), with the reserve holder as named client. Copper is stored under a services agreement with Glencore International AG, which pays warehouse rent and insures the metal, holds it as agent and bailee, and owes no duty to holders. Authorized Participants mint and redeem against the reserve. Transfers use the Canton Token Standard. Why this asset: 1. Commodity exposure is the asset class Canton is missing. The network carries tokenized treasuries, deposit tokens, money market funds and credit — every one of them a financial claim. ARU is a claim on a tonne of metal in a bonded warehouse. 2. The asset has a physical audit trail: a named metal, an LME-certified warehouse, a warrant against it, and a named attestor who signs for the quantity. 3. We serve industrial metals, one metal per instrument: one warrant, one attestation, one thing to verify. ARU-CU, copper cathode, is the first instrument. ARU-SN, tin, is the second. Both were requested by Temple, a prospective listing venue, which is what set the order. 4. The range covers most of the market. Our custody and supply partners reach most base metals and most rare metals, so further instruments are a question of demand rather than capability. 5. Rare and critical metals follow. No tokenized instrument for them exists, and provenance — where the material came from — is the question their buyers most need answered and can least verify. 6. ARU itself is then an asset: a multi-metal reserve unit composed of the single-metal instruments, each leg individually redeemable. Backing does not decay. Every token is backed 1:1 for the life of the instrument. Custody and insurance are funded from the spread between the buying and selling price, not deducted from the metal, so the claim per token does not shrink over time the wa...",
+        "long_text_mm4kfg50": "Activity Markers. How they are integrated: 1. One marker per completed economic event — a mint, a redemption, or a transfer. Never per API call, and never for a proposal, a lock, a returned allocation, a cache refresh or a health check. The marker-to-event ratio is therefore a fixed 1:1 and anyone can check it. 2. A settled transfer emits two holdings changes and is counted once. Movements with an ARU party at both ends are excluded as internal activity. 3. Weight comes from a published table applied to the amount moved, never from a judgement. The amount is a field on the holdings-change event, in kilograms of metal. The table is a step function, so a large settlement earns under 10× what the smallest does. There is no oracle, no NAV and no off-ledger input anywhere in the reward path. 4. Markers are submitted four to a transaction, each naming exactly one event. The ledger runs them atomically, so a submission cannot leave weight half-claimed. 5. A marker carries four fields: DSO, provider, beneficiary and weight. It holds no amount and no reference to the event it is claimed for, so the link from a marker to an economic event is ours to impose and ours to evidence. That is why we publish the counting rule as a single standalone source file with its test suite: run against the same ledger updates, it reproduces every weight we claim, event by event. 6. Mint and redemption originate from Authorized Participants against real collateral. Every mint checks NAV and the reserve attestation atomically, so no token can exist without collateral behind it. 7. Authorized Participants are onboarded under full KYB. Secondary holdings carry no transfer restrictions. 8. We do not rely on the validator faucet. 9. We will provide the reconciliation — events, markers, bands and weight — on request, and accept an ongoing condition requiring one marker per economic event and the published table to hold. If the Committee prefers a different table, we will adopt it; the mechanism do...",
+        "long_text_mm4kxcm2": "Expected daily transactions, per user. Our users are of two kinds and the answer differs. One to two transactions per user per day, for either kind of user. - Per Authorized Participant: one to two a day. An AP mints or redeems in a scheduled settlement window — one scheduled window a day, with additional windows on demand. - Per holder: one to two a day when active, and none on most days. A transfer occurs when a holding changes hands. The per-user figure is stable; the user count is what moves. At launch the Authorized Participant is effectively our only user, so one to two transactions a day is also our total. Once the instrument is listed on Temple the AP is no longer our only user — holders transact on the venue — and our total rises with the user count, not with the per-user rate. How the listing is counted, stated explicitly because it is the obvious place for a reviewer to look for double counting. When a trade on Temple settles, the settlement moves holdings on our registry, so under the rule above that settlement is one economic event carrying one marker, under our own Featured Application right. The trade itself — order matching and price discovery — is Temple's activity under its own rights; it holds three on MainNet, verified against the live featured-app scan on 2026-11-17. These are two rights for two roles, not one event claimed twice by one party: the venue for execution, the issuer for issuance and registry of the asset moved. The protocol provides for exactly this — separate featured app rights are independent and additive — and it is already observed between featured applications on MainNet. What keeps it bona fide is the same rule as everywhere else. One marker per settlement on our registry, never per trade, order or quote. Movements between parties we control are excluded. Any share owed to the venue is paid as an on-ledger beneficiary split on our own markers, weights summing to 1.0",
+        "long_text_mm4kvyjq": "When a settlement window closes inside a round, an AP's mint and a redemption can land in the same round. A multi-metal basket settlement also settles as several legs, each its own economic event.",
+        "long_text_mm4k1cm0": "How transactions scale with the customer base: linearly. Primary activity is proportional to Authorized Participant count and to the number of settlement windows; secondary activity is proportional to holders. Nothing in the design makes an additional customer generate disproportionate traffic, and nothing batches across customers. For scale context, not as a projection of launch: two established providers on this network are independently measured at 516 and 564 markers a day. Markers are submitted four to a transaction, so that is on the order of 130 transactions a day. We state it as the shape of a mature issuer on Canton rather than as our first fortnight, which will be far below it. This sits inside the validator's free write allowance, so we buy no traffic to submit markers.",
+        "long_text_mm4kfkwn": "G20 (Authorized Participant) and Temple (listing venue). Target go-live: 14 December 2026.",
+        "long_text_mm4k6q73": "We would not ship. That is the direct answer, and we would rather give it than a softer one that is less true. It needs reconciling with our \"No\" to relying on app rewards to operate the business, because the two answers look opposed and are not. The business does not depend on reward revenue: revenue is the management fee and the redemption fee, and neither is denominated in or dependent on Canton Coin. If this instrument were running anywhere, the fee model would carry it. That is what the \"No\" means — our P&L does not have a line that fails when a reward weight is reduced, which is also why a Committee adjusting our weight is a risk we can absorb rather than an existential one. What the designation decides is not whether the business works. It is whether it runs here. A reserve-backed instrument is deliberately low in transaction count — scheduled primary-market windows, not continuous trading — and running a validator and a settlement path for that volume without any activity-based offset does not close on this network specifically. Undesignated, we would build the instrument on infrastructure where that cost does not arise, which is the outcome neither we nor the network wants: Canton is where an allocated-metal reserve belongs, because the custody attestation and the holding can sit in the same ledger. The designation is what makes the right venue also the viable one.",
+        "long_text_mm4kwxt1": "Yes. Five, and the first four are enforced by code rather than by policy. 1. Self-dealing is excluded structurally. A movement with an ARU party at both ends is not an economic event and is never claimed for. Neither are locks, returns, proposals, allocation withdrawals, cache refreshes or health checks. One marker per completed economic event, and an economic event is a holdings change carrying at least one transfer leg. 2. The tool refuses to submit on any anomaly or orphan. It does not warn and proceed. If the ledger shows something the rule cannot classify, nothing is claimed until that is resolved. 3. Over-claiming is self-detected. Exclusions were demonstrated against real ledger history rather than against fixtures: naming a counterparty as affiliated drops the mints and redemptions it was party to, and the reconciliation then correctly reports a failure, because weight already minted exceeds what the rule requires. The tool catches us, not just others. 4. Markers are idempotent. An event already claimed for cannot be claimed for again, so history cannot be re-mined when a rule changes. This is why our own DevNet reconciliation does not currently balance — see the evidence section. We accepted that cost deliberately. 5. The weighting removes the incentive to inflate. The band table is a step function with a ceiling: weight spans under 10× while the amounts it covers span six orders of magnitude, so no single large settlement can outweigh a large number of ordinary ones. Splitting or inflating a settlement gains nothing. Separately, the ledger itself refuses the economically false cases: a mint beyond attested reserves is rejected, an attestation not published by the attestor party is rejected, and no party can redeem another party's holding. Each is pinned by a named test in our suite, and a mutation check confirms the guard is load-bearing — 40 deliberate breakages of named invariants, 40 caught.",
+        "long_text_mm4khbeg": "Private today; open-sourced on approval of this application. The activity-marker counting rule and its test suite are already published at https://apcanton.arureserve.com/markers#testing",
+        "long_text_mm4kp5en": "https://www.arureserve.com",
+        "long_text_mm7pyz6h": "One featured party, one lock, every instrument. FeaturedAppRight carries dso, provider and activityWeight, with no instrument field, and the Featured App Locking FAQ applies the requirement per PartyID. The right is requested for one party, aru-provider, and every instrument we issue is issued from one party, aru-issuer — ARU-CU, ARU-SN, the rare and critical metals that follow, and the ARU basket itself — so one right and one 25,000,000 CC lock cover all of them, present and future. What is being granted is therefore a right to a single provider party whose instrument set will grow. If the Committee reads the requirement differently and expects a party and a lock per instrument, we would rather establish that now than after the first additional metal. What we accept as conditions. Completion and publication of an independent third-party audit on approval; a review of our actual activity once the application has been live fourteen days; an ongoing condition on our marker-to-event ratio; and withdrawal of the designation if any of them is not met. Regulatory status of the applicant: BVI business company (registration 2213692). Not licensed by or registered with a financial services regulator, and no licence or registration is required for issuing and redeeming the instruments as structured."
       }
     }
   ]
