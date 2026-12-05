@@ -1,5 +1,5 @@
 window.COMMITTEE_COMPANIES_DATA = {
-  "generatedAt": "2026-12-04T15:19:26.161Z",
+  "generatedAt": "2026-12-05T15:55:13.286Z",
   "committees": {
     "faAccountability": {
       "label": "Featured Application Accountability Committee",
@@ -254,6 +254,7 @@ window.COMMITTEE_COMPANIES_DATA = {
         "Digital Asset (Switzerland) GmbH",
         "Euroclear",
         "Fairmint Inc",
+        "Goldman Sachs & Co. LLC",
         "IntellectEU",
         "International Swaps and Derivatives Association",
         "Kaiko",
