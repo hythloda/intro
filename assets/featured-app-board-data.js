@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-04T14:58:08.358Z",
+  "generatedAt": "2026-12-05T15:43:49.206Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -328,7 +328,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12954184948",
       "name": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "updatedAt": "2026-12-04T09:51:37Z",
+      "updatedAt": "2026-12-05T10:51:24Z",
       "values": {
         "text_mm4k2vch": "Rapid Blockchain Technologies Ltd.",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -355,7 +355,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-04T11:03:53Z",
+      "updatedAt": "2026-12-04T20:51:31Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -840,7 +840,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-04T11:03:55Z",
+      "updatedAt": "2026-12-05T10:51:33Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1584,7 +1584,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12942533482",
       "name": "USYC - Circle",
-      "updatedAt": "2026-11-27T19:19:55Z",
+      "updatedAt": "2026-12-04T19:16:30Z",
       "values": {
         "text_mm4k2vch": "Circle",
         "color_mm4kmej3": "2-Approved",
@@ -2041,7 +2041,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769391755",
       "name": "Helvex - Helvex (Dream Capital LLC)",
-      "updatedAt": "2026-11-27T21:53:25Z",
+      "updatedAt": "2026-12-04T22:09:00Z",
       "values": {
         "text_mm4k2vch": "Helvex (Dream Capital LLC)",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2141,7 +2141,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832753",
       "name": "iCanMonitor",
-      "updatedAt": "2026-11-27T22:27:43Z",
+      "updatedAt": "2026-12-04T22:43:35Z",
       "values": {
         "text_mm4k2vch": "ALUM LABS",
         "color_mm4kmej3": "6-Withdrawn",
@@ -2279,7 +2279,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832779",
       "name": "DecMan",
-      "updatedAt": "2026-11-27T23:00:56Z",
+      "updatedAt": "2026-12-04T23:17:26Z",
       "values": {
         "text_mm4k2vch": "Bitsafe",
         "color_mm4kmej3": "2-Approved",
@@ -2503,7 +2503,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838288",
       "name": "Cantara",
-      "updatedAt": "2026-11-27T23:52:35Z",
+      "updatedAt": "2026-12-05T00:10:02Z",
       "values": {
         "text_mm4k2vch": "The Tie",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -2523,7 +2523,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854324",
       "name": "Thetamarkets",
-      "updatedAt": "2026-11-27T23:52:37Z",
+      "updatedAt": "2026-12-05T00:10:05Z",
       "values": {
         "text_mm4k2vch": "Thetanuts Asset Corp",
         "color_mm4kmej3": "5-Revoked",
@@ -6280,7 +6280,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825410",
       "name": "Metra (by HydraX)",
-      "updatedAt": "2026-11-28T14:58:27Z",
+      "updatedAt": "2026-12-04T15:45:27Z",
       "values": {
         "text_mm4k2vch": "HydraX",
         "color_mm4kmej3": "2-Approved",
@@ -10677,7 +10677,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-04T13:01:05Z",
+      "updatedAt": "2026-12-05T12:51:09Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10768,7 +10768,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-04T13:01:06Z",
+      "updatedAt": "2026-12-05T10:51:42Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10827,7 +10827,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13023350809",
       "name": "Zabpay - DSRV",
-      "updatedAt": "2026-12-04T09:52:05Z",
+      "updatedAt": "2026-12-05T10:51:51Z",
       "values": {
         "text_mm4k2vch": "DSRV",
         "color_mm4kmej3": "1-Needs Review",
@@ -10887,7 +10887,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13036463016",
       "name": "P2P Company - P2P Company",
-      "updatedAt": "2026-12-04T13:51:12Z",
+      "updatedAt": "2026-12-05T14:51:21Z",
       "values": {
         "text_mm4k2vch": "P2P Company",
         "color_mm4kmej3": "1-Needs Review",
@@ -10917,7 +10917,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13046640623",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-04T03:51:23Z",
+      "updatedAt": "2026-12-05T04:51:21Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "1-Needs Review",
@@ -10946,7 +10946,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-04T13:01:09Z",
+      "updatedAt": "2026-12-05T04:51:31Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11098,7 +11098,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13122710944",
       "name": "OneSwap Launchpad - SatsTerminal",
-      "updatedAt": "2026-12-04T09:52:14Z",
+      "updatedAt": "2026-12-05T10:52:01Z",
       "values": {
         "text_mm4k2vch": "SatsTerminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11188,7 +11188,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-04T13:01:10Z",
+      "updatedAt": "2026-12-05T10:52:12Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11244,7 +11244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13202966648",
       "name": "Meriq - Anoetic Labs LLC",
-      "updatedAt": "2026-12-04T03:51:43Z",
+      "updatedAt": "2026-12-05T04:51:40Z",
       "values": {
         "text_mm4k2vch": "Anoetic Labs LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11304,7 +11304,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13224947645",
       "name": "ForecastDesk - Microsystems Express Telecom",
-      "updatedAt": "2026-12-04T03:51:52Z",
+      "updatedAt": "2026-12-05T04:51:48Z",
       "values": {
         "text_mm4k2vch": "Microsystems Express Telecom",
         "color_mm4kmej3": "1-Needs Review",
@@ -11543,7 +11543,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13392332045",
       "name": "Cohong - VN Capital",
-      "updatedAt": "2026-12-04T11:51:31Z",
+      "updatedAt": "2026-12-05T12:51:28Z",
       "values": {
         "text_mm4k2vch": "VN Capital",
         "color_mm4kmej3": "1-Needs Review",
@@ -11573,7 +11573,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-04T13:01:13Z",
+      "updatedAt": "2026-12-04T19:51:14Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11601,7 +11601,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-04T06:51:29Z",
+      "updatedAt": "2026-12-05T07:51:17Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11632,7 +11632,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13495001147",
       "name": "Edel Stocks - Edel Finance",
-      "updatedAt": "2026-12-04T03:52:01Z",
+      "updatedAt": "2026-12-05T04:51:58Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -11748,7 +11748,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13578255073",
       "name": "Jose (JOSE) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-03T17:51:46Z",
+      "updatedAt": "2026-12-04T18:51:17Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11773,7 +11773,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13589685830",
       "name": "Yessah Blessah (BLESSAH) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-03T21:51:32Z",
+      "updatedAt": "2026-12-04T22:51:30Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11798,7 +11798,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-04T13:01:15Z",
+      "updatedAt": "2026-12-05T12:51:40Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11824,7 +11824,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13650764370",
       "name": "BBNB - BitSafe Validator, LLC",
-      "updatedAt": "2026-12-03T18:51:55Z",
+      "updatedAt": "2026-12-05T14:51:32Z",
       "values": {
         "text_mm4k2vch": "BitSafe Validator, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11855,7 +11855,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664761382",
       "name": "Promorphic - Promorphic",
-      "updatedAt": "2026-12-04T08:51:39Z",
+      "updatedAt": "2026-12-05T09:51:24Z",
       "values": {
         "text_mm4k2vch": "Promorphic",
         "color_mm4kmej3": "1-Needs Review",
@@ -11887,7 +11887,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-04T09:51:20Z",
+      "updatedAt": "2026-12-05T09:51:33Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
         "color_mm4kmej3": "1-Needs Review",
@@ -11913,7 +11913,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13681743483",
       "name": "swap.monster - Noderun VIP",
-      "updatedAt": "2026-12-04T13:51:22Z",
+      "updatedAt": "2026-12-05T13:51:53Z",
       "values": {
         "text_mm4k2vch": "Noderun VIP",
         "color_mm4kmej3": "1-Needs Review",
@@ -11944,7 +11944,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693104715",
       "name": "USDC Native Support",
-      "updatedAt": "2026-12-04T14:42:24Z",
+      "updatedAt": "2026-12-04T15:34:03Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
         "color_mm4kmej3": "2-Approved",
@@ -11971,7 +11971,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693128319",
       "name": "Circle Mint, minting",
-      "updatedAt": "2026-12-04T14:31:39Z",
+      "updatedAt": "2026-12-04T15:33:55Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
         "color_mm4kmej3": "2-Approved",
@@ -11997,7 +11997,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693129493",
       "name": "KLIA - KLIA Finance",
-      "updatedAt": "2026-12-04T03:01:01Z",
+      "updatedAt": "2026-12-05T03:51:20Z",
       "values": {
         "text_mm4k2vch": "KLIA Finance",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -12024,7 +12024,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13701596254",
       "name": "Circle Mint, burning",
-      "updatedAt": "2026-12-04T14:31:39Z",
+      "updatedAt": "2026-12-04T15:33:58Z",
       "values": {
         "text_mm4k2vch": "Spencer Jaffe",
         "color_mm4kmej3": "2-Approved",
@@ -12050,7 +12050,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13713910427",
       "name": "ARU — Acua Reserve Unit - Vantara International Ltd. (BVI 2213692) t/a Lanthic",
-      "updatedAt": "2026-12-04T11:51:21Z",
+      "updatedAt": "2026-12-05T13:51:25Z",
       "values": {
         "text_mm4k2vch": "Vantara International Ltd. (BVI 2213692) t/a Lanthic",
         "color_mm4kmej3": "1-Needs Review",
@@ -12076,6 +12076,38 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4khbeg": "Private today; open-sourced on approval of this application. The activity-marker counting rule and its test suite are already published at https://apcanton.arureserve.com/markers#testing",
         "long_text_mm4kp5en": "https://www.arureserve.com",
         "long_text_mm7pyz6h": "One featured party, one lock, every instrument. FeaturedAppRight carries dso, provider and activityWeight, with no instrument field, and the Featured App Locking FAQ applies the requirement per PartyID. The right is requested for one party, aru-provider, and every instrument we issue is issued from one party, aru-issuer — ARU-CU, ARU-SN, the rare and critical metals that follow, and the ARU basket itself — so one right and one 25,000,000 CC lock cover all of them, present and future. What is being granted is therefore a right to a single provider party whose instrument set will grow. If the Committee reads the requirement differently and expects a party and a lock per instrument, we would rather establish that now than after the first additional metal. What we accept as conditions. Completion and publication of an independent third-party audit on approval; a review of our actual activity once the application has been live fourteen days; an ongoing condition on our marker-to-event ratio; and withdrawal of the designation if any of them is not met. Regulatory status of the applicant: BVI business company (registration 2213692). Not licensed by or registered with a financial services regulator, and no licence or registration is required for issuing and redeeming the instruments as structured."
+      }
+    },
+    {
+      "id": "13722423766",
+      "name": "Fluvia Wallet - Maouam Nodelab",
+      "updatedAt": "2026-12-05T05:51:10Z",
+      "values": {
+        "text_mm4k2vch": "Maouam Nodelab",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "fluvia-wallet::12206cd9dd2bb762d09590b47d1a810d3db3775028627f75212977f7d691ad5950be",
+        "color_mm4kpp3q": "Non-Issuer",
+        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::122008e7ee5c459f76433f560738cd4eb71e980f1e928ba46beba3553d464f7d7610",
+        "long_text_mm4km2s7": "Maouam Nodelab is a blockchain infrastructure team with experience running validators, relayers and RPC services across many networks, with 24/7 monitoring. Our focus now is Canton Network: we run two MainNet validators of our own and are building Fluvia as our main product. Fluvia is a self-custodial browser wallet that brings new users onto Canton in minutes, with no extension and no invite needed. From one app, users can store, send and swap tokens while comparing Cantex and OneSwap prices, and move funds from Ethereum and Base to Canton.",
+        "link_mm4kd0hk": "https://drive.google.com/drive/folders/1GWObQfG3ugREQi8FlS2drheJc0SmpcT3?usp=sharing",
+        "link_mm4kmq24": "https://fluvia-labs.com",
+        "link_mm4krmse": "https://github.com/fluvialabs/fluvia-sdk",
+        "link_mm4kqtfa": "https://drive.google.com/drive/folders/10yKrHiof_7tijLhXzU14GgTJERvnSgL5?usp=sharing",
+        "long_text_mm4k2537": "Fluvia is a self-custodial Canton wallet that runs directly in the browser at https://fluvia-labs.com. Nothing needs to be installed, and anyone can sign up with just an email and a passkey. In Fluvia, users can: Store, send and receive Canton Coin (CC), USDCx and other Canton tokens via Token Standard V2 (CIP-0112). Enable pre-approval so incoming tokens are accepted immediately, with no extra step. Swap tokens after comparing Cantex and OneSwap side by side, with all fees and the amount to be received shown before confirmation. Move funds from EVM to Canton: ETH and USDC from Ethereum and Base, received as CC or USDCx, through Fluvia's own bridge or our bridge partner Squid Router. Connect to Canton dApps via CIP-0103, with approval in a Fluvia popup window. dApps integrate through our public SDK, @fluvia-labs/sdk. Wallet keys are created from a 24-word recovery phrase on the user's device and stored there encrypted; keys are never sent to our servers. Users confirm every transaction with their passkey or wallet password, even while the wallet is unlocked.",
+        "long_text_mm5hgry2": "No. Fluvia is built for Canton Network and runs only on Canton MainNet.",
+        "long_text_mm4k4y1h": "Fluvia is designed for three groups of users: Canton users who want a practical wallet without a browser extension. Ethereum and Base users who want to move funds to Canton. Fluvia is a one-step entry point: bridge from an EVM chain, then receive CC or USDCx in the same app. Canton dApp users who need a CIP-0103 compliant wallet. Sign-up is open to everyone. A new user only needs an email and a passkey (Face ID, fingerprint, screen lock or a password manager), with no invite code and no waitlist.",
+        "long_text_mm4k15bg": "Rewards only come from activity that the user signs in their own wallet and whose traffic is paid by our validator: Use case 1: sending tokens to a party owned by someone else. Use case 2: swap funding transfers, via either Cantex or OneSwap. Activity only counts after the transfer completes, at most once per transaction. Transactions run by the Fluvia system, fee transfers, sends to the user's own wallets, and offers that are rejected or withdrawn do not count.",
+        "long_text_mm4kh3fw": "Every transaction follows three steps: the backend prepares the transaction, the wallet signs it on the user's device, then the backend submits it to the validator. Pre-signing checks: the wallet compares the transaction contents with the user's input and refuses to sign if the recipient, amount, token, chain or fee differs. The wallet also asks for the passkey or password on every transaction, even while the wallet is unlocked. Contracts: transfers use Token Standard V2 (CIP-0112), or TransferPreapproval for CC to recipients that have a pre-approval. Fluvia uses only standard Splice and Digital Asset packages, with no custom Daml. Wallet setup: when the wallet is created, the user signs the CC pre-approval, the USDCx registration, and a balance-merge permission (MergeDelegation). This last permission lets our validator merge small balances (UTXOs) within the user's own party without a new signature. Merging never moves funds to another party. Fees: the Fluvia fee is paid in CC and set in line with traffic costs. It is sent as a separate CC transfer before the main transaction and is always visible before the user signs. dApps: every dApp request opens a Fluvia popup. The key is only used after the user approves, and the dApp can only read data belonging to that wallet. Connected dApps are listed in Settings, where the user can disconnect them at any time. Multihosting and failover: every wallet is multihosted on both of our validators. If the primary validator is unreachable, the backend automatically submits the transaction through the second validator. Markers: created by the Fluvia app party via BatchedMarkersProxy_CreateMarkersV2, in a transaction separate from the user's transaction.",
+        "long_text_mm4kfg50": "Activity Markers (CIP-0047), sized according to FA Guidance v2.0b, together with CIP-0104 traffic-based rewards. Everything below is prepared and will be switched on once Featured App status is approved. How it is integrated: Once an eligible user transaction completes, the backend records it exactly once, keyed by that transaction's update ID. Marker weight will follow v2.0b. We will measure the traffic our validator burns for Fluvia user activity each round and convert it to USD at the network traffic price. The weight submitted will never be more than the unmarked burn of the last two rounds, it will be submitted within two rounds of that burn, and burn will only count while the validator's traffic balance is below its last 24-hour consumption. This keeps us at or below 100% marker-to-burn, well under the 103% limit. Markers will be created by the Fluvia app party via BatchedMarkersProxy_CreateMarkersV2 using Fluvia's FeaturedAppRight, always in a separate transaction and never inside the user's transaction. The Fluvia app party is the sole beneficiary. For CIP-0104, the Fluvia app party must be a confirmer on the user's transaction. User transactions will be routed through WalletUserProxy, the standard Splice featured app proxy contract, with the Fluvia app party as provider, so the app party confirms them. None of this runs on MainNet before approval.",
+        "long_text_mm4kxcm2": "About 1 to 3 transactions per active user per day in total: Use case 1 (token sends): about 1 to 2 transactions per active user per day. Use case 2 (swap funding): up to 1 transaction per active user per day.",
+        "long_text_mm4kvyjq": "Only when the user deliberately makes several transactions in a row: Use case 1 (token sends): when a user sends tokens to several recipients in a row. Use case 2 (swap funding): when a user swaps several assets in a row, for example funds that just arrived from the bridge. Every transaction still requires a passkey or password confirmation and pays a fee. Both use cases share one limit of 10 sends or swaps per user per 5 minutes, so at most about 20 transactions in one 10-minute round, and only 10 reward-earning activities per user count per day.",
+        "long_text_mm4k1cm0": "Linearly, for both use cases. Transactions in Fluvia are always initiated by users, not by the system, and each user is limited to 10 sends or swaps per 5 minutes, so volume rises with the number of active users, not faster. With sign-up open to everyone, new users come from Canton itself and from Ethereum and Base users arriving through the bridge.",
+        "long_text_mm4kfkwn": "Our first customers are Canton users, Ethereum and Base users arriving through the bridge, and dApp users connecting through CIP-0103. Fluvia is already live: since 09 October 2026, with sign-up open to everyone since December 2026.",
+        "long_text_mm4k6q73": "Fluvia keeps running, but app rewards are part of how we plan to operate. Our validator pays network traffic for every Fluvia user transaction, and app rewards would cover most of that cost. The rest of our operations is funded by small fees on token sends, swaps and bridges, set in line with traffic costs and always shown before the user signs. Without Featured App status, we would have to raise fees to cover the traffic our validator pays and our server costs. With it, fees can stay low and we can keep bringing new users to Canton.",
+        "long_text_mm4kwxt1": "Yes. The controls are layered. Accounts: Sign-up is open to everyone and protected against bots by Cloudflare Turnstile. Each account is tied to a passkey on the user's device. User funds can only move to another party with a signature from the user's device, and every signature requires the passkey or password. Fluvia cannot move user funds on its own. Transactions: Every transaction pays a fee in CC and must meet a minimum amount, so repeated small transactions profit no one. Each user is limited to 10 sends or swaps per 5 minutes. The gateway limits each IP address to 300 requests per minute, with stricter limits for sign-up and sign-in. Sends to the user's own party are rejected. Every swap is bound to a single funding transfer through its order memo, and one deposit can fund only one order. Rewards: A marker is only created after the transfer completes. Offers that are rejected, withdrawn or expired do not earn a marker. No markers for Fluvia's own or team accounts, transfers between wallets owned by the same person, very small amounts, transfers that quickly reverse an earlier one, or transactions that already earn rewards for another featured app. At most 10 marker-earning activities per user per day, and one marker per transaction. Total marker weight will never exceed the validator traffic burn allowed under FA Guidance v2.0b. Compliance reports detect wallets sending back and forth to each other and duplicate claims, which our team then reviews. Users receive no rewards or rebates of any kind, so there is no incentive to create transactions for rewards.",
+        "long_text_mm4khbeg": "The wallet repository is private, and the Committee can get read access whenever needed. Our dApp SDK is public: https://github.com/fluvialabs/fluvia-sdk (npm: @fluvia-labs/sdk).",
+        "long_text_mm4kp5en": "https://drive.google.com/drive/folders/1GWObQfG3ugREQi8FlS2drheJc0SmpcT3?usp=sharing",
+        "long_text_mm7pyz6h": "This is a resubmission of our earlier request (entry 1774). Following the Committee's feedback, Fluvia is now open to everyone: sign-up needs only an email and a passkey, with no invite code or waitlist. No extension: Fluvia runs directly in the browser, so new users can get started in minutes. Keys stay on the device: wallet keys never leave the user's device, and every transaction is confirmed with a passkey or password. Required wallet features in place: CIP-0103 with our public SDK, pre-approval for every new wallet, and UTXO merging. Reliable: wallets are multihosted with automatic failover that has been tested on MainNet. Gateway from EVM: Ethereum and Base users can enter Canton without leaving the app, through our own bridge or our partner Squid Router. Price choice for users: swaps compare Cantex and OneSwap side by side. Transparent fees: fees are always visible before the user signs. Careful rewards: marker weight will follow FA Guidance v2.0b and will only be switched on after approval."
       }
     }
   ]
