@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-07T19:48:21.467Z",
+  "generatedAt": "2026-12-08T18:40:10.381Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -328,7 +328,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12954184948",
       "name": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "updatedAt": "2026-12-07T12:51:14Z",
+      "updatedAt": "2026-12-08T12:51:28Z",
       "values": {
         "text_mm4k2vch": "Rapid Blockchain Technologies Ltd.",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -355,7 +355,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-07T05:00:21Z",
+      "updatedAt": "2026-12-08T05:00:19Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -840,7 +840,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-07T12:51:25Z",
+      "updatedAt": "2026-12-08T12:51:37Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1161,7 +1161,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-07T05:00:24Z",
+      "updatedAt": "2026-12-08T05:00:22Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1747,7 +1747,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-07T05:00:26Z",
+      "updatedAt": "2026-12-08T05:00:24Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2223,7 +2223,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-07T05:00:28Z",
+      "updatedAt": "2026-12-08T05:00:26Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2718,7 +2718,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-07T05:00:30Z",
+      "updatedAt": "2026-12-08T05:00:27Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3208,7 +3208,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-07T05:00:32Z",
+      "updatedAt": "2026-12-08T05:00:29Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3654,7 +3654,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-07T05:00:34Z",
+      "updatedAt": "2026-12-08T05:00:32Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3788,7 +3788,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-07T05:00:36Z",
+      "updatedAt": "2026-12-08T05:00:34Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4244,7 +4244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-07T05:00:38Z",
+      "updatedAt": "2026-12-08T05:00:35Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4324,7 +4324,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-07T05:00:40Z",
+      "updatedAt": "2026-12-08T05:00:39Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4445,7 +4445,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-07T05:00:41Z",
+      "updatedAt": "2026-12-08T05:00:41Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4623,7 +4623,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-07T05:00:43Z",
+      "updatedAt": "2026-12-08T05:00:42Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4650,7 +4650,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-07T05:00:45Z",
+      "updatedAt": "2026-12-08T05:00:45Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6246,7 +6246,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-07T05:00:47Z",
+      "updatedAt": "2026-12-08T05:00:46Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6801,7 +6801,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-07T05:00:50Z",
+      "updatedAt": "2026-12-08T05:00:48Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6859,7 +6859,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-07T05:00:56Z",
+      "updatedAt": "2026-12-08T05:00:49Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6886,7 +6886,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-07T05:00:58Z",
+      "updatedAt": "2026-12-08T05:00:51Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6945,7 +6945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-07T05:01:01Z",
+      "updatedAt": "2026-12-08T05:00:52Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7555,7 +7555,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-07T05:01:05Z",
+      "updatedAt": "2026-12-08T05:00:54Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7609,7 +7609,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-07T05:01:06Z",
+      "updatedAt": "2026-12-08T05:00:56Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7638,7 +7638,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-07T05:01:08Z",
+      "updatedAt": "2026-12-08T05:00:58Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -8030,7 +8030,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-07T05:01:09Z",
+      "updatedAt": "2026-12-08T05:01:01Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8528,7 +8528,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-07T05:01:11Z",
+      "updatedAt": "2026-12-08T05:01:04Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8588,7 +8588,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-07T05:01:15Z",
+      "updatedAt": "2026-12-08T05:01:08Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8648,7 +8648,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-07T05:01:16Z",
+      "updatedAt": "2026-12-08T05:01:09Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9502,7 +9502,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-07T05:01:18Z",
+      "updatedAt": "2026-12-08T05:01:11Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9856,7 +9856,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-07T05:01:19Z",
+      "updatedAt": "2026-12-08T05:01:12Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10677,7 +10677,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-07T14:51:15Z",
+      "updatedAt": "2026-12-08T14:51:34Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10768,7 +10768,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-07T12:51:36Z",
+      "updatedAt": "2026-12-08T12:51:46Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10827,7 +10827,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13023350809",
       "name": "Zabpay - DSRV",
-      "updatedAt": "2026-12-07T12:51:50Z",
+      "updatedAt": "2026-12-08T13:51:34Z",
       "values": {
         "text_mm4k2vch": "DSRV",
         "color_mm4kmej3": "1-Needs Review",
@@ -10887,7 +10887,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13036463016",
       "name": "P2P Company - P2P Company",
-      "updatedAt": "2026-12-07T08:51:11Z",
+      "updatedAt": "2026-12-08T17:51:15Z",
       "values": {
         "text_mm4k2vch": "P2P Company",
         "color_mm4kmej3": "1-Needs Review",
@@ -10917,7 +10917,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13046640623",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-07T06:51:33Z",
+      "updatedAt": "2026-12-08T07:51:22Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "1-Needs Review",
@@ -10946,7 +10946,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-07T06:51:42Z",
+      "updatedAt": "2026-12-08T07:51:32Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11098,7 +11098,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13122710944",
       "name": "OneSwap Launchpad - SatsTerminal",
-      "updatedAt": "2026-12-07T12:52:00Z",
+      "updatedAt": "2026-12-08T13:51:45Z",
       "values": {
         "text_mm4k2vch": "SatsTerminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11188,7 +11188,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-07T12:52:12Z",
+      "updatedAt": "2026-12-08T13:52:01Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11244,7 +11244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13202966648",
       "name": "Meriq - Anoetic Labs LLC",
-      "updatedAt": "2026-12-07T06:51:52Z",
+      "updatedAt": "2026-12-08T07:51:42Z",
       "values": {
         "text_mm4k2vch": "Anoetic Labs LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11304,7 +11304,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13224947645",
       "name": "ForecastDesk - Microsystems Express Telecom",
-      "updatedAt": "2026-12-07T06:52:02Z",
+      "updatedAt": "2026-12-08T07:51:50Z",
       "values": {
         "text_mm4k2vch": "Microsystems Express Telecom",
         "color_mm4kmej3": "1-Needs Review",
@@ -11362,10 +11362,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13253875306",
       "name": "cBNB - Nuxaris LLC",
-      "updatedAt": "2026-11-29T14:16:06Z",
+      "updatedAt": "2026-12-08T18:00:50Z",
       "values": {
         "text_mm4k2vch": "Nuxaris LLC",
-        "color_mm4kmej3": "2-Approved",
+        "color_mm4kmej3": "5-Revoked",
         "long_text_mm4kq322": "cbnb-admin::122065645666a14e30513626b92fd348b76fe0430557d08f68ac3e2beb37b407b3c9",
         "color_mm4kpp3q": "Asset Issuer",
         "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::12205b86a74fa127c03c3e73baa3cb1e4ab9ab6b56c3556fe01218251f65f0dc2c86. The 25M CC is locked on this party, separate from app activity, rewards and operational holdings, in line with CIP-0116.",
@@ -11543,7 +11543,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13392332045",
       "name": "Cohong - VN Capital",
-      "updatedAt": "2026-12-07T14:51:28Z",
+      "updatedAt": "2026-12-08T14:51:46Z",
       "values": {
         "text_mm4k2vch": "VN Capital",
         "color_mm4kmej3": "1-Needs Review",
@@ -11573,7 +11573,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-07T05:01:27Z",
+      "updatedAt": "2026-12-08T05:01:21Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11601,7 +11601,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-07T09:51:07Z",
+      "updatedAt": "2026-12-08T09:51:31Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11632,7 +11632,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13495001147",
       "name": "Edel Stocks - Edel Finance",
-      "updatedAt": "2026-12-07T06:52:13Z",
+      "updatedAt": "2026-12-08T07:52:00Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -11748,7 +11748,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13578255073",
       "name": "Jose (JOSE) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-06T20:51:25Z",
+      "updatedAt": "2026-12-07T21:51:19Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11773,7 +11773,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13589685830",
       "name": "Yessah Blessah (BLESSAH) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-07T01:51:28Z",
+      "updatedAt": "2026-12-08T03:51:21Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11798,7 +11798,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-07T14:51:38Z",
+      "updatedAt": "2026-12-08T14:51:58Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11824,7 +11824,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13650764370",
       "name": "BBNB - BitSafe Validator, LLC",
-      "updatedAt": "2026-12-07T17:51:17Z",
+      "updatedAt": "2026-12-08T17:51:37Z",
       "values": {
         "text_mm4k2vch": "BitSafe Validator, LLC",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11855,7 +11855,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664761382",
       "name": "Promorphic - Promorphic",
-      "updatedAt": "2026-12-07T16:51:34Z",
+      "updatedAt": "2026-12-08T16:51:49Z",
       "values": {
         "text_mm4k2vch": "Promorphic",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11887,7 +11887,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-07T12:52:22Z",
+      "updatedAt": "2026-12-08T14:51:24Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
         "color_mm4kmej3": "1-Needs Review",
@@ -11913,7 +11913,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13681743483",
       "name": "swap.monster - Noderun VIP",
-      "updatedAt": "2026-12-07T15:51:45Z",
+      "updatedAt": "2026-12-08T16:51:57Z",
       "values": {
         "text_mm4k2vch": "Noderun VIP",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -11997,7 +11997,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13693129493",
       "name": "KLIA - KLIA Finance",
-      "updatedAt": "2026-12-07T07:51:19Z",
+      "updatedAt": "2026-12-08T07:52:09Z",
       "values": {
         "text_mm4k2vch": "KLIA Finance",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -12050,7 +12050,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13713910427",
       "name": "ARU — Acua Reserve Unit - Vantara International Ltd. (BVI 2213692) t/a Lanthic",
-      "updatedAt": "2026-12-07T15:51:13Z",
+      "updatedAt": "2026-12-08T17:51:26Z",
       "values": {
         "text_mm4k2vch": "Vantara International Ltd. (BVI 2213692) t/a Lanthic",
         "color_mm4kmej3": "1-Needs Review",
@@ -12081,7 +12081,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13722423766",
       "name": "Fluvia Wallet - Maouam Nodelab",
-      "updatedAt": "2026-12-07T15:51:55Z",
+      "updatedAt": "2026-12-08T16:52:12Z",
       "values": {
         "text_mm4k2vch": "Maouam Nodelab",
         "color_mm4kmej3": "0-Locked+Needs Review",
@@ -12109,6 +12109,39 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4khbeg": "The wallet repository is private, and the Committee can get read access whenever needed. Our dApp SDK is public: https://github.com/fluvialabs/fluvia-sdk (npm: @fluvia-labs/sdk).",
         "long_text_mm4kp5en": "https://drive.google.com/drive/folders/1GWObQfG3ugREQi8FlS2drheJc0SmpcT3?usp=sharing",
         "long_text_mm7pyz6h": "This is a resubmission of our earlier request (entry 1774). Following the Committee's feedback, Fluvia is now open to everyone: sign-up needs only an email and a passkey, with no invite code or waitlist. No extension: Fluvia runs directly in the browser, so new users can get started in minutes. Keys stay on the device: wallet keys never leave the user's device, and every transaction is confirmed with a passkey or password. Required wallet features in place: CIP-0103 with our public SDK, pre-approval for every new wallet, and UTXO merging. Reliable: wallets are multihosted with automatic failover that has been tested on MainNet. Gateway from EVM: Ethereum and Base users can enter Canton without leaving the app, through our own bridge or our partner Squid Router. Price choice for users: swaps compare Cantex and OneSwap side by side. Transparent fees: fees are always visible before the user signs. Careful rewards: marker weight will follow FA Guidance v2.0b and will only be switched on after approval."
+      }
+    },
+    {
+      "id": "13738533466",
+      "name": "Cantumi - Cantumi",
+      "updatedAt": "2026-12-08T12:51:19Z",
+      "values": {
+        "text_mm4k2vch": "Cantumi",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "cantumi-validator-1::1220569a49ddd835810f0b692c9c2703e69c8fbe2b009646b1743fde66837612997b",
+        "color_mm4kpp3q": "Non-Issuer",
+        "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::1220a21a6af73d1abae1c248d217711553fc1d3ced499f3724fa7103dd67d02c3bf9",
+        "numeric_mm4k6919": "5.0",
+        "long_text_mm4km2s7": "Cantumi is a technology product team building a user-controlled wallet and AI-assisted financial workflows on Canton Network. The application enables users to swap, receive, send, and transact with all tokens supported by Cantumi through one integrated experience. Cantumi connects with ecosystem providers, including Cantex and onRails, to support token access and transaction functionality on Canton MainNet. Its architecture keeps transaction authorization with the wallet owner, while AI-assisted workflows help users access information and prepare actions for review. Cantumi integrates existing ecosystem assets rather than issuing the tokens supported by its application.",
+        "link_mm4kd0hk": "https://cantumi.cc/brand-kit",
+        "link_mm4kmq24": "https://cantumi.cc/",
+        "link_mm4krmse": "https://github.com/cantumi",
+        "link_mm4kqtfa": "https://drive.google.com/drive/folders/16GUGDKD2ZEV7xsdKj_hDx6vbK9ITtLnw?usp=drive_link",
+        "long_text_mm4k2537": "Cantumi is a user-controlled wallet and AI-assisted financial application for Canton Network. Users can swap, receive, send, and transact with all supported tokens through a single interface. Through integrations with Cantex and onRails, Cantumi brings token management and on-chain transactions into a consistent MainNet experience. Transaction authorization remains with the wallet owner. AI-assisted workflows are designed to help users review information and propose actions while signing remains under the user’s control.",
+        "long_text_mm5hgry2": "Cantumi was developed and tested on Canton DevNet before its MainNet rollout. It has not been deployed on another blockchain or in an unrelated production environment. Cantumi’s initial MainNet availability was announced on 13 October 2026. Its current product scope includes swapping, receiving, sending, and transacting with supported tokens through its ecosystem integrations. These token workflows are operational on Canton MainNet.",
+        "long_text_mm4k4y1h": "Cantumi primarily serves individual users who want to manage and transact with supported tokens on Canton Network through a user-controlled wallet. Expected users include Canton community members, digital-asset holders, and users interested in AI-assisted financial workflows. Users can receive assets, send tokens, execute swaps, and review transaction activity within one application. Current onboarding is available through invitation/waitlist public registration.",
+        "long_text_mm4k15bg": "The use cases submitted for assessment are genuine, user-authorized on-chain activities attributable to Cantumi, including completed token swaps and transfers across supported assets. Receiving assets forms part of the wallet experience and transaction history. Reward eligibility will be assessed according to the actual economic action, Cantumi’s role, the applicable protocol rules, and the approved application scope. Quote requests, portfolio views, logins, AI prompts, and unexecuted proposals are excluded from the proposed completed-transaction scope. A transaction involving multiple ledger steps will be reconciled with its underlying user instruction. The sending and receiving sides of the same economic action will not automatically be treated as separate reward entitlements.",
+        "long_text_mm4kh3fw": "Cantumi’s architecture separates account authentication, access to ledger information, user authorization, and transaction signing. Access to token holdings and transaction activity is scoped to the appropriate user account and wallet identity. Users interact with the ledger through supported token workflows, including swaps, outgoing transfers, and receipt of assets. Outgoing transactions require the appropriate wallet-owner authorization. For swaps, Cantumi obtains a quote through its integration, presents the proposed transaction to the user, and executes the authorized workflow on Canton MainNet. The quoted estimate is distinguished from the final settlement result. Ledger outcomes provide the basis for verifying completed transactions and resulting token movements.",
+        "long_text_mm4kfg50": "Cantumi supports swapping, receiving, sending, and transacting with all supported tokens. The availability of a token workflow does not, by itself, establish application reward eligibility. For each eligible use case, Cantumi will identify the attributed party, qualifying activity, required supporting evidence, and applicable claim mechanism. Attribution will distinguish Cantumi’s role from the roles of integrated applications and asset providers. The same eligible activity will not be claimed twice through different attribution paths.",
+        "long_text_mm4kxcm2": "The preliminary planning assumption is one to three genuine on-chain user instructions per active transacting user per day, including token swaps and transfers. Users may also receive supported tokens into their wallets. Incoming and outgoing records will be reconciled with the underlying economic actions to avoid duplicate counting. This is not a measured MainNet average. The estimate will be revised using observed production activity.",
+        "long_text_mm4kvyjq": "A user may execute separate swaps, send tokens to different recipients, or perform other distinct supported transactions during the same round. Users may also receive assets from multiple independent counterparties. A single economic action may require multiple ledger steps. Those steps will be distinguished from separate user instructions. Quote refreshes, request retries, and repeated processing of the same ledger outcome will not be treated as additional completed economic actions or duplicate reward claims.",
+        "long_text_mm4k1cm0": "Completed user instructions are expected to scale approximately linearly with the number of active transacting users and their average activity. The ledger transaction count will depend on the mix of token swaps, transfers, and other supported workflows, together with the execution steps required by each. Quote requests, balance views, and AI-query traffic will be measured separately from completed on-chain activity and eligible rewards.",
+        "long_text_mm4kfkwn": "Cantumi’s initial users are individual members of the Canton community and users who want to manage and transact with supported tokens through one wallet interface. The current MainNet experience enables users to swap, receive, send, and transact with supported assets through Cantumi’s ecosystem integrations. Initial MainNet availability: 13 October 2026.",
+        "long_text_mm4k6q73": "Cantumi’s initial development has been funded by the team. Its planned ongoing operating model depends on eligible application rewards associated with Featured App status to support infrastructure, product maintenance, and continued development. Without FA designation and the associated eligible rewards, Cantumi would need to reassess continued operations and defer planned expansion. Its token functionality and ecosystem integrations expand the product’s utility but do not, by themselves, remove that funding dependency.",
+        "long_text_mm4kwxt1": "Yes. Cantumi requires wallet-owner authorization before outgoing transactions can be signed and executed. Private signing keys remain under the user’s control. Connected AI assistants cannot independently authorize transactions or sign on the user’s behalf. For application rewards, Cantumi’s proposed eligibility policy excludes artificial volume, circular transfers performed solely to generate rewards, and duplicate claims for the same economic action. Quote requests, balance views, AI prompts, and unexecuted proposals are not treated as completed on-chain transactions. Reward claims will require verifiable transaction evidence and attribution to Cantumi’s approved application scope. Multiple ledger events, retries, or the sending and receiving records of a single transaction will not, by themselves, create additional reward entitlements. These reward-accounting requirements are separate from the wallet’s authorization controls and will be validated before reward claiming is activated.",
+        "long_text_mm4khbeg": "https://github.com/cantumi",
+        "long_text_mm4kp5en": "https://cantumi.cc/brand-kit",
+        "long_text_mm7pyz6h": "-"
       }
     }
   ]
