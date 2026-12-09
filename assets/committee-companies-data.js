@@ -1,5 +1,5 @@
 window.COMMITTEE_COMPANIES_DATA = {
-  "generatedAt": "2026-12-08T19:01:20.519Z",
+  "generatedAt": "2026-12-09T21:40:11.040Z",
   "committees": {
     "faAccountability": {
       "label": "Featured Application Accountability Committee",
@@ -171,6 +171,7 @@ window.COMMITTEE_COMPANIES_DATA = {
         "Texture Capital Holdings Corp.",
         "The Tie Inc",
         "Titan Labs Limited",
+        "Tradeweb Markets LLC",
         "TRM Labs",
         "Ubyx Inc",
         "USIG Digital, Inc.",
