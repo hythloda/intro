@@ -1,5 +1,5 @@
 window.COMMITTEE_COMPANIES_DATA = {
-  "generatedAt": "2026-12-09T21:40:11.040Z",
+  "generatedAt": "2026-12-10T23:30:15.703Z",
   "committees": {
     "faAccountability": {
       "label": "Featured Application Accountability Committee",
