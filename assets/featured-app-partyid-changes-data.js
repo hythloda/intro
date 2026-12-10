@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-09T21:28:45.435Z",
+  "generatedAt": "2026-12-10T23:15:48.073Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,33 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "89152c77-7a7c-4d23-a1ce-2c57900041ee",
+      "changedAt": "2026-12-10T20:42:51.213Z",
+      "itemName": "USD1 - World Liberty Financial",
+      "itemId": "13460684786",
+      "field": "Locking PartyIDs",
+      "previousValue": "Aki says Bitgo locked for them",
+      "newValue": ""
+    },
+    {
+      "id": "d22c199e-e1d2-4c41-a1b9-d2fce811aad3",
+      "changedAt": "2026-12-10T19:00:32.365Z",
+      "itemName": "Grofty Wallet",
+      "itemId": "12467824054",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220adf4365b15c72d4c3842daf9cc583798928819ab2131c3a073efd405e4438e3c",
+      "newValue": ""
+    },
+    {
+      "id": "e098d123-c429-4a3c-b7ad-9ef6195b16d8",
+      "changedAt": "2026-12-10T18:59:33.804Z",
+      "itemName": "Grofty Dex - Grofty Labs",
+      "itemId": "13332634664",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::122004146d19fc36c86633aeaa7bf9b32672c0d3e127aec565f82024793efc484179",
+      "newValue": ""
+    },
     {
       "id": "7867c4f3-2377-44d4-af3d-5a2b47cecad1",
       "changedAt": "2026-12-04T01:24:34.232Z",
@@ -165,33 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "",
       "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220f7a9536dd3ac943688bff534eb25b28046b6660b1f579d2d0d0037dacc96dcac"
-    },
-    {
-      "id": "89fcc2e7-88a5-445d-a22c-bdc835935b12",
-      "changedAt": "2026-11-19T13:00:57.251Z",
-      "itemName": "Supanova Launchpad - SUPANOVA CORP",
-      "itemId": "13495071449",
-      "field": "Locking PartyIDs",
-      "previousValue": "Lock will remain the same for Supanova. Already locked.",
-      "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220fe4861a651e04c713d5c8507857f214013ecea916437c5b04e129716a8b83aa1"
-    },
-    {
-      "id": "1d4f7a1e-8282-4cbb-b20a-c6f8e925e685",
-      "changedAt": "2026-11-19T00:06:20.430Z",
-      "itemName": "USYC - Circle",
-      "itemId": "12942533482",
-      "field": "Locking PartyIDs",
-      "previousValue": "circle-validator-1::12203e481739809d9e69b31edbc5fb436741bfee5254766bd24acacda6ceae364582",
-      "newValue": "circle-validator-1::12203e481739809d9e69b31edbc5fb436741bfee5254766bd24acacda6ceae364582, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197"
-    },
-    {
-      "id": "56de0fc4-ec51-4427-bf2b-29b4ecbf3f3b",
-      "changedAt": "2026-11-18T23:54:23.796Z",
-      "itemName": "Hashnote",
-      "itemId": "12467777690",
-      "field": "Locking PartyIDs",
-      "previousValue": "",
-      "newValue": "circle-validator-1::12203e481739809d9e69b31edbc5fb436741bfee5254766bd24acacda6ceae364582, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197"
     }
   ]
 };
