@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-10T20:44:19.865Z",
+  "generatedAt": "2026-12-10T22:57:44.834Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -11745,7 +11745,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13578255073",
       "name": "Jose (JOSE) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-09T22:51:21Z",
+      "updatedAt": "2026-12-10T22:51:37Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -12047,7 +12047,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13713910427",
       "name": "ARU — Acua Reserve Unit - Vantara International Ltd. (BVI 2213692) t/a Lanthic",
-      "updatedAt": "2026-12-09T19:51:50Z",
+      "updatedAt": "2026-12-10T20:51:16Z",
       "values": {
         "text_mm4k2vch": "Vantara International Ltd. (BVI 2213692) t/a Lanthic",
         "color_mm4kmej3": "1-Needs Review",
@@ -12111,7 +12111,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13738533466",
       "name": "Cantumi - Cantumi",
-      "updatedAt": "2026-12-09T20:51:13Z",
+      "updatedAt": "2026-12-10T22:51:19Z",
       "values": {
         "text_mm4k2vch": "Cantumi",
         "color_mm4kmej3": "0-Locked+Needs Review",
