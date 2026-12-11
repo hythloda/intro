@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-10T22:57:44.834Z",
+  "generatedAt": "2026-12-11T23:40:01.750Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -255,7 +255,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12611357082",
       "name": "Brale - USDA",
-      "updatedAt": "2026-12-04T14:45:52Z",
+      "updatedAt": "2026-12-11T14:45:51Z",
       "values": {
         "text_mm4k2vch": "Brale",
         "color_mm4kmej3": "6-Withdrawn",
@@ -268,7 +268,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12743035486",
       "name": "eesee - eesee Ltd. (BVI-registered). Application operations supported by CoreOps Digital Corporation (operator of Canсore), an affiliated entity contributing the atomic-swap/bridging primitive.",
-      "updatedAt": "2026-11-17T17:18:44Z",
+      "updatedAt": "2026-12-11T14:45:53Z",
       "values": {
         "text_mm4k2vch": "eesee Ltd. (BVI-registered). Application operations supported by CoreOps Digital Corporation (operator of Canсore), an affiliated entity contributing the atomic-swap/bridging primitive.",
         "color_mm4kmej3": "6-Withdrawn",
@@ -355,7 +355,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-10T09:51:10Z",
+      "updatedAt": "2026-12-11T11:51:15Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -840,7 +840,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-10T14:51:45Z",
+      "updatedAt": "2026-12-11T05:00:25Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1161,7 +1161,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-10T05:00:26Z",
+      "updatedAt": "2026-12-11T05:00:26Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1584,7 +1584,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12942533482",
       "name": "USYC - Circle",
-      "updatedAt": "2026-12-04T19:16:30Z",
+      "updatedAt": "2026-12-11T19:00:22Z",
       "values": {
         "text_mm4k2vch": "Circle",
         "color_mm4kmej3": "2-Approved",
@@ -1747,7 +1747,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-10T05:00:28Z",
+      "updatedAt": "2026-12-11T05:00:28Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2223,7 +2223,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-10T05:00:30Z",
+      "updatedAt": "2026-12-11T05:00:30Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2279,7 +2279,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832779",
       "name": "DecMan",
-      "updatedAt": "2026-12-04T23:17:26Z",
+      "updatedAt": "2026-12-11T23:04:47Z",
       "values": {
         "text_mm4k2vch": "Bitsafe",
         "color_mm4kmej3": "2-Approved",
@@ -2387,7 +2387,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12751665725",
       "name": "eesee - eesee Ltd. (BVI-registered)",
-      "updatedAt": "2026-09-22T18:14:49Z",
+      "updatedAt": "2026-12-11T23:04:50Z",
       "values": {
         "text_mm4k2vch": "eesee Ltd. (BVI-registered)",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2718,7 +2718,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-10T05:00:32Z",
+      "updatedAt": "2026-12-11T05:00:32Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3208,7 +3208,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-10T05:00:34Z",
+      "updatedAt": "2026-12-11T05:00:34Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3654,7 +3654,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-10T05:00:36Z",
+      "updatedAt": "2026-12-11T05:00:37Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3788,7 +3788,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-10T05:00:38Z",
+      "updatedAt": "2026-12-11T05:00:40Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4244,7 +4244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-10T05:00:40Z",
+      "updatedAt": "2026-12-11T05:00:42Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4324,7 +4324,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-10T05:00:43Z",
+      "updatedAt": "2026-12-11T05:00:44Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4445,7 +4445,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-10T05:00:45Z",
+      "updatedAt": "2026-12-11T05:00:46Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4623,7 +4623,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-10T05:00:47Z",
+      "updatedAt": "2026-12-11T05:00:48Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4650,7 +4650,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-10T05:00:49Z",
+      "updatedAt": "2026-12-11T05:00:50Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6246,7 +6246,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-10T05:00:50Z",
+      "updatedAt": "2026-12-11T05:00:51Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6801,7 +6801,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-10T05:00:52Z",
+      "updatedAt": "2026-12-11T05:00:53Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6859,7 +6859,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-10T05:00:54Z",
+      "updatedAt": "2026-12-11T05:00:56Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6886,7 +6886,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-10T05:00:56Z",
+      "updatedAt": "2026-12-11T05:00:59Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6945,7 +6945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-10T05:00:58Z",
+      "updatedAt": "2026-12-11T05:01:01Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7555,7 +7555,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-10T05:01:01Z",
+      "updatedAt": "2026-12-11T05:01:04Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7609,7 +7609,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-10T05:01:02Z",
+      "updatedAt": "2026-12-11T05:01:06Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7638,7 +7638,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-10T05:01:07Z",
+      "updatedAt": "2026-12-11T05:01:07Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -8030,7 +8030,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-10T05:01:09Z",
+      "updatedAt": "2026-12-11T05:01:09Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8528,7 +8528,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-10T05:01:11Z",
+      "updatedAt": "2026-12-11T05:01:11Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8588,7 +8588,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-10T05:01:15Z",
+      "updatedAt": "2026-12-11T05:01:15Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8648,7 +8648,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-10T05:01:17Z",
+      "updatedAt": "2026-12-11T05:01:16Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9501,7 +9501,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-10T05:01:18Z",
+      "updatedAt": "2026-12-11T05:01:18Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9855,7 +9855,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-10T05:01:19Z",
+      "updatedAt": "2026-12-11T05:01:19Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10676,7 +10676,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-10T16:51:14Z",
+      "updatedAt": "2026-12-11T05:01:21Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10767,7 +10767,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-10T14:52:00Z",
+      "updatedAt": "2026-12-11T05:01:23Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10886,7 +10886,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13036463016",
       "name": "P2P Company - P2P Company",
-      "updatedAt": "2026-12-10T06:51:28Z",
+      "updatedAt": "2026-12-11T11:51:26Z",
       "values": {
         "text_mm4k2vch": "P2P Company",
         "color_mm4kmej3": "1-Needs Review",
@@ -10916,7 +10916,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13046640623",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-10T09:51:21Z",
+      "updatedAt": "2026-12-11T09:51:54Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "1-Needs Review",
@@ -10945,7 +10945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-10T09:51:34Z",
+      "updatedAt": "2026-12-11T09:52:06Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11187,7 +11187,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-10T14:52:47Z",
+      "updatedAt": "2026-12-11T05:01:26Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11243,7 +11243,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13202966648",
       "name": "Meriq - Anoetic Labs LLC",
-      "updatedAt": "2026-12-10T09:51:44Z",
+      "updatedAt": "2026-12-11T09:52:16Z",
       "values": {
         "text_mm4k2vch": "Anoetic Labs LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -11303,7 +11303,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13224947645",
       "name": "ForecastDesk - Microsystems Express Telecom",
-      "updatedAt": "2026-12-10T09:51:54Z",
+      "updatedAt": "2026-12-11T09:52:27Z",
       "values": {
         "text_mm4k2vch": "Microsystems Express Telecom",
         "color_mm4kmej3": "1-Needs Review",
@@ -11571,7 +11571,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-10T05:01:28Z",
+      "updatedAt": "2026-12-11T05:51:20Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11629,7 +11629,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13495001147",
       "name": "Edel Stocks - Edel Finance",
-      "updatedAt": "2026-12-10T09:52:05Z",
+      "updatedAt": "2026-12-11T09:52:39Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -11770,7 +11770,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13589685830",
       "name": "Yessah Blessah (BLESSAH) – OneSwap Launchpad asset - Satsterminal",
-      "updatedAt": "2026-12-10T06:51:42Z",
+      "updatedAt": "2026-12-11T07:51:37Z",
       "values": {
         "text_mm4k2vch": "Satsterminal",
         "color_mm4kmej3": "1-Needs Review",
@@ -11795,7 +11795,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-10T16:51:40Z",
+      "updatedAt": "2026-12-11T05:01:30Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -12144,7 +12144,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13758462239",
       "name": "Edel Markets - Edel Finance",
-      "updatedAt": "2026-12-10T06:51:55Z",
+      "updatedAt": "2026-12-11T07:51:49Z",
       "values": {
         "text_mm4k2vch": "Edel Finance",
         "color_mm4kmej3": "1-Needs Review",
@@ -12167,6 +12167,35 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4k6q73": "it wouldn't, Edel Markets allows us to offer more depth for Edel Stock assets vs. AMMs where those assets are currently listed.",
         "long_text_mm4kwxt1": "Users pay for transactions.",
         "long_text_mm7pyz6h": "-"
+      }
+    },
+    {
+      "id": "13768528814",
+      "name": "CZEC - BitSafe Validator, LLC",
+      "updatedAt": "2026-12-11T11:51:35Z",
+      "values": {
+        "text_mm4k2vch": "BitSafe Validator, LLC",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "czec-network::1220ded38f676986931250d11f711efd0e8ec3c2283c988333f05e210a53f4c27dcf",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "12204::122043fc346e6ae6e9ac9e9efd1c1b42245e2f4854e16dcd5ae962924a9839ce6e41 BitSafe will lock after Featured App approval, as the Foundation advised.",
+        "numeric_mm4k6919": "30.0",
+        "long_text_mm4km2s7": "BitSafe builds decentralized, privacy-enabled digital asset infrastructure on the Canton Network. As the team who brought Bitcoin to Canton, BitSafe enables institutions and developers to launch, move, and manage assets across the Canton ecosystem. CBTC is BitSafe's production proof point, with a decentralized attestor model and live integrations across Canton wallets and trading venues. BitSafe also issues BETH and CHYPE, which are live on Canton MainNet. CZEC brings Zcash to the Canton Network, with the ZEC reserves held 1:1 at BitGo.",
+        "link_mm4kd0hk": "https://drive.google.com/drive/folders/1YPmMIm5LoIVfwmcdBTaKO3nVVlQkCY1l",
+        "link_mm4kmq24": "https://www.bitsafe.finance/",
+        "long_text_mm4k2537": "CZEC is a 1:1 ZEC-backed asset on the Canton Network. BitGo holds the ZEC reserves, and BitSafe issues CZEC. Approved minters deposit transparent ZEC to a BitGo deposit address and receive CZEC on Canton. Holders transfer and use CZEC in compatible Canton wallets and applications. Holders burn CZEC to redeem ZEC to a registered transparent Zcash address. CZEC is BitSafe's first custodial asset, and it reuses the Canton issuance and governance model of CBTC, BETH, and CHYPE.",
+        "long_text_mm5hgry2": "Yes. CZEC is a new asset. Its Canton side uses the Canton Network Utility registry and the governance model that BitSafe runs in production for CBTC, BETH, and CHYPE. The BitGo custody integration is new for BitSafe. The CZEC InstrumentConfiguration was created on Canton MainNet on 7 December 2026.",
+        "long_text_mm4k4y1h": "Institutional trading venues, market makers, wallets, custodians, and Canton application developers that need ZEC exposure for spot trading, settlement, collateral, or other on-ledger financial workflows. Only approved minters, such as market makers and institutions, mint and redeem CZEC.",
+        "long_text_mm4k15bg": "Genuine third-party CZEC transfers and settlements that represent distinct economic actions. Mint and redemption transactions qualify only where the Committee permits. Each qualifying event must match real on-ledger activity and fee burn. Administrative setup, test traffic, self-transfers, recycled rewards, and synthetic volume are not counted.",
+        "long_text_mm4kh3fw": "BitSafe approves each minter. The minter registers its Canton party and a transparent ZEC redemption address. BitSafe creates a dedicated BitGo deposit address for each minter. The minter sends transparent ZEC to that address. Each member of the CZEC governance party verifies the deposit independently, after a set number of Zcash confirmations. After the governance threshold is reached, the CZEC registrar issues the matching CZEC to the minter's party. The Zcash transaction ID keys each mint, so one deposit cannot mint twice. Participants then transfer or allocate CZEC through the standard token interfaces. To redeem, a holder burns CZEC and names a registered transparent ZEC address. After the governance threshold approves the burn, BitSafe requests the ZEC withdrawal from BitGo. A withdrawal policy releases ZEC from the BitGo custodial wallet when a threshold of participants approve the BitGo Approval Rule for a withdrawal. Canton records issuance, transfers, burns, account state, and governance actions.",
+        "long_text_mm4kfg50": "Activity Markers. CZEC uses the Canton Network Utility registry's Featured App marker integration, the same setup as BitSafe's other assets. The CZEC registrar has created a Delegated Batched Markers Proxy for the Utility operator, with contract ID 00236a9592925640d1a99635e05cc12c50bac9b75536e4faca1ca89db96bd1ea01ca121220908172b0f2e17fa838577395fe215d9e9db3cccb7aaa234f13c3e3d88bd9f23e. Provider app rewards are allocated 100% to the dedicated beneficiary party czec-beneficiary::1220409a9fcc5ff6422e29ab978c22c004dde33202546b4bcbde24b25b85353366c2. When CIP-104 traffic-based app rewards take effect, BitSafe will follow the attribution model the Committee approves. No event will be rewarded through two mechanisms.",
+        "long_text_mm4kxcm2": "CZEC has no production history yet. BitSafe expects CZEC activity to follow its other assets on Canton. In the 30 days to 22 November 2026, BETH recorded about 479,000 transactions (about 16,000 per day). About 95% of them were DvP settlements. CBTC recorded about 5.4 million transactions over the same period (about 179,000 per day). Source: CCView. Per-user activity depends on the user type. Market makers and venues settle many transactions per day. Individual holders transact a few times per day or less.",
+        "long_text_mm4kvyjq": "A participant may generate multiple transactions when it executes separate trades, moves inventory between venues or wallets, mints CZEC after a new ZEC deposit, or redeems separate positions. Each transaction must match a distinct economic action. Splitting one action, self-paying, ping-pong transfers, and cycling rewards to increase reward claims are prohibited.",
+        "long_text_mm4k1cm0": "Mostly linear with the number of active users, venues, wallets, and settled economic actions. New venue integrations can create step changes when new order flow or market makers go live. Batching can make ledger transaction growth sub-linear relative to executed orders.",
+        "long_text_mm4kfkwn": "Temple Digital Group is the planned first venue for CZEC, and Kora is a planned venue, tentative for Q1 2027. BitSafe plans the CZEC go-to-market for Q1 2027, starting no earlier than January 2027. The planned market makers are G20 and GRT, and BitSafe is also working with trading firms as takers. Each venue go-live depends on the BitGo custody integration, Featured App approval, venue readiness, and BitSafe's launch checks.",
+        "long_text_mm4k6q73": "BitSafe would continue development and security testing, but would narrow or delay liquidity incentives and partner activation until the economics are approved. Featured status supports incentives for partners that generate genuine CZEC use. BitSafe will not generate artificial activity to compensate for the absence of Featured status.",
+        "long_text_mm4kwxt1": "Yes. BitSafe mints CZEC only against a verified ZEC deposit, and each Zcash transaction can mint only once. Rewards are calculated only from qualifying third-party CZEC activity that matches real ledger transactions and fee burn. BitSafe excludes administrative actions, test accounts, self-transfers, circular transfers, reward recycling, and duplicate attribution. BitSafe monitors concentration by venue and wallet, and investigates abnormal counterparties and repeated round-level patterns. BitSafe keeps an auditable event-level map from each economic action to any reward claim. Each event uses one attribution mechanism, never two.",
+        "long_text_mm4kp5en": "https://drive.google.com/drive/folders/1YPmMIm5LoIVfwmcdBTaKO3nVVlQkCY1l"
       }
     }
   ]
