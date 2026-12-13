@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-12T22:33:08.910Z",
+  "generatedAt": "2026-12-13T22:01:22.815Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "01a29ea9-817a-4132-ac30-dc7b88fb37b1",
+      "changedAt": "2026-12-13T17:24:59.351Z",
+      "itemName": "Tabiri Markets",
+      "itemId": "12467789138",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "tabiri-mainnet-1::122083b942cb402685dfd090832eba3db379fb19c5f33703c93ffd3a7c69e2e1f3b4auth0_007c68dab25ebb6582a0cbe2861c::12206476325416d7a9bcab23a22f75d2dd015c2bdcca6173428930e14e7405e78e35",
+      "newValue": "tabiri-mainnet-1::122083b942cb402685dfd090832eba3db379fb19c5f33703c93ffd3a7c69e2e1f3b4"
+    },
     {
       "id": "89152c77-7a7c-4d23-a1ce-2c57900041ee",
       "changedAt": "2026-12-10T20:42:51.213Z",
@@ -183,15 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::122038dd59006d0164e2e9914b81b1c8fbfc5de65d949630d8ff7fcd107809144979",
       "newValue": ""
-    },
-    {
-      "id": "dbe6e3e8-2629-47b1-9136-f0fbcbb27686",
-      "changedAt": "2026-11-19T20:43:36.824Z",
-      "itemName": "Rapid Chain - Rapid Blockchain Technologies Ltd.",
-      "itemId": "12954184948",
-      "field": "Locking PartyIDs",
-      "previousValue": "",
-      "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220f7a9536dd3ac943688bff534eb25b28046b6660b1f579d2d0d0037dacc96dcac"
     }
   ]
 };
