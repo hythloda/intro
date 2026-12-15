@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-13T22:01:22.815Z",
+  "generatedAt": "2026-12-15T02:22:52.836Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,24 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "183398b4-0ee5-4968-8b3e-4eb1c10cfe08",
+      "changedAt": "2026-12-14T19:33:27.232Z",
+      "itemName": "USD1 - World Liberty Financial",
+      "itemId": "13460684786",
+      "field": "Locking PartyIDs",
+      "previousValue": "1220b::1220bab043849b986b52bc6271edf1ae962bab03d9f0c0713f071732d2278386bd02.",
+      "newValue": "12209::12209c02dc2f8034697576e2d58279300256357e3655cf82c134a5c1140c969cfafb"
+    },
+    {
+      "id": "26c6cda2-7f57-4a8c-bd16-a327ae6f746d",
+      "changedAt": "2026-12-14T17:10:04.610Z",
+      "itemName": "USD1 - World Liberty Financial",
+      "itemId": "13460684786",
+      "field": "Locking PartyIDs",
+      "previousValue": "",
+      "newValue": "1220b::1220bab043849b986b52bc6271edf1ae962bab03d9f0c0713f071732d2278386bd02."
+    },
     {
       "id": "01a29ea9-817a-4132-ac30-dc7b88fb37b1",
       "changedAt": "2026-12-13T17:24:59.351Z",
@@ -174,24 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "12205::1220507fd785bccd74952cc15084516b881013966da87cbe3c854d92ed247e28831c",
       "newValue": "12206::122061e2db42a5f14424aa6b5e19271b394678b18fde58e7bf7cd09537bc0a208861"
-    },
-    {
-      "id": "5e11d97e-fed1-4ae4-a967-27a95e4deecd",
-      "changedAt": "2026-11-20T18:37:06.198Z",
-      "itemName": "Obligate issuer",
-      "itemId": "12467825392",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220a4ceae84ff86d3f9a01f18b78327c42e5f6e49ac23271bd42c218e3e6b32b3ec",
-      "newValue": ""
-    },
-    {
-      "id": "25e9a515-9d8a-4a8e-83b4-0c7e6f3bb5c3",
-      "changedAt": "2026-11-20T18:37:03.986Z",
-      "itemName": "Obligate",
-      "itemId": "12467777742",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::122038dd59006d0164e2e9914b81b1c8fbfc5de65d949630d8ff7fcd107809144979",
-      "newValue": ""
     }
   ]
 };
