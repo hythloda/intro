@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-15T01:59:33.784Z",
+  "generatedAt": "2026-12-16T02:25:49.190Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -355,7 +355,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-14T05:00:19Z",
+      "updatedAt": "2026-12-15T05:00:24Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -840,7 +840,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-14T05:00:21Z",
+      "updatedAt": "2026-12-15T05:00:26Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1161,7 +1161,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-14T05:00:23Z",
+      "updatedAt": "2026-12-15T05:00:28Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1523,7 +1523,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467857212",
       "name": "VeriGift Fund",
-      "updatedAt": "2026-11-20T19:36:23Z",
+      "updatedAt": "2026-12-15T14:48:52Z",
       "values": {
         "text_mm4k2vch": "LILIZ",
         "color_mm4kmej3": "2-Approved",
@@ -1747,7 +1747,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-14T05:00:25Z",
+      "updatedAt": "2026-12-15T05:00:30Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2223,7 +2223,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-14T05:00:27Z",
+      "updatedAt": "2026-12-15T05:00:32Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2718,7 +2718,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-14T05:00:28Z",
+      "updatedAt": "2026-12-15T05:00:34Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3208,7 +3208,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-14T05:00:32Z",
+      "updatedAt": "2026-12-15T05:00:36Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3654,7 +3654,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-14T05:00:35Z",
+      "updatedAt": "2026-12-15T05:00:38Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3788,7 +3788,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-14T05:00:36Z",
+      "updatedAt": "2026-12-15T05:00:40Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4244,7 +4244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-14T05:00:39Z",
+      "updatedAt": "2026-12-15T05:00:42Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4324,14 +4324,14 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-14T05:00:41Z",
+      "updatedAt": "2026-12-15T08:00:33Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
         "long_text_mm4kq322": "saxon-various-1::12204c9e793fdcdd329d9a8bd307562e3493139d9fee257b1928be514d1d4950e5b6",
         "color_mm4kpp3q": "Non-Issuer",
         "long_text_mm4khjn6": "saxon-various-1::12204c9e793fdcdd329d9a8bd307562e3493139d9fee257b1928be514d1d4950e5b6",
-        "numeric_mm4k6919": "0.0",
+        "numeric_mm4k6919": "0.1",
         "long_text_mm4km2s7": "Saxon Nodes operates NAAS (Node-as-a-Service) Canton validator infrastructure. We run validator nodes for multiple clients hosting Daml applications including Canton Swap, Cantara, and Digital Asset utility packages. We are building tooling to improve the operational efficiency and reward generation for all Canton validators",
         "link_mm4kmq24": "https://saxon-xyz.github.io/canton-keeper-docs/",
         "link_mm4krmse": "https://saxon-xyz.github.io/canton-keeper-docs/",
@@ -4445,7 +4445,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-14T05:00:43Z",
+      "updatedAt": "2026-12-15T05:00:45Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4623,7 +4623,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-14T05:00:46Z",
+      "updatedAt": "2026-12-15T05:00:46Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4650,7 +4650,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-14T05:00:48Z",
+      "updatedAt": "2026-12-15T05:00:48Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6246,7 +6246,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-14T05:00:49Z",
+      "updatedAt": "2026-12-15T05:00:50Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6801,7 +6801,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-14T05:00:51Z",
+      "updatedAt": "2026-12-15T05:00:52Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6859,7 +6859,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-14T05:00:54Z",
+      "updatedAt": "2026-12-15T05:00:53Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6886,7 +6886,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-14T05:00:55Z",
+      "updatedAt": "2026-12-15T05:00:56Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6945,7 +6945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-14T05:00:58Z",
+      "updatedAt": "2026-12-15T05:00:58Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7555,7 +7555,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-14T05:01:12Z",
+      "updatedAt": "2026-12-15T05:01:02Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7609,7 +7609,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-14T05:01:14Z",
+      "updatedAt": "2026-12-15T05:01:04Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7638,7 +7638,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-14T05:01:17Z",
+      "updatedAt": "2026-12-15T05:01:05Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -8030,7 +8030,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-14T05:01:18Z",
+      "updatedAt": "2026-12-15T05:01:10Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8528,7 +8528,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-14T05:01:20Z",
+      "updatedAt": "2026-12-15T05:01:12Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8588,7 +8588,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-14T05:01:23Z",
+      "updatedAt": "2026-12-15T05:01:16Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8648,7 +8648,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-14T05:01:25Z",
+      "updatedAt": "2026-12-15T05:01:18Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9501,7 +9501,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-14T05:01:26Z",
+      "updatedAt": "2026-12-15T05:01:20Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9855,7 +9855,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-14T05:01:28Z",
+      "updatedAt": "2026-12-15T05:01:21Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10461,10 +10461,10 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832619",
       "name": "Yapper Agent",
-      "updatedAt": "2026-11-29T09:23:23Z",
+      "updatedAt": "2026-12-15T15:43:37Z",
       "values": {
         "text_mm4k2vch": "Zamza Salim",
-        "color_mm4kmej3": "5-Revoked",
+        "color_mm4kmej3": "2-Approved",
         "long_text_mm4kq322": "yapp-apps::122021ba12f7efa39e2a35ef041c84873097bad7e22e722087f4146daf8ef6092280",
         "color_mm4kpp3q": "Non-Issuer",
         "long_text_mm4khjn6": "23d169c2-0909-4c70-81d1-1922de6febaa::12200ffe8e60d0afc0358f8bb08328a47e369c6ca6494f7fc991b448c283928db10f",
@@ -10676,7 +10676,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-14T05:01:30Z",
+      "updatedAt": "2026-12-15T05:01:23Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10767,7 +10767,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-14T05:01:31Z",
+      "updatedAt": "2026-12-15T05:01:25Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10945,7 +10945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-14T05:01:33Z",
+      "updatedAt": "2026-12-15T05:01:27Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11187,7 +11187,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-14T05:01:34Z",
+      "updatedAt": "2026-12-15T05:01:29Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11571,7 +11571,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-14T05:01:36Z",
+      "updatedAt": "2026-12-15T05:01:30Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11599,7 +11599,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-14T19:33:27Z",
+      "updatedAt": "2026-12-15T05:01:32Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "2-Approved",
@@ -11797,7 +11797,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-14T05:01:37Z",
+      "updatedAt": "2026-12-15T05:01:34Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11886,13 +11886,14 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-10T16:51:52Z",
+      "updatedAt": "2026-12-15T16:01:16Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
         "color_mm4kmej3": "1-Needs Review",
         "long_text_mm4kq322": "Aurifex-validator-1::12204fb44c7127b5dcc9cbd2f0937191df9ee376ac6586ed8e634d768dd422c5248b",
         "color_mm4kpp3q": "Asset Issuer",
-        "long_text_mm4khjn6": "C8 will provide the locking id",
+        "long_text_mm4khjn6": "576413da77524b51afd26dc5356b6959::122051b225c4d162a3fe77fbe1bdcf782ad1ed34eaa899fd8e5f79c97f465e259f1d",
+        "numeric_mm4k6919": "0.0",
         "long_text_mm4km2s7": "Aurifex is a Dubai-based firm that tokenises real-world assets for funds, vault operators, family offices and private clients. It works under agreements that give it the right to digitise assets owned by its clients. Its first asset class is physical gold, held in different vaults around the world, Dubai, Switzerland and India. Brink's provides custody in some cases. The gold is insured and subject to independent physical stock audits; in India these are carried out by chartered accountancy firms with track records of more than 20 years. The gold is issued on the Canton Network through the C8 Registry, with Cantor8 Technologies as registry operator and validator host. Aurifex does not itself buy or sell commodities; trading is done by asset owners and clients licensed to trade.",
         "long_text_mm4k2537": "Aurifex issues tokenised physical gold on the Canton Network. Each token represents 1:1 allocated gold held in Brink's private storage, insured and independently audited. Eligible holders can mint against deposited gold, transfer and settle the token privately on Canton, and redeem it for the underlying metal.",
         "long_text_mm5hgry2": "No",
@@ -12198,6 +12199,31 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4k6q73": "BitSafe would continue development and security testing, but would narrow or delay liquidity incentives and partner activation until the economics are approved. Featured status supports incentives for partners that generate genuine CZEC use. BitSafe will not generate artificial activity to compensate for the absence of Featured status.",
         "long_text_mm4kwxt1": "Yes. BitSafe mints CZEC only against a verified ZEC deposit, and each Zcash transaction can mint only once. Rewards are calculated only from qualifying third-party CZEC activity that matches real ledger transactions and fee burn. BitSafe excludes administrative actions, test accounts, self-transfers, circular transfers, reward recycling, and duplicate attribution. BitSafe monitors concentration by venue and wallet, and investigates abnormal counterparties and repeated round-level patterns. BitSafe keeps an auditable event-level map from each economic action to any reward claim. Each event uses one attribution mechanism, never two.",
         "long_text_mm4kp5en": "https://drive.google.com/drive/folders/1YPmMIm5LoIVfwmcdBTaKO3nVVlQkCY1l"
+      }
+    },
+    {
+      "id": "13792230460",
+      "name": "Golfish cGGBR - Goldfish",
+      "updatedAt": "2026-12-15T05:51:14Z",
+      "values": {
+        "text_mm4k2vch": "Goldfish",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "7b3ce308c9bf484388b8b5fce3e23bf0::122097be4f37509b14be4ee342f3df0dce761fee5d9f140150a68880befe2cac29ea",
+        "color_mm4kpp3q": "Asset Issuer",
+        "long_text_mm4khjn6": "lock to be confirmed with c8",
+        "long_text_mm4km2s7": "GGBR Inc., a Wyoming company trading as Goldfish, is the developer and operator of GGBR, a gold token. One GGBR represents 1/1,000 of a troy ounce of gold. The gold is about 1,000,000 troy ounces of unmined, in-situ gold at the Happy 2 claims in Pinal County, Arizona, held by the GGBR Trust. Every token holder has been a beneficiary of the Trust since 9 September 2026, in proportion to tokens held. GGBR is live on Ethereum and on Base, connected through Chainlink CCIP. Its Ethereum contracts were audited by CertiK and Cyfrin. Holders can sell for USDC or USDT at market price and can redeem physical gold through a regulated dealer above a minimum of 10,000 GGBR, with the redeemed tokens burned.",
+        "long_text_mm4k2537": "Goldfish brings GGBR, its gold token, to the Canton Network. One GGBR represents 1/1,000 of a troy ounce of gold held in trust for token holders as unmined, in-situ gold in Arizona.",
+        "long_text_mm5hgry2": "Yes. GGBR is an ERC-20 token live on Ethereum (contract 0x7e2ac793f3E692f388e66c7DC28F739d13B0B71A) and on Base, connected through Chainlink CCIP. It trades on Uniswap and XT.",
+        "long_text_mm4k4y1h": "retail",
+        "long_text_mm4k15bg": "Use case: transfers and DvP of GGBR on Canton",
+        "long_text_mm4kh3fw": "Use case: transfers and DvP of GGBR on Canton",
+        "long_text_mm4kfg50": "The C8 Registry posts Featured App Activity Markers for the assets it issues, and GGBR uses the same transfer choice and marker logic.",
+        "long_text_mm4kxcm2": "0.2-0.5 per user per day",
+        "long_text_mm4kvyjq": "multiple orders within the same round",
+        "long_text_mm4k1cm0": "linear with more significant increases each time a new venue is added",
+        "long_text_mm4kfkwn": "Cantex, C8, Rocky, Ekiden, Tradecraft",
+        "long_text_mm4k6q73": "it would not",
+        "long_text_mm4kwxt1": "yes, we work with pixelplex and c8 to provide FAAC with any visibility they would need into holders and transfer patterns"
       }
     }
   ]
