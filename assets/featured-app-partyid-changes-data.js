@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-15T02:22:52.836Z",
+  "generatedAt": "2026-12-16T02:30:10.195Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "39c8ca0b-c4d3-4a32-9191-8904385d7984",
+      "changedAt": "2026-12-15T15:52:58.368Z",
+      "itemName": "Aurifex - Aurifex",
+      "itemId": "13664861297",
+      "field": "Locking PartyIDs",
+      "previousValue": "C8 will provide the locking id",
+      "newValue": "576413da77524b51afd26dc5356b6959::122051b225c4d162a3fe77fbe1bdcf782ad1ed34eaa899fd8e5f79c97f465e259f1d"
+    },
     {
       "id": "183398b4-0ee5-4968-8b3e-4eb1c10cfe08",
       "changedAt": "2026-12-14T19:33:27.232Z",
@@ -183,15 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "12201::1220174aa61a07cfab22a638c3a0383805f15c4b2399541767ff311bfca041228ce8",
       "newValue": "12204::1220459705843afb5b0a1fed5241471e3cd5c117bf4e6bf8d61311e3d6d3fae9130a"
-    },
-    {
-      "id": "90df23fd-0bf0-4dfb-b395-3dfcbc0ee9ef",
-      "changedAt": "2026-11-20T20:19:16.466Z",
-      "itemName": "Kairo",
-      "itemId": "12467834277",
-      "field": "Locking PartyIDs",
-      "previousValue": "12205::1220507fd785bccd74952cc15084516b881013966da87cbe3c854d92ed247e28831c",
-      "newValue": "12206::122061e2db42a5f14424aa6b5e19271b394678b18fde58e7bf7cd09537bc0a208861"
     }
   ]
 };
