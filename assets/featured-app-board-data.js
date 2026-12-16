@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-16T02:25:49.190Z",
+  "generatedAt": "2026-12-16T17:21:02.566Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -355,7 +355,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-15T05:00:24Z",
+      "updatedAt": "2026-12-16T05:00:22Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -840,7 +840,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-15T05:00:26Z",
+      "updatedAt": "2026-12-16T05:00:25Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -1161,7 +1161,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-15T05:00:28Z",
+      "updatedAt": "2026-12-16T05:00:27Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1747,7 +1747,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-15T05:00:30Z",
+      "updatedAt": "2026-12-16T05:00:31Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2223,7 +2223,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-15T05:00:32Z",
+      "updatedAt": "2026-12-16T05:00:33Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2718,7 +2718,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-15T05:00:34Z",
+      "updatedAt": "2026-12-16T05:00:35Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3208,7 +3208,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-15T05:00:36Z",
+      "updatedAt": "2026-12-16T05:00:37Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3654,7 +3654,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-15T05:00:38Z",
+      "updatedAt": "2026-12-16T05:00:39Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -3788,7 +3788,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-15T05:00:40Z",
+      "updatedAt": "2026-12-16T05:00:42Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4244,7 +4244,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-15T05:00:42Z",
+      "updatedAt": "2026-12-16T05:00:45Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4324,7 +4324,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-15T08:00:33Z",
+      "updatedAt": "2026-12-16T05:00:46Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4445,7 +4445,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-15T05:00:45Z",
+      "updatedAt": "2026-12-16T05:00:48Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4623,7 +4623,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-15T05:00:46Z",
+      "updatedAt": "2026-12-16T05:00:49Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -4650,7 +4650,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-15T05:00:48Z",
+      "updatedAt": "2026-12-16T05:00:52Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6246,7 +6246,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-15T05:00:50Z",
+      "updatedAt": "2026-12-16T05:00:58Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6801,7 +6801,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-15T05:00:52Z",
+      "updatedAt": "2026-12-16T05:01:04Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6859,7 +6859,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-15T05:00:53Z",
+      "updatedAt": "2026-12-16T05:01:06Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6886,7 +6886,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-15T05:00:56Z",
+      "updatedAt": "2026-12-16T05:01:08Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -6945,7 +6945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-15T05:00:58Z",
+      "updatedAt": "2026-12-16T05:01:10Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7555,7 +7555,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-15T05:01:02Z",
+      "updatedAt": "2026-12-16T05:01:12Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -7609,7 +7609,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-15T05:01:04Z",
+      "updatedAt": "2026-12-16T05:01:14Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -7638,7 +7638,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-15T05:01:05Z",
+      "updatedAt": "2026-12-16T05:01:16Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -8030,7 +8030,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-15T05:01:10Z",
+      "updatedAt": "2026-12-16T05:01:17Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8528,7 +8528,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-15T05:01:12Z",
+      "updatedAt": "2026-12-16T05:01:19Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8588,7 +8588,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-15T05:01:16Z",
+      "updatedAt": "2026-12-16T05:01:23Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -8648,7 +8648,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-15T05:01:18Z",
+      "updatedAt": "2026-12-16T05:01:25Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9501,7 +9501,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-15T05:01:20Z",
+      "updatedAt": "2026-12-16T05:01:26Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -9855,7 +9855,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-15T05:01:21Z",
+      "updatedAt": "2026-12-16T05:01:28Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -10676,7 +10676,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-15T05:01:23Z",
+      "updatedAt": "2026-12-16T05:01:30Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -10767,7 +10767,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-15T05:01:25Z",
+      "updatedAt": "2026-12-16T05:01:31Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -10945,7 +10945,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-15T05:01:27Z",
+      "updatedAt": "2026-12-16T05:01:33Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -11187,7 +11187,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-15T05:01:29Z",
+      "updatedAt": "2026-12-16T05:01:35Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -11571,7 +11571,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-15T05:01:30Z",
+      "updatedAt": "2026-12-16T05:01:37Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -11599,7 +11599,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-15T05:01:32Z",
+      "updatedAt": "2026-12-16T05:01:38Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "2-Approved",
@@ -11797,7 +11797,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-15T05:01:34Z",
+      "updatedAt": "2026-12-16T05:01:40Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -11886,14 +11886,14 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13664861297",
       "name": "Aurifex - Aurifex",
-      "updatedAt": "2026-12-15T16:01:16Z",
+      "updatedAt": "2026-12-16T13:43:15Z",
       "values": {
         "text_mm4k2vch": "Aurifex",
-        "color_mm4kmej3": "1-Needs Review",
+        "color_mm4kmej3": "0-Locked+Needs Review",
         "long_text_mm4kq322": "Aurifex-validator-1::12204fb44c7127b5dcc9cbd2f0937191df9ee376ac6586ed8e634d768dd422c5248b",
         "color_mm4kpp3q": "Asset Issuer",
         "long_text_mm4khjn6": "576413da77524b51afd26dc5356b6959::122051b225c4d162a3fe77fbe1bdcf782ad1ed34eaa899fd8e5f79c97f465e259f1d",
-        "numeric_mm4k6919": "0.0",
+        "numeric_mm4k6919": "25",
         "long_text_mm4km2s7": "Aurifex is a Dubai-based firm that tokenises real-world assets for funds, vault operators, family offices and private clients. It works under agreements that give it the right to digitise assets owned by its clients. Its first asset class is physical gold, held in different vaults around the world, Dubai, Switzerland and India. Brink's provides custody in some cases. The gold is insured and subject to independent physical stock audits; in India these are carried out by chartered accountancy firms with track records of more than 20 years. The gold is issued on the Canton Network through the C8 Registry, with Cantor8 Technologies as registry operator and validator host. Aurifex does not itself buy or sell commodities; trading is done by asset owners and clients licensed to trade.",
         "long_text_mm4k2537": "Aurifex issues tokenised physical gold on the Canton Network. Each token represents 1:1 allocated gold held in Brink's private storage, insured and independently audited. Eligible holders can mint against deposited gold, transfer and settle the token privately on Canton, and redeem it for the underlying metal.",
         "long_text_mm5hgry2": "No",
@@ -12224,6 +12224,35 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4kfkwn": "Cantex, C8, Rocky, Ekiden, Tradecraft",
         "long_text_mm4k6q73": "it would not",
         "long_text_mm4kwxt1": "yes, we work with pixelplex and c8 to provide FAAC with any visibility they would need into holders and transfer patterns"
+      }
+    },
+    {
+      "id": "13803310804",
+      "name": "Lisbon Money - Lisbon Money",
+      "updatedAt": "2026-12-16T05:51:12Z",
+      "values": {
+        "text_mm4k2vch": "Lisbon Money",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "Lisbon-validator-1::1220b1fc76cc0ea7c38dfd01b375d0f7733bb41a0420c39bb23177c4017c774dce9e",
+        "color_mm4kpp3q": "Non-Issuer",
+        "long_text_mm4khjn6": "Cashen Deal ID – fd17519a-0b43-4dea-8c42-c7d4ab77e00a",
+        "long_text_mm4km2s7": "Lisbon Money is a travel app. You tell it where you want to go, it plans the days with you, and it finds the flights and the places to stay. What we are working towards is letting people pay for that whole trip with Canton Coin. We are a small, early-stage team. We wrote the first line of code on 26 October 2026 and have shipped code on 46 of the 51 days since. In that time we have put an Android app on Google Play, sent the iPhone version to Apple for beta review, and started running our own Canton MainNet validator. Every user can have a Canton Coin wallet inside the app, with keys that stay on their phone. We are early and we have a lot left to build, and we would rather tell you exactly where things stand than oversell it.",
+        "link_mm4kd0hk": "https://lisbon.money/brand/",
+        "link_mm4kmq24": "https://lisbon.money",
+        "link_mm4kqtfa": "https://lisbon.money/media/lisbon-money-demo.mp4",
+        "long_text_mm4k2537": "Lisbon Money is a travel app that plans your trip and helps you book it. Tell it where you are going, get a day-by-day plan, and find flights and places to stay. Your Canton Coin sits in a wallet only you control, and paying for trips with it is what we are building next.",
+        "long_text_mm5hgry2": "Partly. Lisbon Money is one app and it is already on Google Play. Alongside the Canton wallet it has a USDC wallet on Solana, which today funds our virtual card and is the base for paying shops by QR code in Thailand, Vietnam, Indonesia and the Philippines.",
+        "long_text_mm4k4y1h": "People planning a holiday who already hold some crypto and have no easy way to use it for something they actually want. We are starting with trips in Asia. Think of a couple planning a week in Vietnam, or friends splitting a place in Bali. Most of them will not know or care what a validator is. They want a good plan, a fair price and a payment that works. For many of them, Lisbon Money will be the first time they use Canton.",
+        "long_text_mm4k15bg": "The one we care about is a traveller paying for a real trip with Canton Coin: a hotel, a flight, and later things like a travel eSIM or activities. One booking is one payment, and we would count it once. The exchange into a stablecoin and the supplier payment are steps in the same purchase, so we would not claim them separately. Canton Coin transfers between people that go through our app would be the second, much smaller, activity. We will not claim rewards for our own testing or for moving our own funds around.",
+        "long_text_mm4kh3fw": "Each user who sets up Canton gets their own external party on our validator. The key is created on their phone and never leaves it. To send Canton Coin, our server prepares the transaction, the phone checks that it matches what the person approved, the person confirms with their fingerprint, Face ID or PIN, and only then does the phone sign. We submit the signed transaction through our validator. Users receive Canton Coin through a transfer preapproval, with our validator party as the provider. Trip payments will start the same way, as a Canton Coin transfer the traveller signs for one specific booking. The exchange to a stablecoin and the payment to the travel supplier happen after that, outside the Canton ledger.",
+        "long_text_mm4kfg50": "Not yet, Activity markers will be implemented on user generated activities for payment of travel bookings and local vendors.",
+        "long_text_mm4kxcm2": "5-30 Txns/user/day on each trip.",
+        "long_text_mm4kvyjq": "Mostly when someone books a trip in one sitting and pays for the flight and the hotel a few minutes apart, or when friends each pay their share. The person approves every payment on their own phone. Nothing in the app repeats payments automatically.",
+        "long_text_mm4k1cm0": "Linearly, with the number of trips people book.",
+        "long_text_mm4kfkwn": "The Android app is live on Google Play now, and the iPhone version is waiting for Apple's beta review. We are at the very beginning: the people using it today are early testers. Next we will invite the people who signed up on our website.",
+        "long_text_mm4k6q73": "We would keep building Lisbon Money. People need better ways to plan and pay for trips whether or not we are featured, and we expect to earn money from travel and payments, our goal is to be the leading travel OTA player built on crypto rails and onboard retail users to canton ecosystem",
+        "long_text_mm4kwxt1": "Yes. A user's transaction can only be signed on their own phone, after they confirm it with their fingerprint, Face ID or PIN. Accounts need a verified email address, and we limit how many new Canton wallets can be set up each day. Each trip payment will be tied to one real booking, so it can be checked against it.",
+        "long_text_mm4kp5en": "https://lisbon.money/brand/"
       }
     }
   ]
