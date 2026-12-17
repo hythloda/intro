@@ -1,5 +1,5 @@
 window.COMMITTEE_COMPANIES_DATA = {
-  "generatedAt": "2026-12-16T17:33:33.077Z",
+  "generatedAt": "2026-12-17T13:44:03.824Z",
   "committees": {
     "faAccountability": {
       "label": "Featured Application Accountability Committee",
@@ -80,6 +80,7 @@ window.COMMITTEE_COMPANIES_DATA = {
         "CaviarNine Limited",
         "Copper Markets (Switzerland) AG",
         "Cryptio LTD",
+        "Cumberland SV LLC",
         "Dedge Security S.L.",
         "Depository Trust and Clearing Corporation (DTCC)",
         "Digital Asset (Switzerland) GmbH",
