@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-17T13:35:49.956Z",
+  "generatedAt": "2026-12-18T13:08:49.157Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "f56cf2ed-de55-43c5-8153-bb8051bd21ca",
+      "changedAt": "2026-12-17T17:50:45.237Z",
+      "itemName": "Kucoin - CF Locked",
+      "itemId": "12467825413",
+      "field": "Locking PartyIDs",
+      "previousValue": "12200::1220069b6feb1955d29c14f84d57f7b707ea5f2df936facda58f4b44d6afe56bd1d5",
+      "newValue": ""
+    },
     {
       "id": "39c8ca0b-c4d3-4a32-9191-8904385d7984",
       "changedAt": "2026-12-15T15:52:58.368Z",
@@ -183,15 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "1220d::1220d62580526d31f3a7067c5c7415db18005fd179e8d8684fe9dd1df73953af13ee",
       "newValue": "1220d::1220d6988f4616ec37e2ae425a537b0efee7aa2772c4f9ec4f281fed9e424d9afa70"
-    },
-    {
-      "id": "4aa95756-68d8-46e8-a049-925c53524463",
-      "changedAt": "2026-11-20T20:19:29.687Z",
-      "itemName": "Sanctum",
-      "itemId": "12467854319",
-      "field": "Locking PartyIDs",
-      "previousValue": "12201::1220174aa61a07cfab22a638c3a0383805f15c4b2399541767ff311bfca041228ce8",
-      "newValue": "12204::1220459705843afb5b0a1fed5241471e3cd5c117bf4e6bf8d61311e3d6d3fae9130a"
     }
   ]
 };
