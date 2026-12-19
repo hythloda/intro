@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-18T13:08:49.157Z",
+  "generatedAt": "2026-12-19T12:37:14.778Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,24 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "a50f8cb9-ce8d-4d37-80e0-d06fa5795650",
+      "changedAt": "2026-12-18T14:02:45.147Z",
+      "itemName": "Cantex (CaviarNine)",
+      "itemId": "13829334956",
+      "field": "Locking PartyIDs",
+      "previousValue": "",
+      "newValue": "auth0_007c6a165f1767b85f04588eb597::122038c015864f106cfed48bb9106b7c89982368d27956ffcdfda6c38328f0909b8c"
+    },
+    {
+      "id": "2a93c6ba-ae32-4c07-ac85-4604103c8fd9",
+      "changedAt": "2026-12-18T14:02:42.979Z",
+      "itemName": "Cantex (CaviarNine)",
+      "itemId": "13829334956",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "",
+      "newValue": "Cantex-validator-1::122038c015864f106cfed48bb9106b7c89982368d27956ffcdfda6c38328f0909b8c"
+    },
     {
       "id": "f56cf2ed-de55-43c5-8153-bb8051bd21ca",
       "changedAt": "2026-12-17T17:50:45.237Z",
@@ -174,24 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "brale-sbc-fa-lock::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e",
       "newValue": "unlock started Nov 20, 2026"
-    },
-    {
-      "id": "9b8d9965-fb95-4bbd-826b-3078a82aed24",
-      "changedAt": "2026-11-20T21:26:13.267Z",
-      "itemName": "Brale - USDA",
-      "itemId": "12611357082",
-      "field": "Party ID for the Featured Application:",
-      "previousValue": "",
-      "newValue": "party-66a55c52-4871-423d-aa7c-a06c51c1b785::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e"
-    },
-    {
-      "id": "46a8d008-82e4-47a5-83d0-58784460a5f7",
-      "changedAt": "2026-11-20T20:19:41.758Z",
-      "itemName": "Canal - Ice Labs",
-      "itemId": "13189277788",
-      "field": "Locking PartyIDs",
-      "previousValue": "1220d::1220d62580526d31f3a7067c5c7415db18005fd179e8d8684fe9dd1df73953af13ee",
-      "newValue": "1220d::1220d6988f4616ec37e2ae425a537b0efee7aa2772c4f9ec4f281fed9e424d9afa70"
     }
   ]
 };
