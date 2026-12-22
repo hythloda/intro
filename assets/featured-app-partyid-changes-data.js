@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-21T15:54:52.368Z",
+  "generatedAt": "2026-12-22T14:27:10.147Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "de17ce70-8d94-45ae-b616-4aee2e132f9b",
+      "changedAt": "2026-12-21T17:25:32.978Z",
+      "itemName": "Canborsa",
+      "itemId": "13240232738",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "canborsa-vault-1::122056522877d74ffc2938195dfea95c1bea9bd9174968a81294591429d6a5cdc49d",
+      "newValue": "canborsa-vault::12201bc0f817b492a306a9ccd3100f1466b68b00210139221376bfc5f201a452b993"
+    },
     {
       "id": "a50f8cb9-ce8d-4d37-80e0-d06fa5795650",
       "changedAt": "2026-12-18T14:02:45.147Z",
@@ -183,15 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "World Liberty Financial will confirm",
       "newValue": "Aki says Bitgo locked for them"
-    },
-    {
-      "id": "f7f56cda-ce77-4b27-b380-65e8558729ce",
-      "changedAt": "2026-11-20T21:26:37.423Z",
-      "itemName": "Stable Coin (SBC) - Stable Coin Inc. (The Stable Coin Company)",
-      "itemId": "13284289393",
-      "field": "Locking PartyIDs",
-      "previousValue": "brale-sbc-fa-lock::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e",
-      "newValue": "unlock started Nov 20, 2026"
     }
   ]
 };
