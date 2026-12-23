@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-22T14:27:10.147Z",
+  "generatedAt": "2026-12-23T14:09:53.872Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,60 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "9c2e6cd6-31a5-42ea-8457-4fcfc8476ec6",
+      "changedAt": "2026-12-23T13:49:57.305Z",
+      "itemName": "cBNB - Nuxaris LLC",
+      "itemId": "13253875306",
+      "field": "Locking PartyIDs",
+      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::12205b86a74fa127c03c3e73baa3cb1e4ab9ab6b56c3556fe01218251f65f0dc2c86. The 25M CC is locked on this party, separate from app activity, rewards and operational holdings, in line with CIP-0116.",
+      "newValue": ""
+    },
+    {
+      "id": "dcde23d8-0060-4aad-a322-0d7f00a1ef1a",
+      "changedAt": "2026-12-22T19:33:37.233Z",
+      "itemName": "Stable Coin (SBC) - Stable Coin Inc. (The Stable Coin Company)",
+      "itemId": "13284289393",
+      "field": "Locking PartyIDs",
+      "previousValue": "unlock started Nov 20, 2026",
+      "newValue": "brale-sbc-fa-lock::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e"
+    },
+    {
+      "id": "6bf1913b-718f-45bf-8e7c-9e914b825879",
+      "changedAt": "2026-12-22T16:40:29.594Z",
+      "itemName": "USYC - Circle",
+      "itemId": "12942533482",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "validator_Hashnote::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197",
+      "newValue": "validator_Hashnote::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259"
+    },
+    {
+      "id": "cf7a94a8-ce75-42b7-95a6-86caed640fdf",
+      "changedAt": "2026-12-22T15:31:09.549Z",
+      "itemName": "Asset Relayer",
+      "itemId": "12467789131",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "asset-relayer::12205c6f31e4d6205df9d51dc6bec6a6c842d0f0adf20b47d9655e617a2f46ce9bb1",
+      "newValue": "cantonwallet-asset-relayer-instrument-operator::12202e6dd1f885994b22ca64e10582328bcd1a31b4fe69bf529982d31d57c8cab71c"
+    },
+    {
+      "id": "cd8a85ec-733b-41ab-bb0b-a183f6db1ae8",
+      "changedAt": "2026-12-22T15:31:07.556Z",
+      "itemName": "USYC - Circle",
+      "itemId": "12942533482",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "2d781524-5d36-450d-8ba7-183868bdbee0::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197",
+      "newValue": "validator_Hashnote::12202eacbd060e2e22ab198cb9f337ccfe049e16a90968576e15b8bab4317cf17259, 1220f432ce8f5c50f5a6fbee34352b5c08f991015fdb83b53be1c4e22955c0e3fcb1::1220ecc21d236830e71fd395ce7b99958bdea286052b12250b711703475028a66197"
+    },
+    {
+      "id": "1200d4a8-d593-4ce5-bed1-d51c85b1e19a",
+      "changedAt": "2026-12-22T15:31:05.078Z",
+      "itemName": "Console Wallet",
+      "itemId": "12467789862",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "pixelplex-mainnet-3::12209a8ec282ec94bc941172f3052221413031f27394685693e2d83e4bfab6423ac6",
+      "newValue": "console-mainnet-1::1220359cb2278958d9701d3f571e64a588182e093ae9aa6688f54a5324884351b43b"
+    },
     {
       "id": "de17ce70-8d94-45ae-b616-4aee2e132f9b",
       "changedAt": "2026-12-21T17:25:32.978Z",
@@ -138,60 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
       "newValue": ""
-    },
-    {
-      "id": "27d6373f-f48e-4d2d-a269-1c83b41c9b48",
-      "changedAt": "2026-12-03T20:37:17.608Z",
-      "itemName": "CC Space",
-      "itemId": "13247411893",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
-      "newValue": ""
-    },
-    {
-      "id": "c6d4de69-a9d4-49b6-bd7e-60b7af488ae6",
-      "changedAt": "2026-12-02T21:55:51.222Z",
-      "itemName": "Circle Mint, burning",
-      "itemId": "13701596254",
-      "field": "Party ID for the Featured Application:",
-      "previousValue": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
-      "newValue": "circle-reserve::122047d4f6f3194e8afbb659aafa7b5aa509876d82a6b82a1653bd4af130cb611362"
-    },
-    {
-      "id": "2c537803-5b60-4b83-822f-87f1fd2641d8",
-      "changedAt": "2026-12-02T21:55:15.665Z",
-      "itemName": "Circle Mint, minting",
-      "itemId": "13693128319",
-      "field": "Party ID for the Featured Application:",
-      "previousValue": "usdc-admin::1220c1db488129c2daccd3c272d176a80a5b4b06e0079d6c0f2c4068bbba53019b75",
-      "newValue": "circle-reserve::1220dd65e02e5dac8e1c5265f9aaaa271d55da7e5f91941163c6dc22b909fd321356"
-    },
-    {
-      "id": "d9ceb633-a2af-4dd9-b404-a74ac637af70",
-      "changedAt": "2026-11-24T17:14:36.223Z",
-      "itemName": "Brale",
-      "itemId": "12467825394",
-      "field": "Party ID for the Featured Application:",
-      "previousValue": "party-28dc4516-b5ca-44ff-86c7-2107e90a6807::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e",
-      "newValue": "party-66a55c52-4871-423d-aa7c-a06c51c1b785::1220b8301e18aa8a401d6e34e6c20f8b0243183c514373bca8f1b6b9270246341a9e"
-    },
-    {
-      "id": "7f9ed8f2-c23e-4166-9bc7-4da04fde8228",
-      "changedAt": "2026-11-24T12:56:28.024Z",
-      "itemName": "Cantumi - Cantumi",
-      "itemId": "13500835544",
-      "field": "Locking PartyIDs",
-      "previousValue": "Cantumi is arranging the 5,000,000 CC locking requirement applicable to its proposed Basic Featured App designation. The dedicated locking Party ID and supporting lock evidence will be supplied as the arrangement is finalized and before the on-chain featuring process. The locking identity will be separate from the Featured App rewards identity, the operational validator, and other holdings. The required lock will need to be maintained in accordance with the applicable rules after designation. This application does not represent the lock as already completed.",
-      "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220a21a6af73d1abae1c248d217711553fc1d3ced499f3724fa7103dd67d02c3bf9"
-    },
-    {
-      "id": "cd2b7e43-f065-4267-8d25-1d35d70f581f",
-      "changedAt": "2026-11-23T22:23:45.247Z",
-      "itemName": "USD1 - World Liberty Financial",
-      "itemId": "13460684786",
-      "field": "Locking PartyIDs",
-      "previousValue": "World Liberty Financial will confirm",
-      "newValue": "Aki says Bitgo locked for them"
     }
   ]
 };
