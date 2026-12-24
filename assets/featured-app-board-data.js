@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-23T13:57:28.048Z",
+  "generatedAt": "2026-12-24T14:00:18.665Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -172,7 +172,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-23T05:00:21Z",
+      "updatedAt": "2026-12-24T05:00:22Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -204,7 +204,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-23T05:00:23Z",
+      "updatedAt": "2026-12-24T05:00:23Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -262,7 +262,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-23T05:00:24Z",
+      "updatedAt": "2026-12-24T05:00:25Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -320,7 +320,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-23T05:00:26Z",
+      "updatedAt": "2026-12-24T05:00:28Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -378,7 +378,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-23T05:00:28Z",
+      "updatedAt": "2026-12-24T06:00:20Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -441,7 +441,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-23T05:00:31Z",
+      "updatedAt": "2026-12-24T05:03:14Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -521,7 +521,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-23T05:00:32Z",
+      "updatedAt": "2026-12-24T05:03:16Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -549,7 +549,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-23T05:00:36Z",
+      "updatedAt": "2026-12-24T05:03:17Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -697,7 +697,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-23T05:00:37Z",
+      "updatedAt": "2026-12-24T05:03:19Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -735,7 +735,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-23T05:00:39Z",
+      "updatedAt": "2026-12-24T05:03:21Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -767,7 +767,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-23T05:00:41Z",
+      "updatedAt": "2026-12-24T05:03:22Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -961,7 +961,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-23T05:00:44Z",
+      "updatedAt": "2026-12-24T05:03:24Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -1211,7 +1211,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-23T05:00:48Z",
+      "updatedAt": "2026-12-24T05:03:27Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -1268,7 +1268,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-23T05:00:49Z",
+      "updatedAt": "2026-12-24T05:03:28Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "2-Approved",
@@ -1504,7 +1504,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-23T05:00:52Z",
+      "updatedAt": "2026-12-24T05:03:30Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -1590,7 +1590,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-23T05:00:54Z",
+      "updatedAt": "2026-12-24T05:03:32Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1764,7 +1764,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-23T05:00:56Z",
+      "updatedAt": "2026-12-24T05:03:34Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1915,7 +1915,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-23T05:00:58Z",
+      "updatedAt": "2026-12-24T05:03:35Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -1982,7 +1982,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-23T05:01:01Z",
+      "updatedAt": "2026-12-24T05:03:36Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2099,7 +2099,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-23T05:01:07Z",
+      "updatedAt": "2026-12-24T05:03:38Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -2153,7 +2153,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-23T05:01:08Z",
+      "updatedAt": "2026-12-24T05:03:39Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2449,7 +2449,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-23T05:01:11Z",
+      "updatedAt": "2026-12-24T05:03:40Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2562,7 +2562,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-23T05:01:12Z",
+      "updatedAt": "2026-12-24T05:03:42Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2755,7 +2755,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-23T05:01:14Z",
+      "updatedAt": "2026-12-24T05:03:43Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2925,7 +2925,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-23T05:01:15Z",
+      "updatedAt": "2026-12-24T05:03:45Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3128,7 +3128,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-23T05:01:16Z",
+      "updatedAt": "2026-12-24T05:03:46Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3377,7 +3377,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-23T05:01:18Z",
+      "updatedAt": "2026-12-24T05:03:48Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3522,7 +3522,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-23T05:01:19Z",
+      "updatedAt": "2026-12-24T05:03:49Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3682,7 +3682,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-23T05:01:21Z",
+      "updatedAt": "2026-12-24T05:03:51Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3872,7 +3872,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-23T05:01:25Z",
+      "updatedAt": "2026-12-24T05:03:54Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4070,7 +4070,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-23T05:01:26Z",
+      "updatedAt": "2026-12-24T05:03:56Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4222,7 +4222,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-23T05:01:28Z",
+      "updatedAt": "2026-12-24T05:03:57Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4450,7 +4450,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-23T05:01:29Z",
+      "updatedAt": "2026-12-24T05:03:59Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4574,7 +4574,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-23T05:01:30Z",
+      "updatedAt": "2026-12-24T05:04:00Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4752,13 +4752,14 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13803310804",
       "name": "Lisbon Money - Lisbon Money",
-      "updatedAt": "2026-12-16T05:51:12Z",
+      "updatedAt": "2026-12-24T13:01:00Z",
       "values": {
         "text_mm4k2vch": "Lisbon Money",
         "color_mm4kmej3": "1-Needs Review",
         "long_text_mm4kq322": "Lisbon-validator-1::1220b1fc76cc0ea7c38dfd01b375d0f7733bb41a0420c39bb23177c4017c774dce9e",
         "color_mm4kpp3q": "Non-Issuer",
-        "long_text_mm4khjn6": "Cashen Deal ID – fd17519a-0b43-4dea-8c42-c7d4ab77e00a",
+        "long_text_mm4khjn6": "531747f2-0145-4d34-baf9-a68e7d4d77fb::12207db113ba0fc8030a6952ad0715e63e2cdb63e997db1c4cbc25817aa884591842",
+        "numeric_mm4k6919": "5.0",
         "long_text_mm4km2s7": "Lisbon Money is a travel app. You tell it where you want to go, it plans the days with you, and it finds the flights and the places to stay. What we are working towards is letting people pay for that whole trip with Canton Coin. We are a small, early-stage team. We wrote the first line of code on 26 October 2026 and have shipped code on 46 of the 51 days since. In that time we have put an Android app on Google Play, sent the iPhone version to Apple for beta review, and started running our own Canton MainNet validator. Every user can have a Canton Coin wallet inside the app, with keys that stay on their phone. We are early and we have a lot left to build, and we would rather tell you exactly where things stand than oversell it.",
         "link_mm4kd0hk": "https://lisbon.money/brand/",
         "link_mm4kmq24": "https://lisbon.money",
@@ -4895,7 +4896,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-23T05:01:31Z",
+      "updatedAt": "2026-12-24T05:04:01Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
