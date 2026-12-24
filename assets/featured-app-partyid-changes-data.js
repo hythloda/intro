@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-23T14:09:53.872Z",
+  "generatedAt": "2026-12-24T14:11:13.156Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "eab7e59c-1142-4f17-ba4b-5754b5a44347",
+      "changedAt": "2026-12-24T12:21:04.063Z",
+      "itemName": "Lisbon Money - Lisbon Money",
+      "itemId": "13803310804",
+      "field": "Locking PartyIDs",
+      "previousValue": "Cashen Deal ID – fd17519a-0b43-4dea-8c42-c7d4ab77e00a",
+      "newValue": "531747f2-0145-4d34-baf9-a68e7d4d77fb::12207db113ba0fc8030a6952ad0715e63e2cdb63e997db1c4cbc25817aa884591842"
+    },
     {
       "id": "9c2e6cd6-31a5-42ea-8457-4fcfc8476ec6",
       "changedAt": "2026-12-23T13:49:57.305Z",
@@ -180,15 +189,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "changedAt": "2026-12-03T22:52:50.919Z",
       "itemName": "CC Space - ITRocket LLC",
       "itemId": "13261982165",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
-      "newValue": ""
-    },
-    {
-      "id": "f3674527-4dbb-4bbd-8af1-1faa0da0ab8f",
-      "changedAt": "2026-12-03T20:37:19.276Z",
-      "itemName": "CC Space",
-      "itemId": "12467847773",
       "field": "Locking PartyIDs",
       "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
       "newValue": ""
