@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2026-12-27T13:46:34.436Z",
+  "generatedAt": "2026-12-28T17:03:11.292Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
