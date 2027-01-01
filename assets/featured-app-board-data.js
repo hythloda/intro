@@ -1,5 +1,5 @@
 window.FEATURED_APP_BOARD_DATA = {
-  "generatedAt": "2026-12-31T14:40:18.269Z",
+  "generatedAt": "2027-01-01T15:04:19.007Z",
   "statusColumnId": "color_mm4kmej3",
   "columns": [
     {
@@ -172,7 +172,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789103",
       "name": "Jubilee Treasury",
-      "updatedAt": "2026-12-31T05:00:21Z",
+      "updatedAt": "2027-01-01T05:00:19Z",
       "values": {
         "text_mm4k2vch": "Jubilee Treasury",
         "color_mm4kmej3": "6-Withdrawn",
@@ -204,7 +204,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790000",
       "name": "BENJI",
-      "updatedAt": "2026-12-31T05:00:23Z",
+      "updatedAt": "2027-01-01T05:00:21Z",
       "values": {
         "text_mm4k2vch": "Franklin Templeton",
         "color_mm4kmej3": "3-CIP-0116-paused",
@@ -262,7 +262,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467838018",
       "name": "Ekiden",
-      "updatedAt": "2026-12-31T05:00:25Z",
+      "updatedAt": "2027-01-01T05:00:23Z",
       "values": {
         "text_mm4k2vch": "Allspark Markets Ltd.",
         "color_mm4kmej3": "2-Approved",
@@ -320,7 +320,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12870058108",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-31T05:00:27Z",
+      "updatedAt": "2027-01-01T05:00:27Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -378,7 +378,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959523630",
       "name": "MetCredX - NIPRO TECHNOLOGIES LIMITED",
-      "updatedAt": "2026-12-31T05:00:30Z",
+      "updatedAt": "2027-01-01T05:00:29Z",
       "values": {
         "text_mm4k2vch": "NIPRO TECHNOLOGIES LIMITED",
         "color_mm4kmej3": "1-Needs Review",
@@ -441,7 +441,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783446",
       "name": "FlowRyd",
-      "updatedAt": "2026-12-31T05:00:32Z",
+      "updatedAt": "2027-01-01T05:00:30Z",
       "values": {
         "text_mm4k2vch": "Towler Enterprises",
         "color_mm4kmej3": "2-Approved",
@@ -521,7 +521,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12791057047",
       "name": "OS Ledger - Outersunset",
-      "updatedAt": "2026-12-31T05:00:33Z",
+      "updatedAt": "2027-01-01T05:00:32Z",
       "values": {
         "text_mm4k2vch": "Outersunset",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -549,7 +549,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12959522895",
       "name": "ccledger - Blueprint Infrastructure, LLC",
-      "updatedAt": "2026-12-31T05:00:35Z",
+      "updatedAt": "2027-01-01T05:00:34Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "1-Needs Review",
@@ -697,7 +697,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467854321",
       "name": "Privket.com",
-      "updatedAt": "2026-12-31T05:00:36Z",
+      "updatedAt": "2027-01-01T05:00:36Z",
       "values": {
         "text_mm4k2vch": "Privket",
         "color_mm4kmej3": "6-Withdrawn",
@@ -735,7 +735,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12769413819",
       "name": "Canquest - PT JARINGAN SIMPUL TEKNOLOGI",
-      "updatedAt": "2026-12-31T05:00:40Z",
+      "updatedAt": "2027-01-01T05:00:38Z",
       "values": {
         "text_mm4k2vch": "PT JARINGAN SIMPUL TEKNOLOGI",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -767,7 +767,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12982310839",
       "name": "Ovdefi - OneNov",
-      "updatedAt": "2026-12-31T05:00:41Z",
+      "updatedAt": "2027-01-01T05:00:40Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "1-Needs Review",
@@ -961,7 +961,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13003184089",
       "name": "R1M Sentinel - R1M",
-      "updatedAt": "2026-12-31T05:00:43Z",
+      "updatedAt": "2027-01-01T05:00:42Z",
       "values": {
         "text_mm4k2vch": "R1M",
         "color_mm4kmej3": "1-Needs Review",
@@ -1211,7 +1211,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13056498524",
       "name": "mperps - Lemongrass IT services LLC FZ",
-      "updatedAt": "2026-12-31T05:00:47Z",
+      "updatedAt": "2027-01-01T05:00:45Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT services LLC FZ",
         "color_mm4kmej3": "1-Needs Review",
@@ -1268,7 +1268,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13460684786",
       "name": "USD1 - World Liberty Financial",
-      "updatedAt": "2026-12-31T05:00:48Z",
+      "updatedAt": "2027-01-01T05:00:47Z",
       "values": {
         "text_mm4k2vch": "World Liberty Financial",
         "color_mm4kmej3": "2-Approved",
@@ -1504,7 +1504,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13167162421",
       "name": "Scopex Rate Lock - ScopeX Money",
-      "updatedAt": "2026-12-31T05:00:51Z",
+      "updatedAt": "2027-01-01T05:00:49Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "1-Needs Review",
@@ -1590,7 +1590,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12471377959",
       "name": "OpenBaskets - BlockxAI Limited",
-      "updatedAt": "2026-12-31T05:00:52Z",
+      "updatedAt": "2027-01-01T05:00:50Z",
       "values": {
         "text_mm4k2vch": "BlockxAI Limited",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1764,7 +1764,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790154",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-31T05:00:55Z",
+      "updatedAt": "2027-01-01T05:00:54Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -1915,7 +1915,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13432621602",
       "name": "Efficient Frontier Volatility Capture Vaults - Efficient Frontier (Odyssey Technologies Limited)",
-      "updatedAt": "2026-12-31T05:00:57Z",
+      "updatedAt": "2027-01-01T05:00:56Z",
       "values": {
         "text_mm4k2vch": "Efficient Frontier (Odyssey Technologies Limited)",
         "color_mm4kmej3": "1-Needs Review",
@@ -1982,7 +1982,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790155",
       "name": "Mperps",
-      "updatedAt": "2026-12-31T05:00:58Z",
+      "updatedAt": "2027-01-01T05:00:57Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2099,7 +2099,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "13613508692",
       "name": "st0x - S01",
-      "updatedAt": "2026-12-31T05:00:59Z",
+      "updatedAt": "2027-01-01T05:01:05Z",
       "values": {
         "text_mm4k2vch": "S01",
         "color_mm4kmej3": "1-Needs Review",
@@ -2153,7 +2153,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467790006",
       "name": "CC Ledger",
-      "updatedAt": "2026-12-31T05:01:03Z",
+      "updatedAt": "2027-01-01T05:01:08Z",
       "values": {
         "text_mm4k2vch": "Blueprint Infrastructure, LLC",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2449,7 +2449,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847778",
       "name": "Ov Defi",
-      "updatedAt": "2026-12-31T05:01:04Z",
+      "updatedAt": "2027-01-01T05:01:10Z",
       "values": {
         "text_mm4k2vch": "OneNov",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2562,7 +2562,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834325",
       "name": "ChainSafe x402 Global Facilitator",
-      "updatedAt": "2026-12-31T05:01:06Z",
+      "updatedAt": "2027-01-01T05:01:12Z",
       "values": {
         "text_mm4k2vch": "ChainSafe",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2755,7 +2755,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467834326",
       "name": "Squads Non-Custodial Wallet",
-      "updatedAt": "2026-12-31T05:01:08Z",
+      "updatedAt": "2027-01-01T05:01:14Z",
       "values": {
         "text_mm4k2vch": "SQUADS",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -2925,7 +2925,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783449",
       "name": "Mperps",
-      "updatedAt": "2026-12-31T05:01:11Z",
+      "updatedAt": "2027-01-01T05:01:15Z",
       "values": {
         "text_mm4k2vch": "Lemongrass IT Services LLC-Fz",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3128,7 +3128,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467783450",
       "name": "Canquest",
-      "updatedAt": "2026-12-31T05:01:13Z",
+      "updatedAt": "2027-01-01T05:01:17Z",
       "values": {
         "text_mm4k2vch": "Canquest",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3377,7 +3377,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467856988",
       "name": "MEME token and Coinflip",
-      "updatedAt": "2026-12-31T05:01:15Z",
+      "updatedAt": "2027-01-01T05:01:21Z",
       "values": {
         "text_mm4k2vch": "Archerswap",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3522,7 +3522,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467847770",
       "name": "VAULT",
-      "updatedAt": "2026-12-31T05:01:20Z",
+      "updatedAt": "2027-01-01T05:01:22Z",
       "values": {
         "text_mm4k2vch": "HighTower",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3682,7 +3682,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824052",
       "name": "Canquest",
-      "updatedAt": "2026-12-31T05:01:24Z",
+      "updatedAt": "2027-01-01T05:01:24Z",
       "values": {
         "text_mm4k2vch": "Naxweb",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -3872,7 +3872,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824053",
       "name": "Deploi Credit Market",
-      "updatedAt": "2026-12-31T05:01:31Z",
+      "updatedAt": "2027-01-01T05:01:29Z",
       "values": {
         "text_mm4k2vch": "Deploi",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4070,7 +4070,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467824055",
       "name": "AUROX on Canton for featured app",
-      "updatedAt": "2026-12-31T05:01:33Z",
+      "updatedAt": "2027-01-01T05:01:31Z",
       "values": {
         "text_mm4k2vch": "International Institute of Blockchain Advanced Technology",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4222,7 +4222,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467825386",
       "name": "Agora: Survey & Vote",
-      "updatedAt": "2026-12-31T05:01:35Z",
+      "updatedAt": "2027-01-01T05:01:39Z",
       "values": {
         "text_mm4k2vch": "Agora: Survey & Vote",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4450,7 +4450,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467832618",
       "name": "ScopeX Rate Lock",
-      "updatedAt": "2026-12-31T05:01:36Z",
+      "updatedAt": "2027-01-01T05:01:41Z",
       "values": {
         "text_mm4k2vch": "ScopeX Money",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4574,7 +4574,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12467789257",
       "name": "Saxon Automate / Canton Keeper",
-      "updatedAt": "2026-12-31T05:01:37Z",
+      "updatedAt": "2027-01-01T05:01:42Z",
       "values": {
         "text_mm4k2vch": "Saxon",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -4896,7 +4896,7 @@ window.FEATURED_APP_BOARD_DATA = {
     {
       "id": "12626943292",
       "name": "Yellow Card - Yellow Card Financial Inc.",
-      "updatedAt": "2026-12-31T05:01:39Z",
+      "updatedAt": "2027-01-01T05:01:47Z",
       "values": {
         "text_mm4k2vch": "Yellow Card Financial Inc.",
         "color_mm4kmej3": "7-Closed-new-process",
@@ -12332,6 +12332,33 @@ window.FEATURED_APP_BOARD_DATA = {
         "long_text_mm4kwxt1": "yes,",
         "long_text_mm4kp5en": "https://drive.google.com/file/d/1_1kVQobhMGUT3WyIyZ4iyI2g_G_HbrJt/view?usp=sharing",
         "long_text_mm7pyz6h": "This is a change to an existing Featured App entry, not a new application. Party `tradefast-provider-1::1220674b79cae334aa788ffa394a6bd7d10e427d9f2abd418048e5be49ceb4256ca4` (tokenomics #1131, issuance of CIP-56 LP tokens) moves to the tNVDA asset described here. Note also that the 2026-12-17 Tokenomics Outcomes list labels this party \"Trade.Fast Prediction Market Issuer\". That label is not correct: this party was approved to issue CIP-56 LP tokens, never a prediction market, and this request changes its asset from LP tokens to tNVDA. We asked for the label to be corrected on 2026-12-18."
+      }
+    },
+    {
+      "id": "13903128796",
+      "name": "Sanctum - Sanctum",
+      "updatedAt": "2027-01-01T05:51:11Z",
+      "values": {
+        "text_mm4k2vch": "Sanctum",
+        "color_mm4kmej3": "1-Needs Review",
+        "long_text_mm4kq322": "sanctum-fa::1220e1a3bb06cdcbec45a88c69376c7fc471074d78a33b7cb7d97c69e780f9e72a04",
+        "color_mm4kpp3q": "Non-Issuer",
+        "long_text_mm4khjn6": "Please contact C8.",
+        "long_text_mm4km2s7": "Sanctum is a new trading venue built for Canton, made for everyday crypto traders. We want it to be the easiest place on the network to make a trade, simple enough to bring people over from Solana, Ethereum and other major chains that have strong active liquidity, who have never used Canton but would benefit from its privacy-based infrastructure. On public chains anyone can look up your wallet, copy your trades and see your positions. On Sanctum they can't. Prices and trades are public, so anyone can check the market, but who's behind them stays private. You sign in with email, or connect a wallet you already have. Wallet users' funds can only go back to the wallet they signed in with. The first screen is a swap box: pick two assets, see an estimated price with every fee shown up front, and trade. One tab across is a full order book for people who want to set their own prices with limit orders, and an API for trading bots. Orders are matched on our own servers in short windows. Each window runs in the same fixed order: cancels first, then new resting orders, then trades. When it closes, its trades settle on Canton. Each trader can check their own part of each window's result. Prices and trades are public. Who traded stays private. We keep the matching engine off-chain on our own servers. That lets us plug the same engine into other chains later and pool their liquidity into one market. Next, a trader on Solana, Ethereum, Robinhood or Base connects the wallet they already have, and Sanctum moves their funds onto Canton as part of the deposit, so they never deal with a bridge or a new wallet themselves. From there they trade in the same market as everyone on Canton, and every trade settles on Canton. Canton stays home and gets the activity from every chain we connect. Each trade pays its share of the window's network cost. The cost of a window is split between the trades in it, so the busier Sanctum gets, the less each trade pays. Resting and cancelled orders are free. What Canton gets is new users from other chains, their dollars arriving as USDCx and staying on the network, and a live market for every asset issued here.",
+        "link_mm4kmq24": "https://app.sanctum.exchange/",
+        "long_text_mm4k2537": "Sanctum is a trading app on Canton built for everyday crypto traders who value privacy solutions and institutional tools, allowing them to trade like nobody’s watching. Sign in with an email or wallet you already own, swap in one box or trade on a full order book, with every trade settling completely privately on Canton. You see every fee in full before you trade. Prices and trades are public, identities stay private.",
+        "long_text_mm5hgry2": "No. Sanctum is a new product and Canton is the first network it's being built for. It hasn't been deployed on another blockchain or run in production anywhere else.",
+        "long_text_mm4k4y1h": "Retail crypto traders. Most of them will be people who trade on Solana and haven't used Canton before, so a big part of our job is explaining Canton to them and making the first trade easy. People already on Canton are welcome too, but they're not who we're built to win. The traders we bring from other chains hold standard Canton assets once they arrive, so they can use every other app on the network as well.",
+        "long_text_mm4k15bg": "Mainly trades. Each settlement moves assets between a buyer and a seller who have traded on Sanctum, through the swap box or the order book. Our markers follow all the network traffic our validator buys, so they also cover the supporting activity behind those trades, such as opening an account and setting its trading permission. Placing an order, leaving it resting and cancelling it earn nothing, because none of that goes on the ledger. A window with no trades writes nothing.",
+        "long_text_mm4kh3fw": "Today we write executed trades to the ledger. The matching engine runs off-chain, and resting orders and cancels don't touch the ledger. Each user has their own party. Both sides of a trade settle together through our Daml settlement contracts, or nothing moves. Trades and prices are public. Who traded stays private. As the user base grows we'll also take orders directly on the ledger and write more of the market to it. That lets another Canton application trade on Sanctum entirely on-chain, with no call out to a web API, which opens the door to new kinds of apps built on top of a trading venue.",
+        "long_text_mm4kfg50": "Activity Markers. Canton Coin is burned to buy the network traffic Sanctum uses, and we'll claim rewards against that burn through markers. They're integrated at the point where our validator buys traffic. Each time it burns Canton Coin to top up, our system creates a marker for the same value. Markers are tied to what we've actually burned, not to the number of trades or their size. We've built and tested this on DevNet, and it will run on MainNet once we're approved. If traffic-based rewards (CIP-0104) are switched on as planned, rewards will be worked out from our traffic directly and we'll stop creating markers.",
+        "long_text_mm4kxcm2": "0.5-2 trades per user per pair",
+        "long_text_mm4kvyjq": "When they trade more than once in a round. That's an active trader placing several trades, or one large order that fills against several counterparties: one resting order hit by ten takers is ten fills. It doesn't always mean more transactions, because we batch the trades in a window and route them the most efficient way before settling. An account can't generate transactions by trading with itself. Self-trades are netted out before settlement.",
+        "long_text_mm4k1cm0": "Linearly. Done naively, transactions would grow faster than the customer base, because every new trader can match with every other one. We batch the trades in each window, so we expect the number of transactions to grow in line with customers.",
+        "long_text_mm4kfkwn": "Our first customers will be the traders on our waitlist, which opened on 23 November 2026. We built it to keep bots out. Every sign-up goes through Cloudflare Turnstile, a check that blocks automated sign-ups, and we ran the waitlist in rounds so we could review each batch by hand and remove anything that looked like bot activity. We removed about two-thirds of the list that way, so the people left are real traders. https://sanctum.exchange/waitlist/",
+        "long_text_mm4k6q73": "We'd do the same thing, more slowly. Every trade pays its own network fee, so our costs on Canton are covered by trading alone, with no rewards counted in. Our revenue comes from two places that don't depend on FA status. Traders can pay an optional priority fee to be filled first when a window has more orders than it can match; on Solana, priority fees are 35-40% of what the network earns. And the issuers whose assets we list pay us a share of the rewards they earn when those assets trade on Sanctum. What FA status changes is pace. Without it, it takes much longer to fund what comes next: taking the exchange to other chains, cross-chain trading and trading bots. With it, we can put money back into development sooner.",
+        "long_text_mm4kwxt1": "Yes. Self-trades are netted out before settlement, so an account can't trade with itself to create transactions. Accounts whose behaviour hurts other users or stops a batch from settling are detected automatically and removed from that batch. After repeated failures the account is suspended until we review it. We don't slash or permanently ban accounts yet; both are under consideration as the user base grows. Every trade pays a network fee, and a window with no trades writes nothing to Canton.",
+        "long_text_mm7pyz6h": "We built Sanctum because we're bullish on Canton's privacy, bullish on the institutions already building here, and bullish on bringing retail in from other networks to make the most of both. Retail is what we know best. Our team led organic growth for FIFA's 2026 World Cup mobile game, which hit 1M users in 103 hours with no paid media, and has run user acquisition for projects across Ethereum and Solana. We've marketed privacy at scale too, working on go-to-market at Houdini Swap, which has handled around $2.5 billion in swaps across major networks and was bought by SOL Strategies for $18M. The technical side has spent over a decade building financial software, with experience from Auros, JP Morgan, Helsing, GateHub and Paysafe. We're bullish on a DEX built on Canton because it lets us give retail private trading with a fee that varies with how busy each auction is, not with the size of the trade: rewarding trading with size with cheaper fees than any alternative on the market. It also lets us build on the institutional base that's already here, with DTCC settling live trades in tokenised Treasuries and equities on the network. We want to put institutional trading tools in retail's hands, starting with batch auctions, which NYSE and Nasdaq use to set their closing prices, and later Treasury yield. Our first milestone after launch is being able to pool liquidity from different networks via our DTC marketing and B2B partnerships into one deep order book, with every trade settling on Canton to offer the value mentioned above. It's why we've built the product the way we have, with our matching engine on our own servers and solely settlement on Canton."
       }
     }
   ]
