@@ -1,5 +1,5 @@
 window.FEATURED_APP_PARTYID_CHANGES_DATA = {
-  "generatedAt": "2027-01-01T15:13:04.547Z",
+  "generatedAt": "2027-01-02T13:57:01.360Z",
   "columns": [
     {
       "id": "long_text_mm4kq322",
@@ -13,6 +13,15 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
     }
   ],
   "changes": [
+    {
+      "id": "17b58ec5-f870-4c51-a5e4-36f75ba7bfa2",
+      "changedAt": "2027-01-02T01:16:25.314Z",
+      "itemName": "CantonView",
+      "itemId": "12467857206",
+      "field": "Party ID for the Featured Application:",
+      "previousValue": "pixelplex-mainnet-1::1220347d4ca72661a87bf10a3f47014ad361c131dc3bdec2fb4533d54b9f27894876",
+      "newValue": "console-mainnet-1::1220359cb2278958d9701d3f571e64a588182e093ae9aa6688f54a5324884351b43b"
+    },
     {
       "id": "eab7e59c-1142-4f17-ba4b-5754b5a44347",
       "changedAt": "2026-12-24T12:21:04.063Z",
@@ -183,15 +192,6 @@ window.FEATURED_APP_PARTYID_CHANGES_DATA = {
       "field": "Locking PartyIDs",
       "previousValue": "TBA",
       "newValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220d8baf8a8b0e5d73ffab01654a42b5425bdfce5ec82b940bfc1d2d86be36e63bd"
-    },
-    {
-      "id": "5e92a1c1-f9ca-4f22-9792-30dfaaa600d6",
-      "changedAt": "2026-12-03T22:52:50.919Z",
-      "itemName": "CC Space - ITRocket LLC",
-      "itemId": "13261982165",
-      "field": "Locking PartyIDs",
-      "previousValue": "23d169c2-0909-4c70-81d1-1922de6febaa::1220408191e246d8d4b125e8d6b67828c71e0c058fe430edf2c773d99c7c1091af07",
-      "newValue": ""
     }
   ]
 };
